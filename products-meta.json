@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-11-29T02:45:29.243139+00:00",
-  "count": 1222,
+  "updated_at": "2026-11-29T13:23:11.869267+00:00",
+  "count": 1219,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -28,19 +28,17 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod",
-    "SNIPES"
+    "Promod"
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 3,
+    "Courir": 2,
     "Gap": 3,
-    "Nike": 3,
-    "Promod": 12,
-    "SNIPES": 1
+    "Nike": 2,
+    "Promod": 12
   },
   "last_run_counts": {
-    "Nike": 3,
+    "Nike": 2,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -52,7 +50,7 @@
     "Boohoo": 0,
     "SNIPES": 0,
     "Celio": 0,
-    "Courir": 3,
+    "Courir": 2,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -106,7 +104,9 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
+        "https://www.snipes.com/fr-fr/p/adidas-originals-boucle-vintage-track-top-noir-106110: TimeoutError",
+        "https://www.snipes.com/fr-fr/p/nike-studio-fleece-oversized-cropped-full-zip-hoodie-pink-101356: TimeoutError"
       ]
     },
     "Celio": {
@@ -136,7 +136,7 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: HTTPError",
+        "https://www.zalando.fr/catalogue/: TimeoutError",
         "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
