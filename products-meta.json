@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-11-28T13:22:34.572770+00:00",
-  "count": 1220,
+  "updated_at": "2026-11-29T02:45:29.243139+00:00",
+  "count": 1222,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -35,12 +35,12 @@
     "ASOS": 1200,
     "Courir": 3,
     "Gap": 3,
-    "Nike": 1,
+    "Nike": 3,
     "Promod": 12,
     "SNIPES": 1
   },
   "last_run_counts": {
-    "Nike": 1,
+    "Nike": 3,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -50,7 +50,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 1,
+    "SNIPES": 0,
     "Celio": 0,
     "Courir": 3,
     "Decathlon": 0,
@@ -101,9 +101,7 @@
     },
     "Boohoo": {
       "fetched_pages": 5,
-      "errors": [
-        "https://fr.boohoo.com/categories/black-friday-20-30: HTTPError"
-      ]
+      "errors": []
     },
     "SNIPES": {
       "fetched_pages": 5,
@@ -138,7 +136,7 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: TimeoutError",
+        "https://www.zalando.fr/catalogue/: HTTPError",
         "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
