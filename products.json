@@ -29496,84 +29496,56 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "courir-2bde786552a21828",
-    "name": "GEL-NYC",
-    "brand": "ASICS",
+    "id": "courir-51d820e8926b3873",
+    "name": "FIELD TREKKER MID",
+    "brand": "TIMBERLAND",
     "store": "Courir",
-    "type": "sneakers",
+    "type": "heels",
     "gender": "homme",
-    "price": 120.0,
+    "price": 110.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "streetwear",
-      "sport"
+      "casual"
     ],
     "colors": [
-      "beige"
+      "noir",
+      "blanc"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw7d71922f/images/hi-res/001506184_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/asics-gel-nyc-1506184.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw9a27d61c/images/hi-res/001609236_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/timberland-field-trekker-mid-1609236.html",
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "courir-a7d0a98dfaab773b",
-    "name": "SHOX TL",
-    "brand": "NIKE",
+    "id": "courir-c597322b2fd18dc1",
+    "name": "SUPERSTAR II",
+    "brand": "ADIDAS ORIGINALS",
     "store": "Courir",
     "type": "sneakers",
     "gender": "homme",
-    "price": 170.0,
+    "price": 130.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "streetwear"
     ],
     "colors": [
-      "noir",
-      "rouge"
+      "noir"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw68f29b61/images/hi-res/001602247_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/nike-shox-tl-1602247.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw4ff2e908/images/hi-res/001608520_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/adidas-originals-superstar-ii-1608520.html",
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "gap-dbb7ad393fc512cb",
-    "name": "Sweat à capuche VintageSoft unisex avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "hoodie",
-    "gender": "femme",
-    "price": 35.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "vintage",
-      "casual"
-    ],
-    "colors": [
-      "bleu",
-      "bleu-marine"
-    ],
-    "fits": [
-      "slim",
-      "straight"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/1nnos-tNjeVt3RRZr_cVFk0xfMb8leIOTWWrw1T0OJM/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzg0NjVmZGE3LWE4N2UtNDU3YS05NmE0LTBlN2NkNzdmMjk3MDBlOGJiNmY4NzkyN2QyNDI0YzMzODI0MTQ3Mzg0YTdmLTg4NDMwMy5qcGc=",
-    "url": "https://www.gap-france.fr/sweat-a-capuche-vintagesoft-unisex-avec-logo",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-cd6ddebb22529c37",
+    "id": "gap-e8c7d53109df22e0",
     "name": "Sweat à capuche oversize avec logo",
     "brand": "GAP",
     "store": "Gap",
@@ -29586,41 +29558,63 @@
       "streetwear"
     ],
     "colors": [
-      "bleu",
-      "bleu-marine"
+      "noir"
     ],
     "fits": [
       "oversize"
     ],
     "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/oQxTvprXZIf7nOAhT_VadYPp0KYh9Ij5xeClwSpcUis/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzNhMzY1ZmM2LThiMTYtNGQ0MC1iZjJjLWU3OTM4ZDgyZDdkYjgzZmJjMTA4NGNkMTg1MDMzZWFhMjA3YjA1N2RiYmU1LTk4MjkxLmpwZw==",
-    "url": "https://www.gap-france.fr/sweat-a-capuche-oversize-avec-logo",
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/5IkKoRD7NladcOoLr_Ycc3TsEq067F9J7bbjfN5oJKY/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzNhNTdiOTJmLTdiYmQtNGJjYy1hMWRkLTY1Zjc4NTVjNGYyZjQ1NjA4YzI3MDM0MjY3YjQwYWZmM2VkYmM3OTJmN2NmLTQ3NDI0MS5qcGc=",
+    "url": "https://www.gap-france.fr/sweat-a-capuche-oversize-avec-logo-2",
     "verified": "Donnée publique Gap"
   },
   {
-    "id": "gap-abcab6be0a31580b",
-    "name": "T-shirt",
+    "id": "gap-3ba30a8bd40e7327",
+    "name": "T-shirt à texture gaufrée",
     "brand": "GAP",
     "store": "Gap",
-    "type": "tshirt",
+    "type": "longsleeve",
     "gender": "homme",
-    "price": 11.99,
+    "price": 20.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "minimal",
       "casual"
+    ],
+    "colors": [
+      "vert"
+    ],
+    "fits": [
+      "straight"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/QaqGuKfubYOOhwvDqDJEYfqwqpQnXg4gCxng7rgn9cU/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2Q4YmIxZDM5LTYyODktNGMwNC05MTNiLTQ4NmFiNDQzZTkwYzY1NWY0NGJiZGM1Njg0NjIyYWZmMTZiZWQ0MGEwODVjLTg3NTcyOS5qcGc=",
+    "url": "https://www.gap-france.fr/t-shirt-a-texture-gaufree-13",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "gap-299ac48fc9a14e95",
+    "name": "Veste matelassée",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "longsleeve",
+    "gender": "homme",
+    "price": 59.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "workwear"
     ],
     "colors": [
       "bleu",
       "bleu-marine"
     ],
     "fits": [
-      "cropped"
+      "straight"
     ],
     "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/YYEeubn1O1qB5cLB3viTZyIVpQdBrQavnFbE0V6tDKs/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2E3ODllYjIwLTg1NDEtNGY3NS1hMWJkLTZiM2QwZDdiMDA1MDE4MzIwMDc1ZTk5NzZlNDQ1ODYzYjM4OTlmZTUwNzFlLTU4MzMxMi5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-29",
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/3YeE7TQwSEn90FOZbLuw4WI4fCjrpJspmm3fKJAosjc/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2Q0ZDI2ZTI1LTFjMGItNDU5ZC04YWQ1LTBiNDBhMzliMjRmMjI4MWM0MDk3M2Y4ZTRhYTdiNWYyNDBjODg5ODJlZDBhLTMxMDE1My5qcGc=",
+    "url": "https://www.gap-france.fr/veste-matelassee-41",
     "verified": "Donnée publique Gap"
   },
   {
@@ -29669,6 +29663,30 @@
     "sizes": [],
     "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/188fcc32-d90f-4274-a183-5b1f39f636be/PSG+M+NK+DF+ENERGY+TOP+LS+AW.png",
     "url": "https://www.nike.com/fr/t/maillot-de-foot-a-manches-longues-nike-dri-fit-paris-saint-germain-energy-exterieur-pour-homme-f0lSQ4fY/IQ0242-133",
+    "verified": "Donnée publique Nike"
+  },
+  {
+    "id": "nike-5019fee2a332b0f5",
+    "name": "Haut de running à manches courtes Dri-FIT ADV Nike AeroSwift pour homme - Barely Green/Lapis - Size 2XL",
+    "brand": "Nike",
+    "store": "Nike",
+    "type": "pull",
+    "gender": "homme",
+    "price": 50.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "sport"
+    ],
+    "colors": [
+      "vert"
+    ],
+    "fits": [
+      "cropped"
+    ],
+    "sizes": [],
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/68c2a254-0a25-4c26-9f6a-46b0bc97b390/M+NK+DFADV+AEROSWIFT+GFX+SS.png",
+    "url": "https://www.nike.com/fr/t/haut-de-running-a-manches-courtes-dri-fit-adv-nike-aeroswift-pour-homme-rFzkcBYe/IH5045-394",
     "verified": "Donnée publique Nike"
   },
   {
@@ -29956,5 +29974,29 @@
     "image": "https://asset.promod.com/product/257293-gz-1795617326.jpg",
     "url": "https://www.promod.fr/fr-fr/t-shirt-court-decollete-dos-noir--p257293/",
     "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "snipes-d1916e4d215316db",
+    "name": "NRG CS Fleece Hoodie 2",
+    "brand": "Nike Nocta",
+    "store": "SNIPES",
+    "type": "hoodie",
+    "gender": "unisex",
+    "price": 119.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.snipes.com/images/f_auto,q_100/02605348_1/Nike-Nocta-NRG-CS-Fleece-Hoodie-2-noir",
+    "url": "https://www.snipes.com/fr-fr/p/nike-nocta-nrg-cs-fleece-hoodie-2-noir-100253",
+    "verified": "Donnée publique SNIPES"
   }
 ]
