@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-01T02:24:46.160554+00:00",
-  "count": 1224,
+  "updated_at": "2026-12-02T10:59:21.183659+00:00",
+  "count": 1219,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -25,7 +25,6 @@
   ],
   "providers_with_products": [
     "ASOS",
-    "Courir",
     "Gap",
     "Nike",
     "Promod",
@@ -33,11 +32,10 @@
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 3,
     "Gap": 3,
     "Nike": 3,
     "Promod": 12,
-    "SNIPES": 3
+    "SNIPES": 1
   },
   "last_run_counts": {
     "Nike": 3,
@@ -50,9 +48,9 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 3,
+    "SNIPES": 1,
     "Celio": 0,
-    "Courir": 3,
+    "Courir": 0,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -116,8 +114,11 @@
       ]
     },
     "Courir": {
-      "fetched_pages": 5,
-      "errors": []
+      "fetched_pages": 0,
+      "errors": [
+        "https://www.courir.com/fr/c/homme/chaussures/sneakers/: HTTPError",
+        "https://www.courir.com/fr/c/femme/chaussures/sneakers/: HTTPError"
+      ]
     },
     "Decathlon": {
       "fetched_pages": 0,
