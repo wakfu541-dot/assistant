@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-02T10:59:21.183659+00:00",
+  "updated_at": "2026-12-03T15:08:45.554879+00:00",
   "count": 1219,
   "providers_tried": [
     "ASOS",
@@ -25,20 +25,20 @@
   ],
   "providers_with_products": [
     "ASOS",
+    "Courir",
     "Gap",
     "Nike",
-    "Promod",
-    "SNIPES"
+    "Promod"
   ],
   "provider_counts": {
     "ASOS": 1200,
+    "Courir": 3,
     "Gap": 3,
-    "Nike": 3,
-    "Promod": 12,
-    "SNIPES": 1
+    "Nike": 1,
+    "Promod": 12
   },
   "last_run_counts": {
-    "Nike": 3,
+    "Nike": 1,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -48,9 +48,9 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 1,
+    "SNIPES": 0,
     "Celio": 0,
-    "Courir": 0,
+    "Courir": 3,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -84,7 +84,9 @@
     },
     "BSTN": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=Arc´teryx: UnicodeEncodeError"
+      ]
     },
     "Size?": {
       "fetched_pages": 0,
@@ -102,8 +104,9 @@
       "errors": []
     },
     "SNIPES": {
-      "fetched_pages": 5,
+      "fetched_pages": 0,
       "errors": [
+        "https://www.snipes.com/fr-fr/c/vetements-81: TimeoutError",
         "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
       ]
     },
@@ -114,11 +117,8 @@
       ]
     },
     "Courir": {
-      "fetched_pages": 0,
-      "errors": [
-        "https://www.courir.com/fr/c/homme/chaussures/sneakers/: HTTPError",
-        "https://www.courir.com/fr/c/femme/chaussures/sneakers/: HTTPError"
-      ]
+      "fetched_pages": 5,
+      "errors": []
     },
     "Decathlon": {
       "fetched_pages": 0,
