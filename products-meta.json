@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-03T15:08:45.554879+00:00",
-  "count": 1219,
+  "updated_at": "2026-12-04T13:28:58.801668+00:00",
+  "count": 1220,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -34,11 +34,11 @@
     "ASOS": 1200,
     "Courir": 3,
     "Gap": 3,
-    "Nike": 1,
+    "Nike": 2,
     "Promod": 12
   },
   "last_run_counts": {
-    "Nike": 1,
+    "Nike": 2,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -84,9 +84,7 @@
     },
     "BSTN": {
       "fetched_pages": 5,
-      "errors": [
-        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=Arc´teryx: UnicodeEncodeError"
-      ]
+      "errors": []
     },
     "Size?": {
       "fetched_pages": 0,
