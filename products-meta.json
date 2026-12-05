@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-04T13:28:58.801668+00:00",
+  "updated_at": "2026-12-05T07:58:22.409061+00:00",
   "count": 1220,
   "providers_tried": [
     "ASOS",
@@ -28,17 +28,19 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod"
+    "Promod",
+    "SNIPES"
   ],
   "provider_counts": {
     "ASOS": 1200,
     "Courir": 3,
     "Gap": 3,
-    "Nike": 2,
-    "Promod": 12
+    "Nike": 1,
+    "Promod": 12,
+    "SNIPES": 1
   },
   "last_run_counts": {
-    "Nike": 2,
+    "Nike": 1,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -48,7 +50,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 0,
+    "SNIPES": 1,
     "Celio": 0,
     "Courir": 3,
     "Decathlon": 0,
@@ -84,7 +86,9 @@
     },
     "BSTN": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=Drôle%20de%20Monsieur: UnicodeEncodeError"
+      ]
     },
     "Size?": {
       "fetched_pages": 0,
@@ -102,10 +106,10 @@
       "errors": []
     },
     "SNIPES": {
-      "fetched_pages": 0,
+      "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/vetements-81: TimeoutError",
-        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
+        "https://www.snipes.com/fr-fr/p/nike-pregame-fleece-full-zip-hoodie-noir-105405: TimeoutError"
       ]
     },
     "Celio": {
@@ -136,7 +140,7 @@
       "fetched_pages": 0,
       "errors": [
         "https://www.zalando.fr/catalogue/: HTTPError",
-        "https://www.zalando.fr/homme/: HTTPError"
+        "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
     "Foot Locker": {
