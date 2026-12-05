@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-05T07:58:22.409061+00:00",
+  "updated_at": "2026-12-05T20:39:12.367308+00:00",
   "count": 1220,
   "providers_tried": [
     "ASOS",
@@ -28,19 +28,17 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod",
-    "SNIPES"
+    "Promod"
   ],
   "provider_counts": {
     "ASOS": 1200,
     "Courir": 3,
     "Gap": 3,
-    "Nike": 1,
-    "Promod": 12,
-    "SNIPES": 1
+    "Nike": 2,
+    "Promod": 12
   },
   "last_run_counts": {
-    "Nike": 1,
+    "Nike": 2,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -50,7 +48,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 1,
+    "SNIPES": 0,
     "Celio": 0,
     "Courir": 3,
     "Decathlon": 0,
@@ -86,9 +84,7 @@
     },
     "BSTN": {
       "fetched_pages": 5,
-      "errors": [
-        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=Drôle%20de%20Monsieur: UnicodeEncodeError"
-      ]
+      "errors": []
     },
     "Size?": {
       "fetched_pages": 0,
@@ -108,8 +104,8 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
-        "https://www.snipes.com/fr-fr/p/nike-pregame-fleece-full-zip-hoodie-noir-105405: TimeoutError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: TimeoutError",
+        "https://www.snipes.com/fr-fr/p/new-balance-trackside-fleece-pant-pink-100600: TimeoutError"
       ]
     },
     "Celio": {
@@ -139,8 +135,8 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: HTTPError",
-        "https://www.zalando.fr/homme/: TimeoutError"
+        "https://www.zalando.fr/catalogue/: TimeoutError",
+        "https://www.zalando.fr/homme/: HTTPError"
       ]
     },
     "Foot Locker": {
@@ -148,8 +144,10 @@
       "errors": []
     },
     "Spartoo": {
-      "fetched_pages": 1,
-      "errors": []
+      "fetched_pages": 0,
+      "errors": [
+        "https://www.spartoo.com/: URLError"
+      ]
     }
   },
   "note": "Aucun compte, aucune clé API, aucune image inventée. Les sites qui refusent les requêtes publiques sont laissés de côté."
