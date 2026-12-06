@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-05T20:39:12.367308+00:00",
+  "updated_at": "2026-12-06T07:44:25.383002+00:00",
   "count": 1220,
   "providers_tried": [
     "ASOS",
@@ -28,17 +28,19 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod"
+    "Promod",
+    "SNIPES"
   ],
   "provider_counts": {
     "ASOS": 1200,
     "Courir": 3,
     "Gap": 3,
-    "Nike": 2,
-    "Promod": 12
+    "Nike": 1,
+    "Promod": 12,
+    "SNIPES": 1
   },
   "last_run_counts": {
-    "Nike": 2,
+    "Nike": 1,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -48,7 +50,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 0,
+    "SNIPES": 1,
     "Celio": 0,
     "Courir": 3,
     "Decathlon": 0,
@@ -104,8 +106,8 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: TimeoutError",
-        "https://www.snipes.com/fr-fr/p/new-balance-trackside-fleece-pant-pink-100600: TimeoutError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
+        "https://www.snipes.com/fr-fr/p/new-balance-530-beige-46440: TimeoutError"
       ]
     },
     "Celio": {
@@ -144,10 +146,8 @@
       "errors": []
     },
     "Spartoo": {
-      "fetched_pages": 0,
-      "errors": [
-        "https://www.spartoo.com/: URLError"
-      ]
+      "fetched_pages": 1,
+      "errors": []
     }
   },
   "note": "Aucun compte, aucune clé API, aucune image inventée. Les sites qui refusent les requêtes publiques sont laissés de côté."
