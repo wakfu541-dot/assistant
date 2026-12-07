@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-06T20:39:59.022867+00:00",
-  "count": 1224,
+  "updated_at": "2026-12-07T08:27:12.457134+00:00",
+  "count": 1223,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -37,7 +37,7 @@
     "Gap": 3,
     "Nike": 3,
     "Promod": 12,
-    "SNIPES": 3
+    "SNIPES": 2
   },
   "last_run_counts": {
     "Nike": 3,
@@ -50,7 +50,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 3,
+    "SNIPES": 2,
     "Celio": 0,
     "Courir": 3,
     "Decathlon": 0,
@@ -86,9 +86,7 @@
     },
     "BSTN": {
       "fetched_pages": 5,
-      "errors": [
-        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=Comme%20des%20Garçons%20Parfum: UnicodeEncodeError"
-      ]
+      "errors": []
     },
     "Size?": {
       "fetched_pages": 0,
@@ -99,11 +97,15 @@
     },
     "boohooMAN": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://www.boohooman.com/fr/categories/vetements-homme-grande-taille-survêtements: UnicodeEncodeError"
+      ]
     },
     "Boohoo": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://fr.boohoo.com/categories/womens-dresses-red-dresses: HTTPError"
+      ]
     },
     "SNIPES": {
       "fetched_pages": 5,
@@ -138,8 +140,8 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: TimeoutError",
-        "https://www.zalando.fr/homme/: HTTPError"
+        "https://www.zalando.fr/catalogue/: HTTPError",
+        "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
     "Foot Locker": {
