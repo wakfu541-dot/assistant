@@ -29551,34 +29551,9 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "courir-4fe79adc9e01a18c",
-    "name": "AIR JORDAN 1 LOW",
-    "brand": "JORDAN",
-    "store": "Courir",
-    "type": "dress",
-    "gender": "homme",
-    "price": 130.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "streetwear"
-    ],
-    "colors": [
-      "blanc",
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw1f4a70fc/images/hi-res/001607745_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/jordan-air-jordan-1-low-1607745.html",
-    "verified": "Donnée publique Courir"
-  },
-  {
-    "id": "courir-7d2ddb5fa12dd6a6",
-    "name": "1000",
-    "brand": "NEW BALANCE",
+    "id": "courir-1ab79c5a4345cb31",
+    "name": "CLOUDTILT",
+    "brand": "ON RUNNING",
     "store": "Courir",
     "type": "sneakers",
     "gender": "homme",
@@ -29586,24 +29561,22 @@
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "streetwear"
+      "streetwear",
+      "sport"
     ],
-    "colors": [
-      "noir",
-      "rose"
-    ],
+    "colors": [],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw303b5c90/images/hi-res/001608249_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/new-balance-1000-1608249.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw45925743/images/hi-res/001519153_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/on-running-cloudtilt-1519153.html",
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "courir-e99626f03537b558",
-    "name": "AIR FORCE 1 LOW TECH",
-    "brand": "NIKE",
+    "id": "courir-6917a2228f421b28",
+    "name": "GEL-NYC",
+    "brand": "ASICS",
     "store": "Courir",
     "type": "sneakers",
     "gender": "homme",
@@ -29614,49 +29587,98 @@
       "streetwear"
     ],
     "colors": [
-      "noir",
-      "blanc"
+      "gris"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dwc8a115cb/images/hi-res/001607660_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/nike-air-force-1-low-tech-1607660.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw1cb84e4d/images/hi-res/001517823_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/asics-gel-nyc-1517823.html",
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "gap-6a342f5ba1743cfd",
-    "name": "T-shirt à texture gaufrée",
+    "id": "courir-731f8560bd4cf52b",
+    "name": "HANDBALL SPEZIAL",
+    "brand": "ADIDAS ORIGINALS",
+    "store": "Courir",
+    "type": "sneakers",
+    "gender": "homme",
+    "price": 110.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "streetwear"
+    ],
+    "colors": [
+      "blanc",
+      "kaki"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dwd16a9747/images/hi-res/001608474_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/adidas-originals-handball-spezial-leather-1608474.html",
+    "verified": "Donnée publique Courir"
+  },
+  {
+    "id": "gap-9ba573a69dbce3f4",
+    "name": "Pull en maille CashSoft",
     "brand": "GAP",
     "store": "Gap",
     "type": "longsleeve",
     "gender": "homme",
-    "price": 24.49,
+    "price": 45.49,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "gris"
+      "vert"
+    ],
+    "fits": [
+      "straight",
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/MF7xIWH4NWNGgjfo_RP_g_0ZzvbDMXjochdwRIjbdvI/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzA2NmQwMDAyLTRjYjMtNDU5ZC04ZjE3LWU1Y2RjM2RmMGI3ZTQyYTRkODNmYTA2MTdmYmQ0NTAyNGNlMjI1OTk4YTdkLTMwMDA2NS5qcGc=",
+    "url": "https://www.gap-france.fr/pull-en-maille-cashsoft-2",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "gap-9ac254194ed728ef",
+    "name": "T-shirt en maille gaufrée avec logo",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "longsleeve",
+    "gender": "homme",
+    "price": 27.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "marron"
     ],
     "fits": [
       "straight"
     ],
     "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/2lbYayr8uEUFRHwwoA0zvpgEGfsdHAjdQSv1DTM5gfk/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2VhYjYzMWZiLTk0YWMtNGE5NS1iMjUzLTVhMmNkNTBmODU5NjBkNWIzNjk2Y2Y1ZTViZDRmMzI4MGE4M2M5MjcwZmUzLTM2Nzk0NS5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-a-texture-gaufree-25",
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/1ii9dNIIH9dD3UINwfzX8PsAVMjoAQdBkgayVObA6S8/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2UzYzI3N2I3LTc5MDMtNDVlZS1hNjg3LTQzMzFiNzg2NjQ1ZTRkMDJmZjE0MzMzZGQ1ZjVhMzY0ZjViOWFlY2RiN2M5LTE3MDk5Ny5qcGc=",
+    "url": "https://www.gap-france.fr/t-shirt-en-maille-gaufree-avec-logo-4",
     "verified": "Donnée publique Gap"
   },
   {
-    "id": "gap-4074c7129e15892d",
-    "name": "T-shirt",
+    "id": "gap-a828e6e20e561e17",
+    "name": "Sweat avec logo",
     "brand": "GAP",
     "store": "Gap",
-    "type": "tshirt",
+    "type": "sweatshirt",
     "gender": "homme",
-    "price": 13.99,
+    "price": 29.11,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -29664,77 +29686,29 @@
       "casual"
     ],
     "colors": [
-      "noir"
+      "vert"
     ],
     "fits": [
-      "cropped"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/L_Of7DxDCPdh34K5nxdXmJyVIp_r4ktqk-3V0f2uCe8/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2YwNDZkNWY0LWNjMzEtNGQxYy05NTdhLTUzNGNmMDljNWRhZTQ4NWFhZDZlNWM0MDE1OTFkYzI5ODdiMmUzZjgxZGUxLTIzMDAzLmpwZw==",
-    "url": "https://www.gap-france.fr/t-shirt-30",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-ede42c8318ae0803",
-    "name": "T-shirt",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "tshirt",
-    "gender": "homme",
-    "price": 13.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "minimal",
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "cropped"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/iixSDFzBwS5KQyvBURujc7ikrlD_pFodOk2A1aqms1w/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2U0YTlkZDg4LWIwNjEtNDYwYS04NDhmLTAzZTE4MzQxMjM3YjkyMzIyN2ZkOTA4NDQ1Yjc5Zjc0ZWI0MDIyOGU4YzA1LTQwMDAxMi5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-31",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "nike-b7cb3aade1ad3778",
-    "name": "Veste Storm-FIT ADV Nike Tech SF3 pour homme - Noir/College Grey/Noir - Size 3XL",
-    "brand": "Nike",
-    "store": "Nike",
-    "type": "jacket",
-    "gender": "homme",
-    "price": 249.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "sport"
-    ],
-    "colors": [
-      "noir",
-      "gris"
-    ],
-    "fits": [
+      "relaxed",
       "regular"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/dfa3de44-83cf-46be-a755-87f6dc54dadb/M+NK+TCH+SFADV+DRY+CITY+JKT.png",
-    "url": "https://www.nike.com/fr/t/veste-storm-fit-adv-nike-tech-sf3-pour-homme-hHUEa1qY/IF1317-010",
-    "verified": "Donnée publique Nike"
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/78xJrQtzjaf-qAwOsKaIsveTKzMLew8thcyVyNEFm2w/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2VmMjZhYmY2LTExZmItNDdkOC1iYmU5LWEzMGE3YjhkNjE4MmRhYTBmMDY4YjkyMzBjOWE5NTYyYjNmNDRhOTk2YmEzLTM4NTM0Mi5qcGc=",
+    "url": "https://www.gap-france.fr/sweat-avec-logo-378",
+    "verified": "Donnée publique Gap"
   },
   {
-    "id": "nike-2fecdbaed5dbe7c4",
-    "name": "Pantalon de foot Nike Academy Dri-FIT pour homme - Noir/Noir/Blanc - Size 3XL",
+    "id": "nike-1a52056c5f3ed6a6",
+    "name": "Pantalon en molleton oversize Nike Sportswear Club pour homme - Noir/Noir/Blanc - Size 3XL",
     "brand": "Nike",
     "store": "Nike",
-    "type": "pants",
+    "type": "jogger",
     "gender": "homme",
-    "price": 44.99,
+    "price": 54.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
+      "streetwear",
       "sport"
     ],
     "colors": [
@@ -29742,37 +29716,12 @@
       "blanc"
     ],
     "fits": [
-      "regular"
+      "oversize",
+      "slim"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/dc6ecd13-ec27-4120-b06b-23d44d581b5d/M+NK+DF+ACD25+TRK+PANT+WP+BR.png",
-    "url": "https://www.nike.com/fr/t/pantalon-de-foot-nike-academy-dri-fit-pour-homme-LPHaSoN3/HJ3780-010",
-    "verified": "Donnée publique Nike"
-  },
-  {
-    "id": "nike-9e408188a0ea277b",
-    "name": "Pantalon de trail Dri-FIT ACG Dawn Range pour homme - Noir/Anthracite/Summit White - Size 2XL",
-    "brand": "Nike",
-    "store": "Nike",
-    "type": "pants",
-    "gender": "homme",
-    "price": 104.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "sport",
-      "outdoor"
-    ],
-    "colors": [
-      "noir",
-      "blanc"
-    ],
-    "fits": [
-      "tapered"
-    ],
-    "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/cefe8a21-a08b-44e1-8e79-b9f9197b5631/M+ACG+DF+DAWN+RANGE+PANT.png",
-    "url": "https://www.nike.com/fr/t/pantalon-de-trail-dri-fit-acg-dawn-range-pour-homme-Zeulg39O/IO9665-010",
+    "image": "https://static.nike.com/a/images/t_default/efcf88d9-3253-4264-890e-2e254453aee1/M+NK+CLUB+OS+FT+PANT.png",
+    "url": "https://www.nike.com/fr/t/pantalon-en-molleton-oversize-nike-sportswear-club-pour-homme-UZlPEbJx/IF0721-010",
     "verified": "Donnée publique Nike"
   },
   {
@@ -29824,30 +29773,6 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-eaf9a662918b6bc0",
-    "name": "Pantalon à sequins Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "pants",
-    "gender": "femme",
-    "price": 59.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/258620-gz-1795604704.jpg",
-    "url": "https://www.promod.fr/fr-fr/pantalon-a-sequins-femme-noir--p258620/",
-    "verified": "Donnée publique Promod"
-  },
-  {
     "id": "promod-72f075d374210014",
     "name": "Pull court détail dentelle",
     "brand": "Promod",
@@ -29872,32 +29797,8 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-31262a4c0546c06d",
-    "name": "Pull fluffy recto-verso Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "pull",
-    "gender": "femme",
-    "price": 29.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "blanc"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/254599-lb1-1795079735.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-fluffy-recto-verso-femme-ecru--p254599/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "promod-1d1bb3e58e9ada72",
-    "name": "Pull manches courtes Femme",
+    "id": "promod-0eb26f3fe5f32eda",
+    "name": "Pull en maille compacte Femme",
     "brand": "Promod",
     "store": "Promod",
     "type": "pull",
@@ -29912,16 +29813,16 @@
       "noir"
     ],
     "fits": [
-      "cropped"
+      "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/254609-gz-1796221149.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-manches-courtes-femme-noir--p254609/",
+    "image": "https://asset.promod.com/product/260631-gz-1796050841.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-en-maille-compacte-femme-noir--p260631/",
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-2016e47b74607eb7",
-    "name": "Pull à manches ballon Femme",
+    "id": "promod-08335018d6b0fb6b",
+    "name": "Pull rayé à sequins brodés",
     "brand": "Promod",
     "store": "Promod",
     "type": "pull",
@@ -29932,13 +29833,39 @@
     "styles": [
       "casual"
     ],
-    "colors": [],
+    "colors": [
+      "gris"
+    ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/254623-gz-1796221149.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-a-manches-ballon-femme-brique--p254623/",
+    "image": "https://asset.promod.com/product/254601-gz-1792585612.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-raye-a-sequins-brodes-gris-fonce--p254601/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-d4cc7f3d2a4addc5",
+    "name": "Pull à boutons bijoux Femme",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "pull",
+    "gender": "femme",
+    "price": 39.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/254602-gz-1795441878.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-a-boutons-bijoux-femme-noir--p254602/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29961,30 +29888,6 @@
     "sizes": [],
     "image": "https://asset.promod.com/product/264500-gz-1795685294.jpg",
     "url": "https://www.promod.fr/fr-fr/jupe-midi-en-satin-bambi-imprime-ocre--p264500/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "promod-7977d7391c1c26b3",
-    "name": "Jupe midi en satin léopard",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "skirt",
-    "gender": "femme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "chic"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/253556-gz-1795621922.jpg",
-    "url": "https://www.promod.fr/fr-fr/jupe-midi-en-satin-leopard-imprime-marron--p253556/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -30012,6 +29915,78 @@
     "verified": "Donnée publique Promod"
   },
   {
+    "id": "promod-c0c88dcb55566180",
+    "name": "Top à bretelles dentelle Femme",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "tank",
+    "gender": "femme",
+    "price": 13.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/260954-gz-1796119285.jpg",
+    "url": "https://www.promod.fr/fr-fr/top-a-bretelles-dentelle-femme-noir--p260954/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-256c44f2d987ef7d",
+    "name": "T-shirt côtelé",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "tshirt",
+    "gender": "femme",
+    "price": 15.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "blanc"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/260958-gz-1796119284.jpg",
+    "url": "https://www.promod.fr/fr-fr/t-shirt-cotele-blanc--p260958/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-80497459588d6568",
+    "name": "T-shirt côtelé",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "tshirt",
+    "gender": "femme",
+    "price": 15.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/260959-gz-1796390821.jpg",
+    "url": "https://www.promod.fr/fr-fr/t-shirt-cotele-noir--p260959/",
+    "verified": "Donnée publique Promod"
+  },
+  {
     "id": "promod-ba9e182b7d870544",
     "name": "T-shirt en dentelle Femme",
     "brand": "Promod",
@@ -30036,39 +30011,17 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-b3348eb6e6be45db",
-    "name": "T-shirt manches courtes Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "tshirt",
-    "gender": "femme",
-    "price": 22.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [],
-    "fits": [
-      "cropped"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/254757-gz-1795604704.jpg",
-    "url": "https://www.promod.fr/fr-fr/t-shirt-manches-courtes-femme-brique--p254757/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "snipes-2b0f7c6edfcc3d46",
-    "name": "Olivia Hooded Bomber Jacket",
-    "brand": "Zavetti Canada",
+    "id": "snipes-245d1aab076e294e",
+    "name": "PSG x SNIPES Workwear Jacket",
+    "brand": "PSG x SNIPES",
     "store": "SNIPES",
-    "type": "bomber",
+    "type": "jacket",
     "gender": "unisex",
-    "price": 149.99,
+    "price": 119.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
+      "workwear"
     ],
     "colors": [
       "noir"
@@ -30077,34 +30030,8 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02714369_1/Zavetti-Canada-Olivia-Hooded-Bomber-Jacket-noir",
-    "url": "https://www.snipes.com/fr-fr/p/zavetti-canada-olivia-hooded-bomber-jacket-noir-103554",
-    "verified": "Donnée publique SNIPES"
-  },
-  {
-    "id": "snipes-8b4e77f53ee153a9",
-    "name": "fitted crop top black white swirl",
-    "brand": "Off-White",
-    "store": "SNIPES",
-    "type": "tank",
-    "gender": "unisex",
-    "price": 74.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir",
-      "blanc",
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02987677_1/Off-White-fitted-crop-top-black-white-swirl-gris",
-    "url": "https://www.snipes.com/fr-fr/p/off-white-fitted-crop-top-black-white-swirl-gris-110098",
+    "image": "https://asset.snipes.com/images/f_auto,q_100/03028951_1/PSG-x-SNIPES-PSG-x-SNIPES-Workwear-Jacket-noir",
+    "url": "https://www.snipes.com/fr-fr/p/psg-x-snipes-psg-x-snipes-workwear-jacket-noir-110299",
     "verified": "Donnée publique SNIPES"
   }
 ]

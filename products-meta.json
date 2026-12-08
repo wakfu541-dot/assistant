@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-07T08:27:12.457134+00:00",
-  "count": 1223,
+  "updated_at": "2026-12-08T04:14:22.994547+00:00",
+  "count": 1220,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -35,12 +35,12 @@
     "ASOS": 1200,
     "Courir": 3,
     "Gap": 3,
-    "Nike": 3,
+    "Nike": 1,
     "Promod": 12,
-    "SNIPES": 2
+    "SNIPES": 1
   },
   "last_run_counts": {
-    "Nike": 3,
+    "Nike": 1,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -50,7 +50,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 2,
+    "SNIPES": 1,
     "Celio": 0,
     "Courir": 3,
     "Decathlon": 0,
@@ -97,15 +97,11 @@
     },
     "boohooMAN": {
       "fetched_pages": 5,
-      "errors": [
-        "https://www.boohooman.com/fr/categories/vetements-homme-grande-taille-survêtements: UnicodeEncodeError"
-      ]
+      "errors": []
     },
     "Boohoo": {
       "fetched_pages": 5,
-      "errors": [
-        "https://fr.boohoo.com/categories/womens-dresses-red-dresses: HTTPError"
-      ]
+      "errors": []
     },
     "SNIPES": {
       "fetched_pages": 5,
