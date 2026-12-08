@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-08T04:14:22.994547+00:00",
+  "updated_at": "2026-12-08T23:38:39.923492+00:00",
   "count": 1220,
   "providers_tried": [
     "ASOS",
@@ -33,14 +33,14 @@
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 3,
+    "Courir": 2,
     "Gap": 3,
-    "Nike": 1,
+    "Nike": 2,
     "Promod": 12,
     "SNIPES": 1
   },
   "last_run_counts": {
-    "Nike": 1,
+    "Nike": 2,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -52,7 +52,7 @@
     "Boohoo": 0,
     "SNIPES": 1,
     "Celio": 0,
-    "Courir": 3,
+    "Courir": 2,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -136,7 +136,7 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: HTTPError",
+        "https://www.zalando.fr/catalogue/: TimeoutError",
         "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
