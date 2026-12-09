@@ -29543,35 +29543,8 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "courir-c0950eecc2db5ae5",
-    "name": "CLOUDTILT REMIX",
-    "brand": "ON RUNNING",
-    "store": "Courir",
-    "type": "sneakers",
-    "gender": "homme",
-    "price": 170.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "streetwear",
-      "sport"
-    ],
-    "colors": [
-      "noir",
-      "blanc",
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw74577a7a/images/hi-res/001606031_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/on-running-cloudtilt-remix-1606031.html",
-    "verified": "Donnée publique Courir"
-  },
-  {
-    "id": "courir-47e2cf8e5abd7a04",
-    "name": "P-6000",
+    "id": "courir-e83eb2479591a80c",
+    "name": "AIR FORCE 1 LOW",
     "brand": "NIKE",
     "store": "Courir",
     "type": "sneakers",
@@ -29580,144 +29553,166 @@
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "streetwear",
-      "sport"
+      "streetwear"
     ],
-    "colors": [
-      "noir"
-    ],
+    "colors": [],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw19e4c14e/images/hi-res/001454547_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/nike-p-6000-1454547.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dwed520cf7/images/hi-res/001604725_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/nike-air-force-1-low-realtree-1604725.html",
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "gap-752778d088cf596d",
-    "name": "Sweat à capuche en French Terry avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "hoodie",
+    "id": "courir-c465b44327c09b76",
+    "name": "DUNK LOW",
+    "brand": "NIKE",
+    "store": "Courir",
+    "type": "sneakers",
     "gender": "homme",
-    "price": 48.99,
+    "price": 80.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
-    ],
-    "colors": [
-      "beige"
-    ],
-    "fits": [
-      "straight"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/HzeHLqSUM_1aMqkRVp_sWUHInnEzdH9paXpHhsD5Wcw/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzkzYTE1MGRhLThjMGMtNDUxNC1iNzhlLWEwNTI5ZWQ3ODJjYzZhN2E5YjM4Nzc4MzBlZTA1NmNjODk4ZmUzNDgzNTYzLTExMzQ1NC5qcGc=",
-    "url": "https://www.gap-france.fr/sweat-a-capuche-en-french-terry-avec-logo",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-2d3a3850b58330e4",
-    "name": "Sweat avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "sweatshirt",
-    "gender": "homme",
-    "price": 31.49,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "vert"
-    ],
-    "fits": [
-      "straight"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/125QH81925in1T_n0BLPg-owlIrOPsLWfilXE-wrn9M/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2U0NGViMWEyLTM3MWItNDZkYy1hMzIwLWQ4NjA0YjRlMTQyMmE2MDU1YTNlMDJjNTg4MzRhMWU1YzMwNjczYmY0MTg0LTExNDAzNi5qcGc=",
-    "url": "https://www.gap-france.fr/sweat-avec-logo-734",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-4950db07ec9543c6",
-    "name": "T-shirt Everyday Soft avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "tshirt",
-    "gender": "homme",
-    "price": 17.49,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "relaxed",
-      "straight",
-      "cropped"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/KkBHr4efnt7XASlycxq-adBfmSm3XhGgeFk2UwkEsLc/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzI5ZjljM2M4LThmNmItNGY1ZS1hNDM4LWY0YzdhMWFmMWNmNDgxZTliODNmMGNjZTIxZWYxMjhkOGRjYTYwNzE1MDZkLTY1OTcxOC5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-everyday-soft-avec-logo-23",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "nike-b5b22974d9507427",
-    "name": "Veste ample Storm-FIT Nike Windrunner pour homme - Noir/Blanc - Size 3XL",
-    "brand": "Nike",
-    "store": "Nike",
-    "type": "jacket",
-    "gender": "homme",
-    "price": 76.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
+      "streetwear"
     ],
     "colors": [
       "noir",
+      "blanc",
+      "beige"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw24763698/images/hi-res/001600880_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/nike-dunk-low-1600880.html",
+    "verified": "Donnée publique Courir"
+  },
+  {
+    "id": "gap-9ac254194ed728ef",
+    "name": "T-shirt en maille gaufrée avec logo",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "longsleeve",
+    "gender": "homme",
+    "price": 27.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "straight"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/1ii9dNIIH9dD3UINwfzX8PsAVMjoAQdBkgayVObA6S8/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2UzYzI3N2I3LTc5MDMtNDVlZS1hNjg3LTQzMzFiNzg2NjQ1ZTRkMDJmZjE0MzMzZGQ1ZjVhMzY0ZjViOWFlY2RiN2M5LTE3MDk5Ny5qcGc=",
+    "url": "https://www.gap-france.fr/t-shirt-en-maille-gaufree-avec-logo-4",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "gap-51ff094a8b89c986",
+    "name": "T-shirt en maille gaufrée avec logo",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "longsleeve",
+    "gender": "homme",
+    "price": 24.49,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "rouge"
+    ],
+    "fits": [
+      "straight"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/VmHM-bZczI5r9Dr6JcrrQi3aNyb5_NNy-NlWXOL-3y0/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzgxMGUzNzc4LTM4ZTItNDJlZS04NzM0LWVjOTQzMzgzNmUwMTczMjJjOWI5NjU3OTU4YzA1NmZhZTJkYmNmMGRjNWQ2LTIzMzM4OC5qcGc=",
+    "url": "https://www.gap-france.fr/t-shirt-en-maille-gaufree-avec-logo-1",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "gap-12cacbc75d83608a",
+    "name": "Pantalon Relaxed Khakis",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "pants",
+    "gender": "homme",
+    "price": 41.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "bleu",
+      "bleu-marine",
+      "kaki"
+    ],
+    "fits": [
+      "wide",
+      "relaxed"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/z-P_JC9ia_lXMX3PRBIDVyRuFWGjb2RfBOx4zJ50cHs/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2JiOTUxNWQ5LWE4OWItNDg2Mi1iZjM4LThjZDA5OTBjNThlYTdlZGEwOTA1YjE3ZTNkZjYwYTJjNmQwMDFhYWY5M2RjLTY1MjU2LmpwZw==",
+    "url": "https://www.gap-france.fr/pantalon-relaxed-khakis-1",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "nike-5358690594292b7d",
+    "name": "Sweat à capuche et zip Nike Football Paris Saint-Germain Tech Fleece Windrunner pour homme - Old Royal/Blanc - Size 3XL",
+    "brand": "Nike",
+    "store": "Nike",
+    "type": "hoodie",
+    "gender": "homme",
+    "price": 94.49,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "sport"
+    ],
+    "colors": [
       "blanc"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/44c9d0ca-9e55-4980-91fc-480cfe38a4e3/M+NK+WR+WEATHERIZED+JKT.png",
-    "url": "https://www.nike.com/fr/t/veste-ample-storm-fit-nike-windrunner-pour-homme-JF7JRDRU/IM5769-010",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/158a7bcf-2780-40e3-89ba-fef217cce3ed/PSG+M+NK+TCH+FLC+FZ+WR+HOODIE.png",
+    "url": "https://www.nike.com/fr/t/sweat-a-capuche-et-zip-nike-football-paris-saint-germain-tech-fleece-windrunner-pour-homme-rWIkhF2I/II3210-417",
     "verified": "Donnée publique Nike"
   },
   {
-    "id": "nike-1a52056c5f3ed6a6",
-    "name": "Pantalon en molleton oversize Nike Sportswear Club pour homme - Noir/Noir/Blanc - Size 3XL",
+    "id": "nike-9e408188a0ea277b",
+    "name": "Pantalon de trail Dri-FIT ACG Dawn Range pour homme - Noir/Anthracite/Summit White - Size 2XL",
     "brand": "Nike",
     "store": "Nike",
-    "type": "jogger",
+    "type": "pants",
     "gender": "homme",
-    "price": 54.99,
+    "price": 104.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "streetwear",
-      "sport"
+      "sport",
+      "outdoor"
     ],
     "colors": [
       "noir",
       "blanc"
     ],
     "fits": [
-      "oversize",
-      "slim"
+      "tapered"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/efcf88d9-3253-4264-890e-2e254453aee1/M+NK+CLUB+OS+FT+PANT.png",
-    "url": "https://www.nike.com/fr/t/pantalon-en-molleton-oversize-nike-sportswear-club-pour-homme-UZlPEbJx/IF0721-010",
+    "image": "https://static.nike.com/a/images/t_default/cefe8a21-a08b-44e1-8e79-b9f9197b5631/M+ACG+DF+DAWN+RANGE+PANT.png",
+    "url": "https://www.nike.com/fr/t/pantalon-de-trail-dri-fit-acg-dawn-range-pour-homme-Zeulg39O/IO9665-010",
     "verified": "Donnée publique Nike"
   },
   {
@@ -29865,30 +29860,6 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-0eb26f3fe5f32eda",
-    "name": "Pull en maille compacte Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "pull",
-    "gender": "femme",
-    "price": 36.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/260631-gz-1796050841.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-en-maille-compacte-femme-noir--p260631/",
-    "verified": "Donnée publique Promod"
-  },
-  {
     "id": "promod-31262a4c0546c06d",
     "name": "Pull fluffy recto-verso Femme",
     "brand": "Promod",
@@ -29910,6 +29881,30 @@
     "sizes": [],
     "image": "https://asset.promod.com/product/254599-lb1-1795079735.jpg",
     "url": "https://www.promod.fr/fr-fr/pull-fluffy-recto-verso-femme-ecru--p254599/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-08335018d6b0fb6b",
+    "name": "Pull rayé à sequins brodés",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "pull",
+    "gender": "femme",
+    "price": 39.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/254601-gz-1792585612.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-raye-a-sequins-brodes-gris-fonce--p254601/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -30009,27 +30004,27 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "snipes-19aa6c76b1a08ca5",
-    "name": "Studio Fleece Mid Waist Oversized Crop Full Zip Hoodie",
-    "brand": "Nike",
+    "id": "snipes-4923ab7003951860",
+    "name": "PSG x SNIPES Denim Jacket",
+    "brand": "PSG x SNIPES",
     "store": "SNIPES",
-    "type": "hoodie",
+    "type": "jean",
     "gender": "unisex",
-    "price": 64.99,
+    "price": 99.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "streetwear"
+      "casual"
     ],
     "colors": [
-      "gris"
+      "noir"
     ],
     "fits": [
-      "oversize"
+      "regular"
     ],
     "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02631064_1/Nike-Studio-Fleece-Mid-Waist-Oversized-Crop-Full-Zip-Hoodie-gris",
-    "url": "https://www.snipes.com/fr-fr/p/nike-studio-fleece-mid-waist-oversized-crop-full-zip-hoodie-gris-101617",
+    "image": "https://asset.snipes.com/images/f_auto,q_100/03028954_1/PSG-x-SNIPES-PSG-x-SNIPES-Denim-Jacket-noir",
+    "url": "https://www.snipes.com/fr-fr/p/psg-x-snipes-psg-x-snipes-denim-jacket-noir-110306",
     "verified": "Donnée publique SNIPES"
   }
 ]

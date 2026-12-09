@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-08T23:38:39.923492+00:00",
+  "updated_at": "2026-12-09T12:48:01.992396+00:00",
   "count": 1220,
   "providers_tried": [
     "ASOS",
@@ -74,7 +74,10 @@
     },
     "C&A": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://www.c-and-a.com/fr/fr/shop/homme-vetements-basiques-t-shirts-polos: TimeoutError",
+        "https://www.c-and-a.com/fr/fr/shop/homme-vetements-t-shirts-polos-t-shirts?facets=SearchColour%3ABlanc&subseo=: TimeoutError"
+      ]
     },
     "Jules": {
       "fetched_pages": 5,
@@ -136,8 +139,8 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: TimeoutError",
-        "https://www.zalando.fr/homme/: TimeoutError"
+        "https://www.zalando.fr/catalogue/: HTTPError",
+        "https://www.zalando.fr/homme/: HTTPError"
       ]
     },
     "Foot Locker": {
