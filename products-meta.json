@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-09T12:48:01.992396+00:00",
+  "updated_at": "2026-12-10T03:16:05.905485+00:00",
   "count": 1220,
   "providers_tried": [
     "ASOS",
@@ -28,16 +28,14 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod",
-    "SNIPES"
+    "Promod"
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 2,
+    "Courir": 3,
     "Gap": 3,
     "Nike": 2,
-    "Promod": 12,
-    "SNIPES": 1
+    "Promod": 12
   },
   "last_run_counts": {
     "Nike": 2,
@@ -50,9 +48,9 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 1,
+    "SNIPES": 0,
     "Celio": 0,
-    "Courir": 2,
+    "Courir": 3,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -74,10 +72,7 @@
     },
     "C&A": {
       "fetched_pages": 5,
-      "errors": [
-        "https://www.c-and-a.com/fr/fr/shop/homme-vetements-basiques-t-shirts-polos: TimeoutError",
-        "https://www.c-and-a.com/fr/fr/shop/homme-vetements-t-shirts-polos-t-shirts?facets=SearchColour%3ABlanc&subseo=: TimeoutError"
-      ]
+      "errors": []
     },
     "Jules": {
       "fetched_pages": 5,
@@ -94,7 +89,7 @@
     "Size?": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.sizeofficial.fr/homme/: HTTPError",
+        "https://www.sizeofficial.fr/homme/: TimeoutError",
         "https://www.sizeofficial.fr/femme/: HTTPError"
       ]
     },
@@ -139,7 +134,7 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: HTTPError",
+        "https://www.zalando.fr/catalogue/: TimeoutError",
         "https://www.zalando.fr/homme/: HTTPError"
       ]
     },
