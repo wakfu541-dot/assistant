@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-10T03:16:05.905485+00:00",
-  "count": 1220,
+  "updated_at": "2026-12-11T05:57:57.657197+00:00",
+  "count": 1221,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -34,11 +34,11 @@
     "ASOS": 1200,
     "Courir": 3,
     "Gap": 3,
-    "Nike": 2,
+    "Nike": 3,
     "Promod": 12
   },
   "last_run_counts": {
-    "Nike": 2,
+    "Nike": 3,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -89,13 +89,15 @@
     "Size?": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.sizeofficial.fr/homme/: TimeoutError",
+        "https://www.sizeofficial.fr/homme/: HTTPError",
         "https://www.sizeofficial.fr/femme/: HTTPError"
       ]
     },
     "boohooMAN": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://www.boohooman.com/fr/categories/collections-homme-vêtements-de-sport-vêtements-de-gym-pantalons-de-jogging: UnicodeEncodeError"
+      ]
     },
     "Boohoo": {
       "fetched_pages": 5,
@@ -134,7 +136,7 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: TimeoutError",
+        "https://www.zalando.fr/catalogue/: HTTPError",
         "https://www.zalando.fr/homme/: HTTPError"
       ]
     },
