@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-11T05:57:57.657197+00:00",
+  "updated_at": "2026-12-12T05:57:22.497096+00:00",
   "count": 1221,
   "providers_tried": [
     "ASOS",
@@ -28,17 +28,19 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod"
+    "Promod",
+    "SNIPES"
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 3,
+    "Courir": 1,
     "Gap": 3,
-    "Nike": 3,
-    "Promod": 12
+    "Nike": 2,
+    "Promod": 12,
+    "SNIPES": 3
   },
   "last_run_counts": {
-    "Nike": 3,
+    "Nike": 2,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -48,9 +50,9 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 0,
+    "SNIPES": 3,
     "Celio": 0,
-    "Courir": 3,
+    "Courir": 1,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -84,7 +86,10 @@
     },
     "BSTN": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=´47: UnicodeEncodeError",
+        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=Comme%20des%20Garçons%20Play: UnicodeEncodeError"
+      ]
     },
     "Size?": {
       "fetched_pages": 0,
@@ -95,9 +100,7 @@
     },
     "boohooMAN": {
       "fetched_pages": 5,
-      "errors": [
-        "https://www.boohooman.com/fr/categories/collections-homme-vêtements-de-sport-vêtements-de-gym-pantalons-de-jogging: UnicodeEncodeError"
-      ]
+      "errors": []
     },
     "Boohoo": {
       "fetched_pages": 5,
@@ -137,7 +140,7 @@
       "fetched_pages": 0,
       "errors": [
         "https://www.zalando.fr/catalogue/: HTTPError",
-        "https://www.zalando.fr/homme/: HTTPError"
+        "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
     "Foot Locker": {
