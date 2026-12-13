@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-12T05:57:22.497096+00:00",
+  "updated_at": "2026-12-13T04:36:48.198188+00:00",
   "count": 1221,
   "providers_tried": [
     "ASOS",
@@ -86,10 +86,7 @@
     },
     "BSTN": {
       "fetched_pages": 5,
-      "errors": [
-        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=´47: UnicodeEncodeError",
-        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=Comme%20des%20Garçons%20Play: UnicodeEncodeError"
-      ]
+      "errors": []
     },
     "Size?": {
       "fetched_pages": 0,
@@ -109,7 +106,9 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
+        "https://www.snipes.com/fr-fr/p/nike-studio-fleece-mid-waist-oversized-crop-full-zip-hoodie-gris-101617: TimeoutError",
+        "https://www.snipes.com/fr-fr/p/new-balance-530-beige-46440: TimeoutError"
       ]
     },
     "Celio": {
