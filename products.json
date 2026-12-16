@@ -29577,55 +29577,29 @@
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "gap-435f10d83b29b9b1",
-    "name": "Veste matelassée Heavyweight",
+    "id": "gap-a8ffe08e3b8f1917",
+    "name": "Sweat avec logo",
     "brand": "GAP",
     "store": "Gap",
-    "type": "longsleeve",
+    "type": "sweatshirt",
     "gender": "homme",
-    "price": 118.99,
+    "price": 36.39,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "streetwear"
-    ],
-    "colors": [
-      "noir",
-      "vert"
-    ],
-    "fits": [
-      "oversize",
-      "slim"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/-rog4mFpxcP3v2P4zlZTOOCk0J6XmB0PJSoEArGxdxc/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzg3ODNjMDBiLWQ0NjgtNDVlMS05ZWVjLTQ5M2YxNjVhNWIwNjYyZDk2YjUwZDVjYjFlY2Q4Nzc3MjVhMTRkNzQyZGM1LTc1MTg3NS5qcGc=",
-    "url": "https://www.gap-france.fr/veste-matelassee-heavyweight-1",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-8bd56f468000e0f4",
-    "name": "Pantalon Relaxed Khakis",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "pants",
-    "gender": "homme",
-    "price": 41.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
+      "minimal",
       "casual"
     ],
     "colors": [
-      "marron",
-      "kaki"
+      "beige"
     ],
     "fits": [
-      "wide",
-      "relaxed"
+      "relaxed",
+      "regular"
     ],
     "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/ANM39Mr354LkxrSph6DZHf0Gi_-G8MnUXFnahrWbt7g/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzk3Yzc4YzY2LWMwMzgtNDNiNS1iMTVhLWMyMjQ1MDgzNDg0OTFlZWY3ODU1ZGJjOWZiNjIxYTI5MDdiY2RlNDMyNGE3LTE5ODY5OC5qcGc=",
-    "url": "https://www.gap-france.fr/pantalon-relaxed-khakis-3",
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/e4QyEHYaj8rtaHE4m54F9yS5tjQEofO0SZHZmtOEP6s/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzVlNGIxM2UwLTcxYmQtNDlhMi04ODkyLTljZTg2ZmJlNjQxNDg4MzhiMjlmY2NkMjM0NGZlYWY3ODY1Y2M4NGVjMmYwLTU0Nzc3NS5qcGc=",
+    "url": "https://www.gap-france.fr/sweat-avec-logo-383",
     "verified": "Donnée publique Gap"
   },
   {
@@ -29656,6 +29630,33 @@
     "verified": "Donnée publique Gap"
   },
   {
+    "id": "gap-057ff8f7c2cf69a8",
+    "name": "T-shirt Gap & The Simpsons Heavyweight unisex",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "tshirt",
+    "gender": "femme",
+    "price": 33.59,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "bleu",
+      "bleu-marine"
+    ],
+    "fits": [
+      "slim",
+      "straight",
+      "cropped"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/SotOm8XKQQx6eS-Wv3EBr_Lqo2Rlckm8iTFHoDxiHkk/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2JlMGU1ZjM2LTljMzItNDhlYi05MDk2LWZjMjdhNjBmNDE3MWFmNTY3NjlkNTAyNGYzZmMxN2JkMjNiZDMyNTkwMjU3LTM1MTgzLmpwZw==",
+    "url": "https://www.gap-france.fr/t-shirt-gap-the-simpsons-heavyweight-unisex-1",
+    "verified": "Donnée publique Gap"
+  },
+  {
     "id": "nike-b7cb3aade1ad3778",
     "name": "Veste Storm-FIT ADV Nike Tech SF3 pour homme - Noir/College Grey/Noir - Size 3XL",
     "brand": "Nike",
@@ -29681,42 +29682,16 @@
     "verified": "Donnée publique Nike"
   },
   {
-    "id": "nike-8fb2adb0a0dd296f",
-    "name": "Veste tissée Nike Air Max pour Homme - Wolf Grey/Cool Grey/Noir - Size 2XL",
+    "id": "nike-8066fc7abe6ed0d2",
+    "name": "Pantalon de running Dri-FIT ADV Nike AeroSwift pour homme - Noir/Summit White - Size 3XL",
     "brand": "Nike",
     "store": "Nike",
-    "type": "jacket",
+    "type": "pants",
     "gender": "homme",
-    "price": 129.99,
+    "price": 119.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir",
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/fc690e80-8a50-4487-a197-766db0b1c497/M+NSW+AIR+MAX+WVN+JACKET.png",
-    "url": "https://www.nike.com/fr/t/veste-tissee-nike-air-max-pour-homme-f6ADAVqm/IU5683-012",
-    "verified": "Donnée publique Nike"
-  },
-  {
-    "id": "nike-1a52056c5f3ed6a6",
-    "name": "Pantalon en molleton oversize Nike Sportswear Club pour homme - Noir/Noir/Blanc - Size 3XL",
-    "brand": "Nike",
-    "store": "Nike",
-    "type": "jogger",
-    "gender": "homme",
-    "price": 54.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "streetwear",
       "sport"
     ],
     "colors": [
@@ -29724,36 +29699,35 @@
       "blanc"
     ],
     "fits": [
-      "oversize",
       "slim"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/efcf88d9-3253-4264-890e-2e254453aee1/M+NK+CLUB+OS+FT+PANT.png",
-    "url": "https://www.nike.com/fr/t/pantalon-en-molleton-oversize-nike-sportswear-club-pour-homme-UZlPEbJx/IF0721-010",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/fd1d4f8c-957d-45f4-af25-689dd32344bf/M+NK+DFADV+AROSWFT+PANT.png",
+    "url": "https://www.nike.com/fr/t/pantalon-de-running-dri-fit-adv-nike-aeroswift-pour-homme-dsqfwVUV/FN3361-010",
     "verified": "Donnée publique Nike"
   },
   {
-    "id": "promod-9d40ad4c3a4f019b",
-    "name": "Cardigan frou-frou Femme",
+    "id": "promod-f62d306a15f4a8b0",
+    "name": "Robe courte en satin Femme",
     "brand": "Promod",
     "store": "Promod",
-    "type": "cardigan",
+    "type": "dress",
     "gender": "femme",
-    "price": 39.99,
+    "price": 49.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
+      "chic"
     ],
     "colors": [
       "noir"
     ],
     "fits": [
-      "regular"
+      "cropped"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/254585-gz-1793266537.jpg",
-    "url": "https://www.promod.fr/fr-fr/cardigan-frou-frou-femme-noir--p254585/",
+    "image": "https://asset.promod.com/product/255382-gz-1794479999.jpg",
+    "url": "https://www.promod.fr/fr-fr/robe-courte-en-satin-femme-noir--p255382/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29776,8 +29750,32 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/264421-su-1797241951.jpg",
+    "image": "https://asset.promod.com/product/264421-gz-1797420926.jpg",
     "url": "https://www.promod.fr/fr-fr/robe-longue-soyeuse-femme-noir--p264421/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-6de7c0c2d9a62bb2",
+    "name": "Blouson chaud en moumoute",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "jacket",
+    "gender": "femme",
+    "price": 59.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "blanc"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/253596-lb1-1790783403.jpg",
+    "url": "https://www.promod.fr/fr-fr/blouson-chaud-en-moumoute-imprime-ecru--p253596/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29802,30 +29800,6 @@
     "sizes": [],
     "image": "https://asset.promod.com/product/253437-gz-1787135127.jpg",
     "url": "https://www.promod.fr/fr-fr/blouson-chaud-reversible-marine--p253437/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "promod-921aaf43ce699858",
-    "name": "Veste courte croisée Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "jacket",
-    "gender": "femme",
-    "price": 69.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "multicolore"
-    ],
-    "fits": [
-      "cropped"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/253465-lb1-1790783388.jpg",
-    "url": "https://www.promod.fr/fr-fr/veste-courte-croisee-femme-imprime-multicolore--p253465/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29877,51 +29851,27 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-4c0b3a293a008e25",
-    "name": "Pantalon barrel chic Femme",
+    "id": "promod-4ffb7b1794de7e77",
+    "name": "Pantalon large uni Femme",
     "brand": "Promod",
     "store": "Promod",
     "type": "pants",
     "gender": "femme",
-    "price": 49.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "chic"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/255069-lb1-1795079746.jpg",
-    "url": "https://www.promod.fr/fr-fr/pantalon-barrel-chic-femme-noir--p255069/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "promod-3259a95985ef24b0",
-    "name": "Doudoune col fausse fourrure",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "puffer",
-    "gender": "femme",
-    "price": 89.99,
+    "price": 35.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "noir"
+      "gris"
     ],
     "fits": [
-      "regular"
+      "wide"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/253624-gz-1792576408.jpg",
-    "url": "https://www.promod.fr/fr-fr/doudoune-col-fausse-fourrure-noir--p253624/",
+    "image": "https://asset.promod.com/product/255017-gz-1787150949.jpg",
+    "url": "https://www.promod.fr/fr-fr/pantalon-large-uni-femme-gris-fonce--p255017/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29949,8 +29899,30 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-d12a82ec198805ad",
-    "name": "Pull sans manches Femme",
+    "id": "promod-f16f824aaa495731",
+    "name": "Pull manches courtes Femme",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "pull",
+    "gender": "femme",
+    "price": 29.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [],
+    "fits": [
+      "cropped"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/260636-gz-1796722648.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-manches-courtes-femme-parme--p260636/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-d58dae0dee595088",
+    "name": "Pull rayé à capuche Femme",
     "brand": "Promod",
     "store": "Promod",
     "type": "pull",
@@ -29962,14 +29934,14 @@
       "casual"
     ],
     "colors": [
-      "rose"
+      "violet"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/254560-gz-1790775405.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-sans-manches-femme-rose-pale--p254560/",
+    "image": "https://asset.promod.com/product/260646-gz-1796722648.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-raye-a-capuche-femme-raye-violet--p260646/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -30021,13 +29993,13 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "snipes-d1916e4d215316db",
-    "name": "NRG CS Fleece Hoodie 2",
-    "brand": "Nike Nocta",
+    "id": "snipes-2b0f7c6edfcc3d46",
+    "name": "Olivia Hooded Bomber Jacket",
+    "brand": "Zavetti Canada",
     "store": "SNIPES",
-    "type": "hoodie",
+    "type": "bomber",
     "gender": "unisex",
-    "price": 119.99,
+    "price": 149.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -30040,8 +30012,80 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02605348_1/Nike-Nocta-NRG-CS-Fleece-Hoodie-2-noir",
-    "url": "https://www.snipes.com/fr-fr/p/nike-nocta-nrg-cs-fleece-hoodie-2-noir-100253",
+    "image": "https://asset.snipes.com/images/f_auto,q_100/02714369_1/Zavetti-Canada-Olivia-Hooded-Bomber-Jacket-noir",
+    "url": "https://www.snipes.com/fr-fr/p/zavetti-canada-olivia-hooded-bomber-jacket-noir-103554",
+    "verified": "Donnée publique SNIPES"
+  },
+  {
+    "id": "snipes-e098e67ce193dfcb",
+    "name": "Slim Knit Essential Cardigan",
+    "brand": "Nike",
+    "store": "SNIPES",
+    "type": "cardigan",
+    "gender": "unisex",
+    "price": 74.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "rouge"
+    ],
+    "fits": [
+      "slim"
+    ],
+    "sizes": [],
+    "image": "https://asset.snipes.com/images/f_auto,q_100/02757159_1/Nike-Slim-Knit-Essential-Cardigan-rouge",
+    "url": "https://www.snipes.com/fr-fr/p/nike-slim-knit-essential-cardigan-rouge-105385",
+    "verified": "Donnée publique SNIPES"
+  },
+  {
+    "id": "snipes-3fd68c04144c4c0e",
+    "name": "PSG x SNIPES Knitted Rugby Shirt",
+    "brand": "PSG x SNIPES",
+    "store": "SNIPES",
+    "type": "shirt",
+    "gender": "unisex",
+    "price": 79.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.snipes.com/images/f_auto,q_100/03028956_1/PSG-x-SNIPES-PSG-x-SNIPES-Knitted-Rugby-Shirt-gris",
+    "url": "https://www.snipes.com/fr-fr/p/psg-x-snipes-psg-x-snipes-knitted-rugby-shirt-gris-110308",
+    "verified": "Donnée publique SNIPES"
+  },
+  {
+    "id": "snipes-de5cbae5a2810116",
+    "name": "Trackside Ringer T-Shirt",
+    "brand": "New Balance",
+    "store": "SNIPES",
+    "type": "tshirt",
+    "gender": "unisex",
+    "price": 39.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "rouge"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.snipes.com/images/f_auto,q_100/02694758_1/New-Balance-Trackside-Ringer-T-Shirt-rouge",
+    "url": "https://www.snipes.com/fr-fr/p/new-balance-trackside-ringer-t-shirt-rouge-102939",
     "verified": "Donnée publique SNIPES"
   }
 ]
