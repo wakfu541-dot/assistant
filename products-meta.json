@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-15T10:09:57.580174+00:00",
-  "count": 1222,
+  "updated_at": "2026-12-16T06:01:04.813672+00:00",
+  "count": 1221,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -37,7 +37,7 @@
     "Gap": 3,
     "Nike": 3,
     "Promod": 12,
-    "SNIPES": 2
+    "SNIPES": 1
   },
   "last_run_counts": {
     "Nike": 3,
@@ -50,7 +50,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 2,
+    "SNIPES": 1,
     "Celio": 0,
     "Courir": 2,
     "Decathlon": 0,
@@ -98,7 +98,7 @@
     "boohooMAN": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.boohooman.com/fr/categories/collections-homme-vêtements-de-sport-vêtements-de-gym-sweats-à-capuche-et-pulls: UnicodeEncodeError"
+        "https://www.boohooman.com/fr/categories/hommes-survêtements-grande-taille: UnicodeEncodeError"
       ]
     },
     "Boohoo": {
@@ -138,7 +138,7 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: HTTPError",
+        "https://www.zalando.fr/catalogue/: TimeoutError",
         "https://www.zalando.fr/homme/: HTTPError"
       ]
     },
