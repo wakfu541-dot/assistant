@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-18T05:32:30.352384+00:00",
-  "count": 1221,
+  "updated_at": "2026-12-18T19:05:42.211532+00:00",
+  "count": 1223,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -33,11 +33,11 @@
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 1,
+    "Courir": 2,
     "Gap": 3,
     "Nike": 3,
     "Promod": 12,
-    "SNIPES": 2
+    "SNIPES": 3
   },
   "last_run_counts": {
     "Nike": 3,
@@ -50,9 +50,9 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 2,
+    "SNIPES": 3,
     "Celio": 0,
-    "Courir": 1,
+    "Courir": 2,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -106,7 +106,8 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
+        "https://www.snipes.com/fr-fr/p/nike-studio-fleece-oversized-cropped-full-zip-hoodie-pink-101356: HTTPError"
       ]
     },
     "Celio": {
