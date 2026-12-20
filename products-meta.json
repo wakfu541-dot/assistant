@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-19T17:11:40.713504+00:00",
+  "updated_at": "2026-12-20T07:06:21.121179+00:00",
   "count": 1222,
   "providers_tried": [
     "ASOS",
@@ -52,7 +52,7 @@
     "Boohoo": 0,
     "SNIPES": 3,
     "Celio": 0,
-    "Courir": 2,
+    "Courir": 0,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -97,9 +97,7 @@
     },
     "boohooMAN": {
       "fetched_pages": 5,
-      "errors": [
-        "https://www.boohooman.com/fr/categories/hommes-survêtements-grande-taille: UnicodeEncodeError"
-      ]
+      "errors": []
     },
     "Boohoo": {
       "fetched_pages": 5,
@@ -108,7 +106,8 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
+        "https://www.snipes.com/fr-fr/p/adidas-originals-knitted-archive-track-top-brun-140366: TimeoutError"
       ]
     },
     "Celio": {
@@ -118,8 +117,11 @@
       ]
     },
     "Courir": {
-      "fetched_pages": 5,
-      "errors": []
+      "fetched_pages": 0,
+      "errors": [
+        "https://www.courir.com/fr/c/homme/chaussures/sneakers/: HTTPError",
+        "https://www.courir.com/fr/c/femme/chaussures/sneakers/: HTTPError"
+      ]
     },
     "Decathlon": {
       "fetched_pages": 0,

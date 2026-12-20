@@ -29579,17 +29579,65 @@
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "gap-1933e32f74953a01",
-    "name": "Sweat oversize avec logo",
+    "id": "gap-0cc4206a512bf58a",
+    "name": "Sweat à capuche en French Terry avec logo",
     "brand": "GAP",
     "store": "Gap",
-    "type": "sweatshirt",
+    "type": "hoodie",
     "gender": "homme",
-    "price": 48.74,
+    "price": 45.49,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "streetwear",
+      "casual"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "straight"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/eqh1_P_BbBXm8KGo-grkabC_L70-D2G5gMuR9dz2NnI/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzYxYWQyZTU1LWY0NTEtNDg5Zi1hNzgxLWQ4YWJhMmM2NGY5ZjRmYmZhYTM3ODc0M2FiMmE1NWY0M2MyMWU5YTZlMTQ4LTY1MjQ3NS5qcGc=",
+    "url": "https://www.gap-france.fr/sweat-a-capuche-en-french-terry-avec-logo-2",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "gap-9ba573a69dbce3f4",
+    "name": "Pull en maille CashSoft",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "longsleeve",
+    "gender": "homme",
+    "price": 42.24,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "vert"
+    ],
+    "fits": [
+      "straight",
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/MF7xIWH4NWNGgjfo_RP_g_0ZzvbDMXjochdwRIjbdvI/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzA2NmQwMDAyLTRjYjMtNDU5ZC04ZjE3LWU1Y2RjM2RmMGI3ZTQyYTRkODNmYTA2MTdmYmQ0NTAyNGNlMjI1OTk4YTdkLTMwMDA2NS5qcGc=",
+    "url": "https://www.gap-france.fr/pull-en-maille-cashsoft-2",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "gap-7ae94b909abe7c5d",
+    "name": "Pull en maille CashSoft",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "longsleeve",
+    "gender": "homme",
+    "price": 42.24,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
       "casual"
     ],
     "colors": [
@@ -29597,114 +29645,85 @@
       "bleu-marine"
     ],
     "fits": [
-      "oversize",
-      "slim"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/tIjHYlhVbwTs9iwmo7Uo-H1lBAUXMp0vaKEj4SgzArw/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzhmYmI0Mjk2LTIzNTktNGU2MC05MzUzLWQ2MjMyYjA3MTc0ZTgyZTJmNDRmYmNiMDUzZjRkYjhiMzJkMmNmYTc2NmVkLTk1OTAzOC5qcGc=",
-    "url": "https://www.gap-france.fr/sweat-oversize-avec-logo-111",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-50331597003f4081",
-    "name": "Sweat oversize avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "sweatshirt",
-    "gender": "homme",
-    "price": 48.74,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "streetwear",
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "oversize",
-      "slim"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/JOXsHFYPlXNsRixJkiqj4Kg_LDnFlWvNa_MmjOFzkec/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2E2MGU5ZWQyLTNjOTAtNDE3ZS1iMDg4LWRkMjM2ZjFlYmRkODg5NzEzOWMxZjczOWRjYzI3N2E0OTQ0ZTJhN2VmYmRiLTM5ODIxMC5qcGc=",
-    "url": "https://www.gap-france.fr/sweat-oversize-avec-logo-116",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-3a11d80c02cc7a92",
-    "name": "T-shirt Everyday Soft avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "tshirt",
-    "gender": "homme",
-    "price": 16.24,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "rouge"
-    ],
-    "fits": [
-      "relaxed",
       "straight",
-      "cropped"
+      "regular"
     ],
     "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/yvRHwmE4Lropx1WDwoyzRnTmXwl3JokUWGczCd0-cg8/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2FjMjdkM2QzLTQ4NGYtNDQ3YS04ZGJhLTQxMjEwMzc1N2M1MDk2OGQ2MzY2MjA2MDA0Y2ZmMWU3OTkwMWQ4ODZhNzgzLTM2NDcwNC5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-everyday-soft-avec-logo-19",
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/7rT7YirASVPqOeTlKexK53o5YMcXJs-ThKzSadbZXdw/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2Q2NDY0MDc3LTcxYWUtNDY3Yi05YzNkLWY0NWI0MWFmYjY3YTIwMzk4MzNjNDgxNTMyY2UzYTdmYjc0NTBjZTQ2YTM1LTM3Njk2Ny5qcGc=",
+    "url": "https://www.gap-france.fr/pull-en-maille-cashsoft-3",
     "verified": "Donnée publique Gap"
   },
   {
-    "id": "nike-e6293a373b178eff",
-    "name": "Veste Nike Windrunner Storm-FIT ADV pour homme - Noir/Noir/Blanc - Size 4XL Tall",
+    "id": "nike-d5110f0404ca2ab7",
+    "name": "Veste à zip et motifs réfléchissants Nike Football Paris Saint-Germain Tech Windrunner pour homme - Gridiron - Size 3XL",
     "brand": "Nike",
     "store": "Nike",
-    "type": "jacket",
+    "type": "hoodie",
     "gender": "homme",
-    "price": 83.99,
+    "price": 139.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
+      "sport",
+      "minimal"
     ],
-    "colors": [
-      "noir",
-      "blanc"
-    ],
+    "colors": [],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/328e385e-f56f-49d0-99f4-8a6df1c48706/M+NK+WR+RAIN+JKT.png",
-    "url": "https://www.nike.com/fr/t/veste-nike-windrunner-storm-fit-adv-pour-homme-ODb2by6d/IO4379-010",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c085f661-597f-4e17-bca3-e5cb6505d0aa/PSG+M+NK+TECHFLCWRFZJKT+REF+WP.png",
+    "url": "https://www.nike.com/fr/t/veste-a-zip-et-motifs-reflechissants-nike-football-paris-saint-germain-tech-windrunner-pour-homme-IYIDXgqT/IO3662-013",
     "verified": "Donnée publique Nike"
   },
   {
-    "id": "nike-a6312d6b98269f9e",
-    "name": "Veste de running imperméable Storm-FIT ADV Nike Stride pour homme - Noir - Size 2XL",
+    "id": "nike-9f9aeafb0b4ae89d",
+    "name": "Pantalon de foot Nike Sportswear Paris Saint-Germain City Style pour homme - Noir/Pink Beam - Size 3XL",
     "brand": "Nike",
     "store": "Nike",
-    "type": "jacket",
+    "type": "pants",
     "gender": "homme",
-    "price": 189.99,
+    "price": 66.49,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "sport"
     ],
     "colors": [
-      "noir"
+      "noir",
+      "rose"
     ],
     "fits": [
-      "cropped"
+      "regular"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9b6941be-b1a2-4230-bb73-1a3e96831fa7/M+NK+SFADV+STRIDE+WTRPRF+JKT.png",
-    "url": "https://www.nike.com/fr/t/veste-de-running-impermeable-storm-fit-adv-nike-stride-pour-homme-iYIor5z7/IH0757-010",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4b3979c8-7108-4009-94af-a020cc139504/PSG+M+NSW+CS+RUN+PANT+TA.png",
+    "url": "https://www.nike.com/fr/t/pantalon-de-foot-nike-sportswear-paris-saint-germain-city-style-pour-homme-0f1CpbFF/IO3458-010",
     "verified": "Donnée publique Nike"
+  },
+  {
+    "id": "promod-b86afe21bfba40aa",
+    "name": "Cardigan oversize Femme",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "cardigan",
+    "gender": "femme",
+    "price": 36.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "streetwear"
+    ],
+    "colors": [
+      "bleu"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/260627-gz-1796831278.jpg",
+    "url": "https://www.promod.fr/fr-fr/cardigan-oversize-femme-bleu--p260627/",
+    "verified": "Donnée publique Promod"
   },
   {
     "id": "promod-071cee65db125d75",
@@ -29731,27 +29750,27 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-c259d3d1035da3a1",
-    "name": "Pull / cardigan recto verso",
+    "id": "promod-f62d306a15f4a8b0",
+    "name": "Robe courte en satin Femme",
     "brand": "Promod",
     "store": "Promod",
-    "type": "cardigan",
+    "type": "dress",
     "gender": "femme",
-    "price": 36.99,
+    "price": 49.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
+      "chic"
     ],
     "colors": [
-      "rouge"
+      "noir"
     ],
     "fits": [
-      "regular"
+      "cropped"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/267088-su-1797524878.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-cardigan-recto-verso-rouge--p267088/",
+    "image": "https://asset.promod.com/product/255382-gz-1794479999.jpg",
+    "url": "https://www.promod.fr/fr-fr/robe-courte-en-satin-femme-noir--p255382/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29827,8 +29846,32 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-81e3bd940b682755",
-    "name": "Pull fin et pailleté Femme",
+    "id": "promod-b68f0d365290752e",
+    "name": "Pull en crochet bicolore Femme",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "pull",
+    "gender": "femme",
+    "price": 29.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "jaune"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/253060-gz-1790949298.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-en-crochet-bicolore-femme-raye-jaune--p253060/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-c7310851a72b5ccf",
+    "name": "Pull fin col roulé Femme",
     "brand": "Promod",
     "store": "Promod",
     "type": "pull",
@@ -29840,14 +29883,14 @@
       "casual"
     ],
     "colors": [
-      "kaki"
+      "noir"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/254496-gz-1791971584.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-fin-et-paillete-femme-kaki--p254496/",
+    "image": "https://asset.promod.com/product/260634-gz-1796119247.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-fin-col-roule-femme-noir--p260634/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29872,54 +29915,6 @@
     "sizes": [],
     "image": "https://asset.promod.com/product/260676-gz-1796119367.jpg",
     "url": "https://www.promod.fr/fr-fr/pull-leopard-manches-courtes-imprime-noir--p260676/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "promod-d58dae0dee595088",
-    "name": "Pull rayé à capuche Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "pull",
-    "gender": "femme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "violet"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/260646-gz-1796722648.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-raye-a-capuche-femme-raye-violet--p260646/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "promod-3bd3ee3451e18fdf",
-    "name": "Pull à carreaux argyll Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "pull",
-    "gender": "femme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu-marine"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/259346-lb1-1790783492.jpg",
-    "url": "https://www.promod.fr/fr-fr/pull-a-carreaux-argyll-femme-imprime-marine--p259346/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29993,73 +29988,75 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "snipes-3fd68c04144c4c0e",
-    "name": "PSG x SNIPES Knitted Rugby Shirt",
-    "brand": "PSG x SNIPES",
+    "id": "snipes-29dc54cd7c9b356d",
+    "name": "Olivia Hooded Bomber Jacket",
+    "brand": "Zavetti Canada",
     "store": "SNIPES",
-    "type": "shirt",
+    "type": "bomber",
     "gender": "unisex",
-    "price": 79.99,
+    "price": 149.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "gris"
+      "beige"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/03028956_1/PSG-x-SNIPES-PSG-x-SNIPES-Knitted-Rugby-Shirt-gris",
-    "url": "https://www.snipes.com/fr-fr/p/psg-x-snipes-psg-x-snipes-knitted-rugby-shirt-gris-110308",
+    "image": "https://asset.snipes.com/images/f_auto,q_100/02714367_1/Zavetti-Canada-Olivia-Hooded-Bomber-Jacket-beige",
+    "url": "https://www.snipes.com/fr-fr/p/zavetti-canada-olivia-hooded-bomber-jacket-beige-103555",
     "verified": "Donnée publique SNIPES"
   },
   {
-    "id": "snipes-916494a8941e27aa",
-    "name": "Sneaker Handball Spezial",
-    "brand": "adidas Originals",
+    "id": "snipes-e098e67ce193dfcb",
+    "name": "Slim Knit Essential Cardigan",
+    "brand": "Nike",
     "store": "SNIPES",
-    "type": "sneakers",
+    "type": "cardigan",
     "gender": "unisex",
-    "price": 109.99,
+    "price": 74.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "rouge"
+    ],
+    "fits": [
+      "slim"
+    ],
+    "sizes": [],
+    "image": "https://asset.snipes.com/images/f_auto,q_100/02757159_1/Nike-Slim-Knit-Essential-Cardigan-rouge",
+    "url": "https://www.snipes.com/fr-fr/p/nike-slim-knit-essential-cardigan-rouge-105385",
+    "verified": "Donnée publique SNIPES"
+  },
+  {
+    "id": "snipes-a60075083abc29fb",
+    "name": "Studio Fleece Medium Weight Oversized Crop Full Zip Hoodie",
+    "brand": "Nike",
+    "store": "SNIPES",
+    "type": "hoodie",
+    "gender": "unisex",
+    "price": 64.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "streetwear"
     ],
-    "colors": [],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02306705_1/adidas-Originals-Sneaker-Handball-Spezial-brun",
-    "url": "https://www.snipes.com/fr-fr/p/adidas-originals-handball-spezial-brun-30303",
-    "verified": "Donnée publique SNIPES"
-  },
-  {
-    "id": "snipes-89e36dd950f3391b",
-    "name": "Jumpman Short-Sleeve T-Shirt",
-    "brand": "Nike",
-    "store": "SNIPES",
-    "type": "tshirt",
-    "gender": "unisex",
-    "price": 29.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
     "colors": [
-      "blanc"
+      "noir"
     ],
     "fits": [
-      "regular"
+      "oversize"
     ],
     "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/01974142_1/Nike-Jumpman-Short-Sleeve-T-Shirt-blanc",
-    "url": "https://www.snipes.com/fr-fr/p/nike-jumpman-short-sleeve-t-shirt-blanc-2549",
+    "image": "https://asset.snipes.com/images/f_auto,q_100/02758041_1/Nike-Studio-Fleece-Medium-Weight-Oversized-Crop-Full-Zip-Hoodie-noir",
+    "url": "https://www.snipes.com/fr-fr/p/nike-studio-fleece-medium-weight-oversized-crop-full-zip-hoodie-noir-105550",
     "verified": "Donnée publique SNIPES"
   }
 ]
