@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-21T21:09:23.249661+00:00",
-  "count": 1222,
+  "updated_at": "2026-12-22T06:50:18.789414+00:00",
+  "count": 1220,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -28,16 +28,14 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod",
-    "SNIPES"
+    "Promod"
   ],
   "provider_counts": {
     "ASOS": 1200,
     "Courir": 2,
     "Gap": 3,
     "Nike": 3,
-    "Promod": 12,
-    "SNIPES": 2
+    "Promod": 12
   },
   "last_run_counts": {
     "Nike": 3,
@@ -50,7 +48,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 2,
+    "SNIPES": 0,
     "Celio": 0,
     "Courir": 2,
     "Decathlon": 0,
@@ -97,15 +95,18 @@
     },
     "boohooMAN": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://www.boohooman.com/fr/categories/vêtements-grands-hommes-chemises: UnicodeEncodeError"
+      ]
     },
     "Boohoo": {
       "fetched_pages": 5,
       "errors": []
     },
     "SNIPES": {
-      "fetched_pages": 5,
+      "fetched_pages": 0,
       "errors": [
+        "https://www.snipes.com/fr-fr/c/vetements-81: TimeoutError",
         "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
       ]
     },
@@ -137,7 +138,7 @@
       "fetched_pages": 0,
       "errors": [
         "https://www.zalando.fr/catalogue/: TimeoutError",
-        "https://www.zalando.fr/homme/: HTTPError"
+        "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
     "Foot Locker": {
