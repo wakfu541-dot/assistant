@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-24T06:18:11.087562+00:00",
-  "count": 1224,
+  "updated_at": "2026-12-24T18:53:05.800919+00:00",
+  "count": 1219,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -33,14 +33,14 @@
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 2,
+    "Courir": 1,
     "Gap": 3,
-    "Nike": 3,
+    "Nike": 1,
     "Promod": 12,
-    "SNIPES": 4
+    "SNIPES": 2
   },
   "last_run_counts": {
-    "Nike": 3,
+    "Nike": 1,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -50,9 +50,9 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 4,
+    "SNIPES": 2,
     "Celio": 0,
-    "Courir": 2,
+    "Courir": 1,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -106,7 +106,8 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
+        "https://www.snipes.com/fr-fr/p/new-balance-9060-brun-47532: TimeoutError"
       ]
     },
     "Celio": {
@@ -137,7 +138,7 @@
       "fetched_pages": 0,
       "errors": [
         "https://www.zalando.fr/catalogue/: TimeoutError",
-        "https://www.zalando.fr/homme/: HTTPError"
+        "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
     "Foot Locker": {
