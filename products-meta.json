@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-26T17:44:35.896586+00:00",
-  "count": 1218,
+  "updated_at": "2026-12-27T05:56:14.542515+00:00",
+  "count": 1222,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -28,17 +28,19 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod"
+    "Promod",
+    "SNIPES"
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 2,
+    "Courir": 3,
     "Gap": 3,
-    "Nike": 1,
-    "Promod": 12
+    "Nike": 2,
+    "Promod": 12,
+    "SNIPES": 2
   },
   "last_run_counts": {
-    "Nike": 1,
+    "Nike": 2,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -48,9 +50,9 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 0,
+    "SNIPES": 2,
     "Celio": 0,
-    "Courir": 2,
+    "Courir": 3,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -84,7 +86,9 @@
     },
     "BSTN": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://www.bstn.com/eu_fr/men/all-products?categories=Men~All%20Products&brand=Drôle%20de%20Monsieur: UnicodeEncodeError"
+      ]
     },
     "Size?": {
       "fetched_pages": 0,
@@ -99,12 +103,13 @@
     },
     "Boohoo": {
       "fetched_pages": 5,
-      "errors": []
+      "errors": [
+        "https://fr.boohoo.com/categories/black-friday-50-and-under: HTTPError"
+      ]
     },
     "SNIPES": {
-      "fetched_pages": 0,
+      "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/vetements-81: TimeoutError",
         "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
       ]
     },
@@ -135,7 +140,7 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: TimeoutError",
+        "https://www.zalando.fr/catalogue/: HTTPError",
         "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
