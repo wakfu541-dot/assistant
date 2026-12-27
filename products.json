@@ -29563,29 +29563,29 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "courir-1c6df5b5eec4484f",
-    "name": "AIR FORCE 1 LOW TECH",
-    "brand": "NIKE",
+    "id": "courir-35763829fd8015e0",
+    "name": "AIR JORDAN 1 LOW",
+    "brand": "JORDAN",
     "store": "Courir",
-    "type": "set",
+    "type": "sneakers",
     "gender": "homme",
-    "price": 130.0,
+    "price": 90.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "streetwear"
     ],
     "colors": [
-      "noir",
       "blanc",
-      "gris"
+      "vert",
+      "kaki"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw7bef58ce/images/hi-res/001612651_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/nike-air-force-1-low-tech-1612651.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dwa1e4f9b8/images/hi-res/001610601_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/jordan-air-jordan-1-low-1610601.html",
     "verified": "Donnée publique Courir"
   },
   {
@@ -29611,117 +29611,115 @@
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "courir-329ad32413ca4471",
-    "name": "P-6000",
-    "brand": "NIKE",
+    "id": "courir-6917a2228f421b28",
+    "name": "GEL-NYC",
+    "brand": "ASICS",
     "store": "Courir",
     "type": "sneakers",
-    "gender": "femme",
-    "price": 90.0,
+    "gender": "homme",
+    "price": 120.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "streetwear"
     ],
     "colors": [
-      "noir",
-      "blanc",
       "gris"
     ],
     "fits": [
-      "straight"
+      "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw71695232/images/hi-res/001610382_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/nike-p-6000-1610382.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw1cb84e4d/images/hi-res/001517823_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/asics-gel-nyc-1517823.html",
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "gap-fcd7d8df8128bcd1",
-    "name": "Sweat avec logo",
+    "id": "gap-ecfdac735245d3c4",
+    "name": "Veste matelassée Heavyweight",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "longsleeve",
+    "gender": "homme",
+    "price": 110.49,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "streetwear"
+    ],
+    "colors": [
+      "marron",
+      "vert"
+    ],
+    "fits": [
+      "oversize",
+      "slim"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/iq_2bcJlvAyr01YeeNdwtYw10USvYaks8wYtgeYe8WI/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2NkZjA3ZWQwLWZlZWQtNDE4OS1hNTA5LTM3NDBkMGY3MjczZDBlZmMxM2JkOTg3OWVkMjYxZWI3OTFjNWRkZDA0MGQyLTY0MDg3My5qcGc=",
+    "url": "https://www.gap-france.fr/veste-matelassee-heavyweight",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "gap-ddf33af76709a468",
+    "name": "Pantalon Relaxed Khakis",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "pants",
+    "gender": "homme",
+    "price": 38.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir",
+      "kaki"
+    ],
+    "fits": [
+      "wide",
+      "relaxed"
+    ],
+    "sizes": [],
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/JVg_APyzd9CS_TByy1dBSs8-fmfwJ4_Hlu_YyENxb6Y/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzNkY2QxYTdjLWM2MjItNDkxMC05NzVkLTE2NzcwZGZiNmFjZGI4ODVhMTdjOThjNTNhMTA4NDc1Mjk3NWJjNzY3Y2RiLTY1NjY1Ni5qcGc=",
+    "url": "https://www.gap-france.fr/pantalon-relaxed-khakis-2",
+    "verified": "Donnée publique Gap"
+  },
+  {
+    "id": "gap-25256823ff276283",
+    "name": "Sweat oversize avec logo",
     "brand": "GAP",
     "store": "Gap",
     "type": "sweatshirt",
     "gender": "homme",
-    "price": 42.24,
+    "price": 48.74,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
+      "streetwear",
       "casual"
     ],
     "colors": [
-      "gris"
+      "vert"
     ],
     "fits": [
-      "straight"
+      "oversize",
+      "slim"
     ],
     "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/LWgDzt8hdT9Ubz2Dmqt4rE68EyvUP8c7NxaT11T9rYA/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzI1MGUxYjhhLTliNDQtNGE2Mi05ZjQwLWY5YmQ4YTI2NjljMjY4NThkNjA3Y2JmY2MxOTQxZmMzZDg4Nzk1YjU2ZjdhLTg3MTg4NS5qcGc=",
-    "url": "https://www.gap-france.fr/sweat-avec-logo-757",
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/8OB5IhdjQcULyJ76vNib7c752idDHYLeQ9p9Vm3xuL0/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzUyODhiOTJlLWYyMWEtNDM5OS1hMDg1LTAwNWI1Y2EzYTIxNjc5ZGIzZjhhMzA0MjQwM2NlMzJjYTE4ZDFlZWU2NzY4LTIyMTkxMi5qcGc=",
+    "url": "https://www.gap-france.fr/sweat-oversize-avec-logo-112",
     "verified": "Donnée publique Gap"
   },
   {
-    "id": "gap-5ba88e5a456844ec",
-    "name": "T-shirt Everyday Soft avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "tshirt",
-    "gender": "homme",
-    "price": 16.24,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu",
-      "bleu-marine"
-    ],
-    "fits": [
-      "relaxed",
-      "straight",
-      "cropped"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/7aImetX_tmOJOZEhDFOZc_i099CmMYD2EQwcjIn4t_c/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzZhYjU1ODMwLTIxMDktNDdiMi05NDc2LTNkOWU0NDM0ZWQ1YzVhNThiYjM0MGU1OTM3NzY1NTU1MTAxNTRjZmMzZGIyLTkwMTU0Ny5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-everyday-soft-avec-logo-20",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-95a8ccdea871ced2",
-    "name": "T-shirt Everyday Soft avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "tshirt",
-    "gender": "homme",
-    "price": 16.24,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu",
-      "bleu-marine"
-    ],
-    "fits": [
-      "relaxed",
-      "straight",
-      "cropped"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/rl6N8II4Y4znksw8rTccBnF_DIxc92iprIM3MRsUfjI/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzEwZDc3MDM0LThlN2ItNDYzOS1iMjMyLWJjNTEzZjcyNDA0Mzc0MWYxY2YyYTI2YzRlYmFjMDY5YjBlYTcyZjJmZGYxLTE2Mzg1NS5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-everyday-soft-avec-logo-22",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "nike-b7cb3aade1ad3778",
-    "name": "Veste Storm-FIT ADV Nike Tech SF3 pour homme - Noir/College Grey/Noir - Size 3XL",
+    "id": "nike-db710cc4949fee86",
+    "name": "Veste de foot nationale Nike Dri-FIT FFF pour homme - Blackened Blue/Game Royal/Metallic Copper - Size 3XL",
     "brand": "Nike",
     "store": "Nike",
     "type": "jacket",
     "gender": "homme",
-    "price": 249.99,
+    "price": 83.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -29729,39 +29727,14 @@
     ],
     "colors": [
       "noir",
-      "gris"
+      "bleu"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/dfa3de44-83cf-46be-a755-87f6dc54dadb/M+NK+TCH+SFADV+DRY+CITY+JKT.png",
-    "url": "https://www.nike.com/fr/t/veste-storm-fit-adv-nike-tech-sf3-pour-homme-hHUEa1qY/IF1317-010",
-    "verified": "Donnée publique Nike"
-  },
-  {
-    "id": "nike-27f91ab6c4a86402",
-    "name": "Short de foot en maille Nike Dri-FIT Paris Saint-Germain Strike pour homme - Noir/Global Red/Global Red - Size 3XL",
-    "brand": "Nike",
-    "store": "Nike",
-    "type": "short",
-    "gender": "homme",
-    "price": 33.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "sport"
-    ],
-    "colors": [
-      "noir",
-      "rouge"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/15e54a20-867a-4f2b-976c-dd56098469f6/PSG+M+NK+DF+STRK+SHORT+KZ.png",
-    "url": "https://www.nike.com/fr/t/short-de-foot-en-maille-nike-dri-fit-paris-saint-germain-strike-pour-homme-5wBf56Wh/II2611-010",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/02f11c46-0ef4-46e1-bf19-3fd46edaeadb/FFF+M+NK+DF+KMC+NTL+ANT+JKT.png",
+    "url": "https://www.nike.com/fr/t/veste-de-foot-nationale-nike-dri-fit-fff-pour-homme-3F5TQk06/IH1763-498",
     "verified": "Donnée publique Nike"
   },
   {
@@ -29813,27 +29786,27 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-6de7c0c2d9a62bb2",
-    "name": "Blouson chaud en moumoute",
+    "id": "promod-9b4c782cb15dbb95",
+    "name": "Robe courte en jersey pailleté",
     "brand": "Promod",
     "store": "Promod",
-    "type": "jacket",
+    "type": "dress",
     "gender": "femme",
-    "price": 59.99,
+    "price": 39.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "blanc"
+      "gris"
     ],
     "fits": [
-      "regular"
+      "cropped"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/253596-lb1-1790783403.jpg",
-    "url": "https://www.promod.fr/fr-fr/blouson-chaud-en-moumoute-imprime-ecru--p253596/",
+    "image": "https://asset.promod.com/product/259461-gz-1796831278.jpg",
+    "url": "https://www.promod.fr/fr-fr/robe-courte-en-jersey-paillete-gris-clair--p259461/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29859,27 +29832,27 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-0c6f267422cb7047",
-    "name": "Jean taille haute Femme",
+    "id": "promod-bf39229991da2796",
+    "name": "Jean balloon à pois Femme",
     "brand": "Promod",
     "store": "Promod",
     "type": "jean",
     "gender": "femme",
-    "price": 49.99,
+    "price": 45.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "noir"
+      "multicolore"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/253984-gz-1791384314.jpg",
-    "url": "https://www.promod.fr/fr-fr/jean-taille-haute-femme-jean-noir--p253984/",
+    "image": "https://asset.promod.com/product/255071-gz-1796207904.jpg",
+    "url": "https://www.promod.fr/fr-fr/jean-balloon-a-pois-femme-imprime-multicolore--p255071/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29907,27 +29880,51 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-3f18d30327da0c20",
-    "name": "Pantalon barrel en velours",
+    "id": "promod-891b7aa622f7d8ad",
+    "name": "Pull polo rayé Femme",
     "brand": "Promod",
     "store": "Promod",
-    "type": "pants",
+    "type": "polo",
     "gender": "femme",
-    "price": 45.99,
+    "price": 36.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "preppy"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/254556-lb1-1793264872.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-polo-raye-femme-raye-gris--p254556/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-c7310851a72b5ccf",
+    "name": "Pull fin col roulé Femme",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "pull",
+    "gender": "femme",
+    "price": 25.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "jaune"
+      "noir"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/258456-gz-1796749070.jpg",
-    "url": "https://www.promod.fr/fr-fr/pantalon-barrel-en-velours-jaune-clair--p258456/",
+    "image": "https://asset.promod.com/product/260634-gz-1796119247.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-fin-col-roule-femme-noir--p260634/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -29955,7 +29952,7 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-f257852025ec9e91",
+    "id": "promod-c356a03a2a09da76",
     "name": "Chemise oversize rayée Femme",
     "brand": "Promod",
     "store": "Promod",
@@ -29968,38 +29965,14 @@
       "streetwear"
     ],
     "colors": [
-      "bleu"
+      "rose"
     ],
     "fits": [
       "oversize"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/261148-gz-1796722648.jpg",
-    "url": "https://www.promod.fr/fr-fr/chemise-oversize-rayee-femme-raye-bleu--p261148/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "promod-79f710927e1bdad2",
-    "name": "Mini-jupe ARCHIVES réédition",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "skirt",
-    "gender": "femme",
-    "price": 29.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/253567-lb1-1793982201.jpg",
-    "url": "https://www.promod.fr/fr-fr/mini-jupe-archives-reedition-carreaux-bleus--p253567/",
+    "image": "https://asset.promod.com/product/261279-gz-1797252294.jpg",
+    "url": "https://www.promod.fr/fr-fr/chemise-oversize-rayee-femme-raye-rose--p261279/",
     "verified": "Donnée publique Promod"
   },
   {
@@ -30051,35 +30024,11 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "snipes-29dc54cd7c9b356d",
-    "name": "Olivia Hooded Bomber Jacket",
-    "brand": "Zavetti Canada",
+    "id": "snipes-3fd68c04144c4c0e",
+    "name": "PSG x SNIPES Knitted Rugby Shirt",
+    "brand": "PSG x SNIPES",
     "store": "SNIPES",
-    "type": "bomber",
-    "gender": "unisex",
-    "price": 149.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "beige"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02714367_1/Zavetti-Canada-Olivia-Hooded-Bomber-Jacket-beige",
-    "url": "https://www.snipes.com/fr-fr/p/zavetti-canada-olivia-hooded-bomber-jacket-beige-103555",
-    "verified": "Donnée publique SNIPES"
-  },
-  {
-    "id": "snipes-57b8551e5b5c24ec",
-    "name": "Brooklyn Space Jam Fleece Full-Zip Cropped Hoodie",
-    "brand": "Nike",
-    "store": "SNIPES",
-    "type": "hoodie",
+    "type": "shirt",
     "gender": "unisex",
     "price": 79.99,
     "quality": 7,
@@ -30091,11 +30040,33 @@
       "gris"
     ],
     "fits": [
-      "cropped"
+      "regular"
     ],
     "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02754807_1/Nike-Brooklyn-Space-Jam-Fleece-Full-Zip-Cropped-Hoodie-gris",
-    "url": "https://www.snipes.com/fr-fr/p/nike-brooklyn-space-jam-fleece-full-zip-cropped-hoodie-gris-105206",
+    "image": "https://asset.snipes.com/images/f_auto,q_100/03028956_1/PSG-x-SNIPES-PSG-x-SNIPES-Knitted-Rugby-Shirt-gris",
+    "url": "https://www.snipes.com/fr-fr/p/psg-x-snipes-psg-x-snipes-knitted-rugby-shirt-gris-110308",
+    "verified": "Donnée publique SNIPES"
+  },
+  {
+    "id": "snipes-6f3730185ca05d0e",
+    "name": "Knitted Archive Track Top",
+    "brand": "adidas Originals",
+    "store": "SNIPES",
+    "type": "tank",
+    "gender": "unisex",
+    "price": 119.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://asset.snipes.com/images/f_auto,q_100/03221330_1/adidas-Originals-Knitted-Archive-Track-Top-brun",
+    "url": "https://www.snipes.com/fr-fr/p/adidas-originals-knitted-archive-track-top-brun-140366",
     "verified": "Donnée publique SNIPES"
   }
 ]
