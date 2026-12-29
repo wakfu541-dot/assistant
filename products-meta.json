@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-28T22:37:30.668831+00:00",
-  "count": 1220,
+  "updated_at": "2026-12-29T07:19:24.500844+00:00",
+  "count": 1219,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -35,12 +35,12 @@
     "ASOS": 1200,
     "Courir": 2,
     "Gap": 3,
-    "Nike": 2,
+    "Nike": 1,
     "Promod": 12,
     "SNIPES": 1
   },
   "last_run_counts": {
-    "Nike": 2,
+    "Nike": 1,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -106,7 +106,7 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: TimeoutError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
       ]
     },
     "Celio": {
@@ -136,8 +136,8 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: HTTPError",
-        "https://www.zalando.fr/homme/: TimeoutError"
+        "https://www.zalando.fr/catalogue/: TimeoutError",
+        "https://www.zalando.fr/homme/: HTTPError"
       ]
     },
     "Foot Locker": {
