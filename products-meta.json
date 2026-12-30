@@ -1,6 +1,6 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2026-12-30T06:42:38.886997+00:00",
+  "updated_at": "2026-12-30T19:40:47.498203+00:00",
   "count": 1220,
   "providers_tried": [
     "ASOS",
@@ -102,8 +102,9 @@
       "errors": []
     },
     "SNIPES": {
-      "fetched_pages": 5,
+      "fetched_pages": 0,
       "errors": [
+        "https://www.snipes.com/fr-fr/c/vetements-81: HTTPError",
         "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
       ]
     },
@@ -134,8 +135,8 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: HTTPError",
-        "https://www.zalando.fr/homme/: TimeoutError"
+        "https://www.zalando.fr/catalogue/: TimeoutError",
+        "https://www.zalando.fr/homme/: HTTPError"
       ]
     },
     "Foot Locker": {
