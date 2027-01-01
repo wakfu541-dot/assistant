@@ -465,7 +465,7 @@
     "store": "ASOS",
     "type": "bag",
     "gender": "homme",
-    "price": 125.0,
+    "price": 144.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -1805,32 +1805,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211833587",
-    "name": "ASOS DESIGN bomber en satin jacquard à col montant premium",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "bomber",
-    "gender": "femme",
-    "price": 79.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear",
-      "chic"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-bomber-en-satin-jacquard-a-col-montant-premium/211833587-1-chocolate",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-bomber-en-satin-jacquard-a-col-montant-premium/prd/211833587#colourWayId-211833589",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211291377",
     "name": "ASOS DESIGN bomber à col montant gris",
     "brand": "ASOS DESIGN",
@@ -2007,6 +1981,33 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211172790",
+    "name": "adidas Originals x ASOS bomber coupe standard avec épaulettes en beige chiné",
+    "brand": "adidas Originals x ASOS",
+    "store": "ASOS",
+    "type": "bomber",
+    "gender": "femme",
+    "price": 79.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear",
+      "sport"
+    ],
+    "colors": [
+      "gris",
+      "beige"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/adidas-originals-x-asos-bomber-coupe-standard-avec-epaulettes-en-beige-chine/211172790-1-grey",
+    "url": "https://www.asos.com/fr/adidas-originals-x-asos/adidas-originals-x-asos-bomber-coupe-standard-avec-epaulettes-en-beige-chine/prd/211172790#colourWayId-211172793",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-208603972",
     "name": "ASOS DESIGN - Callahan - Bottes cavalières en cuir - Bordeaux",
     "brand": "ASOS DESIGN",
@@ -2077,6 +2078,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-cinder-bottes-compensees-hauteur-genou-a-enfiler-en-suedine-chocolat/211856533-1-chocolatesuedette",
     "url": "https://www.asos.com/fr/asos-design/asos-design-cinder-bottes-compensees-hauteur-genou-a-enfiler-en-suedine-chocolat/prd/211856533#colourWayId-211856535",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-210848603",
+    "name": "ASOS DESIGN Ashton bottines Chelsea chunky couleur chocolat",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "boots",
+    "gender": "femme",
+    "price": 34.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "chocolat pu"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-ashton-bottines-chelsea-chunky-couleur-chocolat/210848603-1-chocolatepu",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-ashton-bottines-chelsea-chunky-couleur-chocolat/prd/210848603#colourWayId-210848607",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -2178,30 +2203,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-210779723",
-    "name": "ASOS DESIGN Cecile bottes d'équitation plates hauteur genou noir",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "boots",
-    "gender": "femme",
-    "price": 54.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-cecile-bottes-dequitation-plates-hauteur-genou-noir/210779723-1-blackpu",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-cecile-bottes-dequitation-plates-hauteur-genou-noir/prd/210779723#colourWayId-210779729",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-210808103",
     "name": "ASOS DESIGN Contessa bottes souples à talon cône mi-mollet imprimé zèbre",
     "brand": "ASOS DESIGN",
@@ -2296,6 +2297,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-wide-fit-alfred-bottines-chelsea-plates-habillees-noires/210859858-1-black",
     "url": "https://www.asos.com/fr/asos-design/asos-design-wide-fit-alfred-bottines-chelsea-plates-habillees-noires/prd/210859858#colourWayId-210859860",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-210795725",
+    "name": "ASOS DESIGN Wide Fit Cecile bottes d’équitation plates montantes au genou noires",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "boots",
+    "gender": "femme",
+    "price": 64.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir",
+      "marron"
+    ],
+    "fits": [
+      "wide"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-wide-fit-cecile-bottes-dequitation-plates-montantes-au-genou-noires/210795725-1-blackpu",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-wide-fit-cecile-bottes-dequitation-plates-montantes-au-genou-noires/prd/210795725#colourWayId-210795736",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -2637,27 +2663,27 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-212326362",
-    "name": "Bershka bottes à talons doublées en faux-fur marron",
+    "id": "asos-212348497",
+    "name": "Bershka bottes à talon kitten et boucle noires",
     "brand": "Bershka",
     "store": "ASOS",
     "type": "boots",
     "gender": "femme",
-    "price": 69.99,
+    "price": 59.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "marron"
+      "noir"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/bershka-bottes-a-talons-doublees-en-faux-fur-marron/212326362-1-brown",
-    "url": "https://www.asos.com/fr/bershka/bershka-bottes-a-talons-doublees-en-faux-fur-marron/prd/212326362#colourWayId-212326363",
+    "image": "https://images.asos-media.com/products/bershka-bottes-a-talon-kitten-et-boucle-noires/212348497-1-black",
+    "url": "https://www.asos.com/fr/bershka/bershka-bottes-a-talon-kitten-et-boucle-noires/prd/212348497#colourWayId-212348498",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -2779,30 +2805,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/desigual-bottes-a-talons-noires/212378357-1-black",
     "url": "https://www.asos.com/fr/desigual/desigual-bottes-a-talons-noires/prd/212378357#colourWayId-212378367",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-208693117",
-    "name": "Glamorous Wide Fit - Bottines froncées à petit talon - Noir micro",
-    "brand": "Glamorous Wide Fit",
-    "store": "ASOS",
-    "type": "boots",
-    "gender": "femme",
-    "price": 27.44,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "wide"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/glamorous-wide-fit-bottines-froncees-a-petit-talon-noir-micro/208693117-1-blackmf",
-    "url": "https://www.asos.com/fr/glamorous-wide-fit/glamorous-wide-fit-bottines-froncees-a-petit-talon-noir-micro/prd/208693117#colourWayId-208693118",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -3873,6 +3875,32 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-210555090",
+    "name": "Calvin Klein - Casquette de baseball à logo brodé - Vert kaki",
+    "brand": "Calvin Klein",
+    "store": "ASOS",
+    "type": "cap",
+    "gender": "homme",
+    "price": 39.9,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear"
+    ],
+    "colors": [
+      "vert",
+      "kaki"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/calvin-klein-casquette-de-baseball-a-logo-brode-vert-kaki/210555090-1-dustyolive",
+    "url": "https://www.asos.com/fr/calvin-klein/calvin-klein-casquette-de-baseball-a-logo-brode-vert-kaki/prd/210555090#colourWayId-210555091",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211717738",
     "name": "Carhartt WIP Corey chapka à protège-oreilles couleur tobacco",
     "brand": "Carhartt WIP",
@@ -4076,6 +4104,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/colt-casquette-5-pans-a-carreaux-ecossais-rouges-cattle-run-rouge/211889700-1-red",
     "url": "https://www.asos.com/fr/colt-mcr/colt-casquette-5-pans-a-carreaux-ecossais-rouges-cattle-run-rouge/prd/211889700#colourWayId-211889705",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-209288476",
+    "name": "Dare 2b - Freestyle - Bonnet - Noir",
+    "brand": "Dare 2b",
+    "store": "ASOS",
+    "type": "cap",
+    "gender": "homme",
+    "price": 20.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/dare-2b-freestyle-bonnet-noir/209288476-1-black",
+    "url": "https://www.asos.com/fr/dare-2b/dare-2b-freestyle-bonnet-noir/prd/209288476#colourWayId-209288483",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -4333,32 +4386,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211099158",
-    "name": "Polo Ralph Lauren bonnet en maille en laine mérinos avec logo icon en bleu marine",
-    "brand": "Polo Ralph Lauren",
-    "store": "ASOS",
-    "type": "cap",
-    "gender": "homme",
-    "price": 75.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear"
-    ],
-    "colors": [
-      "bleu-marine",
-      "bleu"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/polo-ralph-lauren-bonnet-en-maille-en-laine-merinos-avec-logo-icon-en-bleu-marine/211099158-1-navy",
-    "url": "https://www.asos.com/fr/polo-ralph-lauren/polo-ralph-lauren-bonnet-en-maille-en-laine-merinos-avec-logo-icon-en-bleu-marine/prd/211099158#colourWayId-211099169",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211979109",
     "name": "Pull&Bear bonnet basique noir",
     "brand": "Pull&Bear",
@@ -4593,32 +4620,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211195302",
-    "name": "adidas Performance - Runningxadizero - Casquette légère Climacool - Noir solaire et noir réfléchissant",
-    "brand": "adidas performance",
-    "store": "ASOS",
-    "type": "cap",
-    "gender": "homme",
-    "price": 30.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear",
-      "sport"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/adidas-performance-runningxadizero-casquette-legere-climacool-noir-solaire-et-noir-reflechissant/211195302-1-solarturboblackreflective",
-    "url": "https://www.asos.com/fr/adidas-performance/adidas-performance-runningxadizero-casquette-legere-climacool-noir-solaire-et-noir-reflechissant/prd/211195302#colourWayId-211195309",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211279742",
     "name": "adidas Training Climacool casquette noire",
     "brand": "adidas performance",
@@ -4742,6 +4743,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/miss-selfridge-cardigan-a-manches-chauve-souris-en-grosse-maille-cotelee-avec-fermeture-eclair-creme/211806595-1-cream",
     "url": "https://www.asos.com/fr/miss-selfridge/miss-selfridge-cardigan-a-manches-chauve-souris-en-grosse-maille-cotelee-avec-fermeture-eclair-creme/prd/211806595#colourWayId-211806596",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-210987848",
+    "name": "Topman cardigan en maille épaisse coupe classique à col rond en laine noir",
+    "brand": "Topman",
+    "store": "ASOS",
+    "type": "cardigan",
+    "gender": "homme",
+    "price": 44.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/topman-cardigan-en-maille-epaisse-coupe-classique-a-col-rond-en-laine-noir/210987848-1-black",
+    "url": "https://www.asos.com/fr/topman/topman-cardigan-en-maille-epaisse-coupe-classique-a-col-rond-en-laine-noir/prd/210987848#colourWayId-210987852",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -5298,32 +5323,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211139239",
-    "name": "ASOS DESIGN mini-robe ceinturée en velours côtelé souple à col montant noire",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "dress",
-    "gender": "femme",
-    "price": 32.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "chic"
-    ],
-    "colors": [
-      "noir",
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-mini-robe-ceinturee-en-velours-cotele-souple-a-col-montant-noire/211139239-1-black",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-mini-robe-ceinturee-en-velours-cotele-souple-a-col-montant-noire/prd/211139239#colourWayId-211139245",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211496290",
     "name": "ASOS DESIGN mini-robe à manches ballon en tissu façon scuba kaki",
     "brand": "ASOS DESIGN",
@@ -5422,31 +5421,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-robe-courte-cotelee-a-manches-raglan-henley-noire/211695702-1-black",
     "url": "https://www.asos.com/fr/asos-design/asos-design-robe-courte-cotelee-a-manches-raglan-henley-noire/prd/211695702#colourWayId-211695706",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211824016",
-    "name": "ASOS DESIGN robe courte en jacquard satiné à épaules dénudées et franges marron",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "dress",
-    "gender": "femme",
-    "price": 62.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "chic"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-robe-courte-en-jacquard-satine-a-epaules-denudees-et-franges-marron/211824016-1-chocolate",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-robe-courte-en-jacquard-satine-a-epaules-denudees-et-franges-marron/prd/211824016#colourWayId-211824026",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -5701,6 +5675,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211557134",
+    "name": "ASOS DESIGN robe longue dos nu avec détail en dentelle et découpes noire",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "dress",
+    "gender": "femme",
+    "price": 52.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-robe-longue-dos-nu-avec-detail-en-dentelle-et-decoupes-noire/211557134-1-black",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-robe-longue-dos-nu-avec-detail-en-dentelle-et-decoupes-noire/prd/211557134#colourWayId-211557136",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211322995",
     "name": "ASOS DESIGN robe longue dos nu à sequins ornementée et transparente en noir",
     "brand": "ASOS DESIGN",
@@ -5826,6 +5825,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211175386",
+    "name": "ASOS DESIGN robe longue à col rond échancré en sequins avec dos nu, dorée",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "dress",
+    "gender": "femme",
+    "price": 23.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "bronze"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-robe-longue-a-col-rond-echancre-en-sequins-avec-dos-nu-doree/211175386-1-bronze",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-robe-longue-a-col-rond-echancre-en-sequins-avec-dos-nu-doree/prd/211175386#colourWayId-211175387",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211176986",
     "name": "ASOS DESIGN robe longue à manches chauve-souris avec dos drapé en bordeaux",
     "brand": "ASOS DESIGN",
@@ -5877,31 +5901,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-212159271",
-    "name": "ASOS DESIGN robe mi-longue moulante à bretelles imprimé cerfs et sequins",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "dress",
-    "gender": "femme",
-    "price": 54.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "chic"
-    ],
-    "colors": [
-      "cerf"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-robe-mi-longue-moulante-a-bretelles-imprime-cerfs-et-sequins/212159271-1-deer",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-robe-mi-longue-moulante-a-bretelles-imprime-cerfs-et-sequins/prd/212159271#colourWayId-212159273",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211189663",
     "name": "ASOS DESIGN robe mi-longue structurée avec jupe drapée en tissu style scuba couleur prune",
     "brand": "ASOS DESIGN",
@@ -5924,6 +5923,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-robe-mi-longue-structuree-avec-jupe-drapee-en-tissu-style-scuba-couleur-prune/211189663-1-plum",
     "url": "https://www.asos.com/fr/asos-design/asos-design-robe-mi-longue-structuree-avec-jupe-drapee-en-tissu-style-scuba-couleur-prune/prd/211189663#colourWayId-211189665",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211389967",
+    "name": "ASOS DESIGN robe portefeuille courte col V avec manches longues en tulle noire",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "dress",
+    "gender": "femme",
+    "price": 34.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-robe-portefeuille-courte-col-v-avec-manches-longues-en-tulle-noire/211389967-1-black",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-robe-portefeuille-courte-col-v-avec-manches-longues-en-tulle-noire/prd/211389967#colourWayId-211389968",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -5977,6 +6001,32 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211157207",
+    "name": "ASOS DESIGN Nigella sandales à talons hauts oversize avec détail fleur à nouer à la jambe en noir et rouge",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "heels",
+    "gender": "femme",
+    "price": 18.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "noir",
+      "beige"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-nigella-sandales-a-talons-hauts-oversize-avec-detail-fleur-a-nouer-a-la-jambe-en-noir-et-rouge/211157207-1-blackred",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-nigella-sandales-a-talons-hauts-oversize-avec-detail-fleur-a-nouer-a-la-jambe-en-noir-et-rouge/prd/211157207#colourWayId-211157221",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211154279",
     "name": "ASOS DESIGN Nobu mules peep toes à talons rouges",
     "brand": "ASOS DESIGN",
@@ -5999,6 +6049,32 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-nobu-mules-peep-toes-a-talons-rouges/211154279-1-red",
     "url": "https://www.asos.com/fr/asos-design/asos-design-nobu-mules-peep-toes-a-talons-rouges/prd/211154279#colourWayId-211154286",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211157303",
+    "name": "ASOS DESIGN chaussures à bride arrière vernies à talon carré en noir et beige",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "heels",
+    "gender": "femme",
+    "price": 19.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "noir",
+      "beige"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-chaussures-a-bride-arriere-vernies-a-talon-carre-en-noir-et-beige/211157303-1-blackbeige",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-chaussures-a-bride-arriere-vernies-a-talon-carre-en-noir-et-beige/prd/211157303#colourWayId-211157310",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -6052,6 +6128,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-210782185",
+    "name": "ASOS DESIGN escarpins à talon aiguille slingback style polo à imprimé léopard",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "heels",
+    "gender": "femme",
+    "price": 34.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "léopard"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-escarpins-a-talon-aiguille-slingback-style-polo-a-imprime-leopard/210782185-1-leopard",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-escarpins-a-talon-aiguille-slingback-style-polo-a-imprime-leopard/prd/210782185#colourWayId-210782188",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211153523",
     "name": "ASOS DESIGN sandales à talons à entre-doigt rembourré Huddle en velours baie",
     "brand": "ASOS DESIGN",
@@ -6099,6 +6200,32 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/pullbear-chaussures-a-petit-talon-et-bride-arriere-en-vinyle-noir/210358589-1-black",
     "url": "https://www.asos.com/fr/pullbear/pullbear-chaussures-a-petit-talon-et-bride-arriere-en-vinyle-noir/prd/210358589#colourWayId-210358591",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211412842",
+    "name": "Topshop Marcel sandales à talon angulaire noires",
+    "brand": "Topshop",
+    "store": "ASOS",
+    "type": "heels",
+    "gender": "femme",
+    "price": 52.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "noir",
+      "beige"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/topshop-marcel-sandales-a-talon-angulaire-noires/211412842-1-black",
+    "url": "https://www.asos.com/fr/topshop/topshop-marcel-sandales-a-talon-angulaire-noires/prd/211412842#colourWayId-211412843",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -6228,30 +6355,28 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211692384",
-    "name": "Cotton On hoodie coupe carrée bleu marine vintage",
-    "brand": "Cotton On",
+    "id": "asos-211028397",
+    "name": "COLLUSION hoodie zippé coupe carrée épaisse noir",
+    "brand": "Collusion",
     "store": "ASOS",
     "type": "hoodie",
     "gender": "homme",
-    "price": 36.25,
+    "price": 34.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual",
-      "streetwear",
-      "vintage"
+      "streetwear"
     ],
     "colors": [
-      "bleu-marine",
-      "bleu"
+      "noir"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/cotton-on-hoodie-coupe-carree-bleu-marine-vintage/211692384-1-vintagenavy",
-    "url": "https://www.asos.com/fr/cotton-on/cotton-on-hoodie-coupe-carree-bleu-marine-vintage/prd/211692384#colourWayId-211692386",
+    "image": "https://images.asos-media.com/products/collusion-hoodie-zippe-coupe-carree-epaisse-noir/211028397-1-black",
+    "url": "https://www.asos.com/fr/collusion/collusion-hoodie-zippe-coupe-carree-epaisse-noir/prd/211028397#colourWayId-211028398",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -6430,6 +6555,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211800902",
+    "name": "ASOS DESIGN manteau court habillé à col cascade en laine chocolat",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "jacket",
+    "gender": "femme",
+    "price": 74.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "chocolat"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-manteau-court-habille-a-col-cascade-en-laine-chocolat/211800902-1-chocolate",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-manteau-court-habille-a-col-cascade-en-laine-chocolat/prd/211800902#colourWayId-211800908",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211800757",
     "name": "ASOS DESIGN manteau court habillé à col cascade en laine crème",
     "brand": "ASOS DESIGN",
@@ -6475,6 +6624,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-manteau-habille-a-col-montant-avec-poignets-en-fausse-fourrure-en-pony/211294254-1-pony",
     "url": "https://www.asos.com/fr/asos-design/asos-design-manteau-habille-a-col-montant-avec-poignets-en-fausse-fourrure-en-pony/prd/211294254#colourWayId-211294257",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211268341",
+    "name": "ASOS DESIGN manteau long ceinturé en fausse fourrure à imprimé léopard",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "jacket",
+    "gender": "femme",
+    "price": 119.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "léopard"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-manteau-long-ceinture-en-fausse-fourrure-a-imprime-leopard/211268341-1-leopard",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-manteau-long-ceinture-en-fausse-fourrure-a-imprime-leopard/prd/211268341#colourWayId-211268347",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -6524,30 +6697,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-veste-impermeable-matelassee-a-col-montant-en-bordeaux/211997131-1-burgundy",
     "url": "https://www.asos.com/fr/asos-design/asos-design-veste-impermeable-matelassee-a-col-montant-en-bordeaux/prd/211997131#colourWayId-211997132",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211791622",
-    "name": "ASOS DESIGN veste à ourlet ballon et col cheminée noire",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "jacket",
-    "gender": "femme",
-    "price": 109.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-veste-a-ourlet-ballon-et-col-cheminee-noire/211791622-1-black",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-veste-a-ourlet-ballon-et-col-cheminee-noire/prd/211791622#colourWayId-211791625",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -6644,30 +6793,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/bershka-manteau-long-doux-avec-ceinture-marron/211662262-1-brown",
     "url": "https://www.asos.com/fr/bershka/bershka-manteau-long-doux-avec-ceinture-marron/prd/211662262#colourWayId-211662265",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211652776",
-    "name": "Bershka manteau long à col cheminée avec ceinture en noir",
-    "brand": "Bershka",
-    "store": "ASOS",
-    "type": "jacket",
-    "gender": "femme",
-    "price": 39.19,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/bershka-manteau-long-a-col-cheminee-avec-ceinture-en-noir/211652776-1-black",
-    "url": "https://www.asos.com/fr/bershka/bershka-manteau-long-a-col-cheminee-avec-ceinture-en-noir/prd/211652776#colourWayId-211652777",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -7013,31 +7138,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-210800204",
-    "name": "Carhartt WIP veste en jean coupe relaxed Helston effet éclaboussures de peinture délavage bleu moyen",
-    "brand": "Carhartt WIP",
-    "store": "ASOS",
-    "type": "jacket",
-    "gender": "homme",
-    "price": 99.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "workwear"
-    ],
-    "colors": [
-      "bleu"
-    ],
-    "fits": [
-      "relaxed"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/carhartt-wip-veste-en-jean-coupe-relaxed-helston-effet-eclaboussures-de-peinture-delavage-bleu-moyen/210800204-1-blue",
-    "url": "https://www.asos.com/fr/carhartt-wip/carhartt-wip-veste-en-jean-coupe-relaxed-helston-effet-eclaboussures-de-peinture-delavage-bleu-moyen/prd/210800204#colourWayId-210800210",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211063528",
     "name": "Carhartt WIP veste trucker Arizona marron foncé",
     "brand": "Carhartt WIP",
@@ -7208,54 +7308,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211781789",
-    "name": "Mango manteau ceinturé noir avec finitions en fausse fourrure",
-    "brand": "Mango",
-    "store": "ASOS",
-    "type": "jacket",
-    "gender": "femme",
-    "price": 149.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/mango-manteau-ceinture-noir-avec-finitions-en-fausse-fourrure/211781789-1-black",
-    "url": "https://www.asos.com/fr/mango/mango-manteau-ceinture-noir-avec-finitions-en-fausse-fourrure/prd/211781789#colourWayId-211781794",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-206641454",
-    "name": "Noisy May - Doudoune longue avec capuche oversize - Noir",
-    "brand": "Noisy May",
-    "store": "ASOS",
-    "type": "jacket",
-    "gender": "femme",
-    "price": 84.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "oversize"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/noisy-may-doudoune-longue-avec-capuche-oversize-noir/206641454-1-black",
-    "url": "https://www.asos.com/fr/noisy-may/noisy-may-doudoune-longue-avec-capuche-oversize-noir/prd/206641454#colourWayId-206641455",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-212051836",
     "name": "OYSHO veste de ski super slim primaloft® déperlante noire",
     "brand": "OYSHO",
@@ -7277,6 +7329,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/oysho-veste-de-ski-super-slim-primaloft-deperlante-noire/212051836-1-black",
     "url": "https://www.asos.com/fr/oysho/oysho-veste-de-ski-super-slim-primaloft-deperlante-noire/prd/212051836#colourWayId-212051842",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211828195",
+    "name": "OYSHO veste matelassée déperlante Primaloft® noire",
+    "brand": "OYSHO",
+    "store": "ASOS",
+    "type": "jacket",
+    "gender": "femme",
+    "price": 79.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/oysho-veste-matelassee-deperlante-primaloft-noire/211828195-1-black",
+    "url": "https://www.asos.com/fr/oysho/oysho-veste-matelassee-deperlante-primaloft-noire/prd/211828195#colourWayId-211828203",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -7373,6 +7449,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/pullbear-doudoune-avec-poches-marron/211675152-1-brown",
     "url": "https://www.asos.com/fr/pullbear/pullbear-doudoune-avec-poches-marron/prd/211675152#colourWayId-211675153",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211649223",
+    "name": "Pull&Bear doudoune à capuche noire",
+    "brand": "Pull&Bear",
+    "store": "ASOS",
+    "type": "jacket",
+    "gender": "femme",
+    "price": 25.19,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/pullbear-doudoune-a-capuche-noire/211649223-1-black",
+    "url": "https://www.asos.com/fr/pullbear/pullbear-doudoune-a-capuche-noire/prd/211649223#colourWayId-211649230",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -7793,6 +7893,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-204206913",
+    "name": "ASOS DESIGN - Jean skinny - Noir épuré",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "jean",
+    "gender": "femme",
+    "price": 19.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "slim"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-jean-skinny-noir-epure/204206913-1-black",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-jean-skinny-noir-epure/prd/204206913#colourWayId-204206914",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-210896911",
     "name": "ASOS DESIGN Petite - Jean mom slim - Bleu clair délavé",
     "brand": "ASOS Petite",
@@ -7937,8 +8061,8 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211167492",
-    "name": "ASOS DESIGN jean barrel leg à nœud bleu moyen clair",
+    "id": "asos-211167624",
+    "name": "ASOS DESIGN jean barrel leg à nœud bleu fumée",
     "brand": "ASOS DESIGN",
     "store": "ASOS",
     "type": "jean",
@@ -7956,8 +8080,8 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-jean-barrel-leg-a-nud-bleu-moyen-clair/211167492-1-lightmidblue",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-jean-barrel-leg-a-nud-bleu-moyen-clair/prd/211167492#colourWayId-211167493",
+    "image": "https://images.asos-media.com/products/asos-design-jean-barrel-leg-a-nud-bleu-fumee/211167624-1-smokeydirtyblue",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-jean-barrel-leg-a-nud-bleu-fumee/prd/211167624#colourWayId-211167627",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -7985,30 +8109,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211062550",
-    "name": "ASOS DESIGN jean barrel à revers taille haute bleu foncé délavé",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "jean",
-    "gender": "femme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-jean-barrel-a-revers-taille-haute-bleu-fonce-delave/211062550-1-darkwashblue",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-jean-barrel-a-revers-taille-haute-bleu-fonce-delave/prd/211062550#colourWayId-211062580",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211455305",
     "name": "ASOS DESIGN jean coupe barrel à nœud noir",
     "brand": "ASOS DESIGN",
@@ -8030,6 +8130,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-jean-coupe-barrel-a-nud-noir/211455305-1-black",
     "url": "https://www.asos.com/fr/asos-design/asos-design-jean-coupe-barrel-a-nud-noir/prd/211455305#colourWayId-211455307",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211631972",
+    "name": "ASOS DESIGN jean court bleu moyen",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "jean",
+    "gender": "femme",
+    "price": 44.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "bleu"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-jean-court-bleu-moyen/211631972-1-midwash",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-jean-court-bleu-moyen/prd/211631972#colourWayId-211631973",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -8198,30 +8322,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/bershka-jean-barrel-a-taille-haute-bleu-moyen/211599613-1-midblue",
     "url": "https://www.asos.com/fr/bershka/bershka-jean-barrel-a-taille-haute-bleu-moyen/prd/211599613#colourWayId-211599614",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211406756",
-    "name": "Bershka - Jean droit ample taille haute - Bleu denim",
-    "brand": "Bershka",
-    "store": "ASOS",
-    "type": "jean",
-    "gender": "femme",
-    "price": 35.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/bershka-jean-droit-ample-taille-haute-bleu-denim/211406756-1-denimblue",
-    "url": "https://www.asos.com/fr/bershka/bershka-jean-droit-ample-taille-haute-bleu-denim/prd/211406756#colourWayId-211406759",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -8538,8 +8638,8 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-208877746",
-    "name": "Jack & Jones - Alex - Jean baggy - Gris clair",
+    "id": "asos-207428430",
+    "name": "Jack & Jones - Alex - Jean baggy - Bleu moyen délavé",
     "brand": "Jack & Jones",
     "store": "ASOS",
     "type": "jean",
@@ -8551,14 +8651,14 @@
       "casual"
     ],
     "colors": [
-      "gris"
+      "bleu"
     ],
     "fits": [
       "baggy"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/jack-jones-alex-jean-baggy-gris-clair/208877746-1-greydenim",
-    "url": "https://www.asos.com/fr/jack-jones/jack-jones-alex-jean-baggy-gris-clair/prd/208877746#colourWayId-208877764",
+    "image": "https://images.asos-media.com/products/jack-jones-alex-jean-baggy-bleu-moyen-delave/207428430-1-bluedenim",
+    "url": "https://www.asos.com/fr/jack-jones/jack-jones-alex-jean-baggy-bleu-moyen-delave/prd/207428430#colourWayId-207428465",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -8631,30 +8731,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/jack-jones-chris-jean-droit-bleu-clair-delave/207500540-1-lightbluesq738",
     "url": "https://www.asos.com/fr/jack-jones/jack-jones-chris-jean-droit-bleu-clair-delave/prd/207500540#colourWayId-207500574",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-208877541",
-    "name": "Jack & Jones - Chris - Jean droit - Bleu moyen",
-    "brand": "Jack & Jones",
-    "store": "ASOS",
-    "type": "jean",
-    "gender": "homme",
-    "price": 49.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/jack-jones-chris-jean-droit-bleu-moyen/208877541-1-bluedenim",
-    "url": "https://www.asos.com/fr/jack-jones/jack-jones-chris-jean-droit-bleu-moyen/prd/208877541#colourWayId-208877557",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -8848,6 +8924,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/jack-jones-glenn-jean-slim-bleu-moyen-delave/210401194-1-bluedenim",
     "url": "https://www.asos.com/fr/jack-jones/jack-jones-glenn-jean-slim-bleu-moyen-delave/prd/210401194#colourWayId-210401195",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-204782075",
+    "name": "Jack & Jones - Glenn - Jean slim - Noir",
+    "brand": "Jack & Jones",
+    "store": "ASOS",
+    "type": "jean",
+    "gender": "homme",
+    "price": 23.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "slim"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/jack-jones-glenn-jean-slim-noir/204782075-1-black",
+    "url": "https://www.asos.com/fr/jack-jones/jack-jones-glenn-jean-slim-noir/prd/204782075#colourWayId-204782076",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -9558,31 +9658,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211451641",
-    "name": "Bershka - Pantalon de jogging technique coupe ballon - Gris clair",
-    "brand": "Bershka",
-    "store": "ASOS",
-    "type": "jogger",
-    "gender": "homme",
-    "price": 35.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/bershka-pantalon-de-jogging-technique-coupe-ballon-gris-clair/211451641-1-lightgrey",
-    "url": "https://www.asos.com/fr/bershka/bershka-pantalon-de-jogging-technique-coupe-ballon-gris-clair/prd/211451641#colourWayId-211451642",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211452008",
     "name": "Bershka - Pantalon de jogging technique coupe bouffante - Noir",
     "brand": "Bershka",
@@ -9807,6 +9882,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/jj-rebel-pantalon-de-jogging-slim-a-logo-beige/208994342-1-roastedcashew",
     "url": "https://www.asos.com/fr/jj-rebel/jj-rebel-pantalon-de-jogging-slim-a-logo-beige/prd/208994342#colourWayId-208994361",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-210904763",
+    "name": "Jack & Jones jogger coupe large noir",
+    "brand": "Jack & Jones",
+    "store": "ASOS",
+    "type": "jogger",
+    "gender": "homme",
+    "price": 34.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/jack-jones-jogger-coupe-large-noir/210904763-1-black",
+    "url": "https://www.asos.com/fr/jack-jones/jack-jones-jogger-coupe-large-noir/prd/210904763#colourWayId-210904769",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -10041,31 +10141,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211731241",
-    "name": "ONLY & SONS jogger coupe ample gris foncé",
-    "brand": "ONLY & SONS",
-    "store": "ASOS",
-    "type": "jogger",
-    "gender": "homme",
-    "price": 30.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/only-sons-jogger-coupe-ample-gris-fonce/211731241-1-beluga",
-    "url": "https://www.asos.com/fr/only-sons/only-sons-ensemble-sweat-a-capuche-oversize-sweat-a-col-zippe-et-pantalon-de-jogging-large-gris-profond/grp/211965761#colourWayId-211731248&productId-211731241",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-209038769",
     "name": "Pantalon de jogging large Weekday en tissu effet scuba noir",
     "brand": "Weekday",
@@ -10246,6 +10321,32 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-210456361",
+    "name": "adidas Originals pantalon de survêtement droit en maille gris",
+    "brand": "adidas Originals",
+    "store": "ASOS",
+    "type": "jogger",
+    "gender": "homme",
+    "price": 70.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear",
+      "sport"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/adidas-originals-pantalon-de-survetement-droit-en-maille-gris/210456361-1-mediumgreyheather",
+    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-pantalon-de-survetement-droit-en-maille-gris/prd/210456361#colourWayId-210456367",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211380690",
     "name": "4505 combishort active à col licou avec soutien-gorge intégré et coques amovibles, couleur réglisse",
     "brand": "4505",
@@ -10411,6 +10512,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-combinaison-bandeau-en-lin-et-coton-avec-corsage-a-plis-serres-marron-chocolat/210363486-1-chocolatebrown",
     "url": "https://www.asos.com/fr/asos-design/asos-design-combinaison-bandeau-en-lin-et-coton-avec-corsage-a-plis-serres-marron-chocolat/prd/210363486#colourWayId-210363487",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-210437445",
+    "name": "ASOS DESIGN - Combinaison caraco en satin et dentelle - Vert",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "jumpsuit",
+    "gender": "femme",
+    "price": 25.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "vert"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-combinaison-caraco-en-satin-et-dentelle-vert/210437445-1-green",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-combinaison-caraco-en-satin-et-dentelle-vert/prd/210437445#colourWayId-210437446",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -10656,30 +10782,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-210071133",
-    "name": "ASOS DESIGN combinaison large avec détail de plis nervurés en chocolat",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "jumpsuit",
-    "gender": "femme",
-    "price": 37.91,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "chocolat"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-combinaison-large-avec-detail-de-plis-nervures-en-chocolat/210071133-1-chocolate",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-combinaison-large-avec-detail-de-plis-nervures-en-chocolat/prd/210071133#colourWayId-210071141",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-212234377",
     "name": "ASOS DESIGN combishort en dentelle transparente à épaulettes noir",
     "brand": "ASOS DESIGN",
@@ -10876,6 +10978,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211211917",
+    "name": "Mango - Combinaison sans manches à encolure bateau et détail métallique - Noir",
+    "brand": "Mango",
+    "store": "ASOS",
+    "type": "jumpsuit",
+    "gender": "femme",
+    "price": 18.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/mango-combinaison-sans-manches-a-encolure-bateau-et-detail-metallique-noir/211211917-1-black",
+    "url": "https://www.asos.com/fr/mango/mango-combinaison-sans-manches-a-encolure-bateau-et-detail-metallique-noir/prd/211211917#colourWayId-211211919",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211434376",
     "name": "Mango combinaison sans manches avec ceinture marron foncé",
     "brand": "Mango",
@@ -10969,30 +11095,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/miss-selfridge-combishort-de-plage-en-mousseline-noue-devant-imprime-leopard/209550577-1-animalprint",
     "url": "https://www.asos.com/fr/miss-selfridge/miss-selfridge-combishort-de-plage-en-mousseline-noue-devant-imprime-leopard/prd/209550577#colourWayId-209550582",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211322778",
-    "name": "Miss Selfridge - Combishort à carreaux vichy et ourlet boule",
-    "brand": "Miss Selfridge",
-    "store": "ASOS",
-    "type": "jumpsuit",
-    "gender": "femme",
-    "price": 11.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "vichy"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/miss-selfridge-combishort-a-carreaux-vichy-et-ourlet-boule/211322778-1-gingham",
-    "url": "https://www.asos.com/fr/miss-selfridge/miss-selfridge-combishort-a-carreaux-vichy-et-ourlet-boule/prd/211322778#colourWayId-211322784",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -11389,6 +11491,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/jack-jones-mocassins-a-semelle-chunky-noir/207368900-1-black",
     "url": "https://www.asos.com/fr/jack-jones/jack-jones-mocassins-a-semelle-chunky-noir/prd/207368900#colourWayId-207368901",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211025240",
+    "name": "Jack & Jones mocassins penny noirs",
+    "brand": "Jack & Jones",
+    "store": "ASOS",
+    "type": "loafers",
+    "gender": "homme",
+    "price": 49.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "chic"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/jack-jones-mocassins-penny-noirs/211025240-1-black",
+    "url": "https://www.asos.com/fr/jack-jones/jack-jones-mocassins-penny-noirs/prd/211025240#colourWayId-211025263",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -11839,31 +11966,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/seqwl-mocassins-kayak-couleur-moka-marron/209976315-1-mochanubuck",
     "url": "https://www.asos.com/fr/seqwl/seqwl-mocassins-kayak-couleur-moka-marron/prd/209976315#colourWayId-209976326",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-210571482",
-    "name": "SEQWL mocassins tissés noirs",
-    "brand": "SEQWL",
-    "store": "ASOS",
-    "type": "loafers",
-    "gender": "homme",
-    "price": 46.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "chic"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/seqwl-mocassins-tisses-noirs/210571482-1-blackpuwoven",
-    "url": "https://www.asos.com/fr/seqwl/seqwl-mocassins-tisses-noirs/prd/210571482#colourWayId-210571487",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -12669,30 +12771,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211580832",
-    "name": "Cernucci pantalon à plis coupe barrel noir",
-    "brand": "Cernucci",
-    "store": "ASOS",
-    "type": "pants",
-    "gender": "homme",
-    "price": 69.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/cernucci-pantalon-a-plis-coupe-barrel-noir/211580832-1-black",
-    "url": "https://www.asos.com/fr/cernucci/cernucci-pantalon-a-plis-coupe-barrel-noir/prd/211580832#colourWayId-211580833",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-202083657",
     "name": "Jack & Jones Intelligence - Lot de 2 pantalons chino ajustés slim - Olive chiné & noir",
     "brand": "Jack & Jones",
@@ -13236,6 +13314,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-212339012",
+    "name": "adidas Originals jean barrel à imprimé animal, noir aurora",
+    "brand": "adidas Originals",
+    "store": "ASOS",
+    "type": "pants",
+    "gender": "homme",
+    "price": 100.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "sport"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/adidas-originals-jean-barrel-a-imprime-animal-noir-aurora/212339012-1-aurorablack",
+    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-jean-barrel-a-imprime-animal-noir-aurora/prd/212339012#colourWayId-212339013",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-210682444",
     "name": "adidas Originals pantalon de survêtement Firebird ample en kaki clair",
     "brand": "adidas Originals",
@@ -13736,6 +13839,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-208877984",
+    "name": "Jack & Jones - Polo texturé - Gris",
+    "brand": "Jack & Jones",
+    "store": "ASOS",
+    "type": "polo",
+    "gender": "homme",
+    "price": 8.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/jack-jones-polo-texture-gris/208877984-1-ultimategrey",
+    "url": "https://www.asos.com/fr/jack-jones/jack-jones-polo-texture-gris/prd/208877984#colourWayId-208877996",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-210395106",
     "name": "Jack & Jones - Premium - Top en maille à encolure fendue - Blanc cassé",
     "brand": "Jack & Jones",
@@ -13856,31 +13983,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/new-look-polo-boutonne-en-maille-duveteuse-gris-fonce/211496706-1-darkgrey",
     "url": "https://www.asos.com/fr/new-look/new-look-polo-boutonne-en-maille-duveteuse-gris-fonce/prd/211496706#colourWayId-211496711",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211825898",
-    "name": "New Look polo côtelé coupe décontractée bleu marine",
-    "brand": "New Look",
-    "store": "ASOS",
-    "type": "polo",
-    "gender": "homme",
-    "price": 34.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu-marine",
-      "bleu"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/new-look-polo-cotele-coupe-decontractee-bleu-marine/211825898-1-navy",
-    "url": "https://www.asos.com/fr/new-look/new-look-polo-cotele-coupe-decontractee-bleu-marine/prd/211825898#colourWayId-211825899",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -14224,6 +14326,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-205919143",
+    "name": "Selected - Polo à col zippé - Noir",
+    "brand": "Selected",
+    "store": "ASOS",
+    "type": "polo",
+    "gender": "homme",
+    "price": 31.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/selected-polo-a-col-zippe-noir/205919143-1-black",
+    "url": "https://www.asos.com/fr/selected/selected-polo-a-col-zippe-noir/prd/205919143#colourWayId-205919233",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-208076234",
     "name": "Topman - Polo boutonné classique en maille - Taupe",
     "brand": "Topman",
@@ -14270,30 +14396,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/topman-polo-classique-en-maille-crochetee-a-rayures-ecru/210884143-1-lime",
     "url": "https://www.asos.com/fr/topman/topman-polo-classique-en-maille-crochetee-a-rayures-ecru/prd/210884143#colourWayId-210884150",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-210474860",
-    "name": "Topman t-shirt slim fit côtelé à col henley noir",
-    "brand": "Topman",
-    "store": "ASOS",
-    "type": "polo",
-    "gender": "homme",
-    "price": 15.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "slim"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/topman-t-shirt-slim-fit-cotele-a-col-henley-noir/210474860-1-black",
-    "url": "https://www.asos.com/fr/topman/topman-t-shirt-slim-fit-cotele-a-col-henley-noir/prd/210474860#colourWayId-210474862",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -14396,6 +14498,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-210354079",
+    "name": "ASOS DESIGN - Pull oversize duveteux - Chocolat",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "pull",
+    "gender": "femme",
+    "price": 37.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "chocolat"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-pull-oversize-duveteux-chocolat/210354079-1-chocolate",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-pull-oversize-duveteux-chocolat/prd/210354079#colourWayId-210354083",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-212251414",
     "name": "ASOS DESIGN Curve pull en maille cintré plissé couleur prune",
     "brand": "ASOS Curve",
@@ -14417,6 +14543,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-curve-pull-en-maille-cintre-plisse-couleur-prune/212251414-1-plum",
     "url": "https://www.asos.com/fr/asos-curve/asos-design-curve-pull-en-maille-cintre-plisse-couleur-prune/prd/212251414#colourWayId-212251421",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211646184",
+    "name": "ASOS DESIGN Veste de survêtement oversize zippée à mi-hauteur en jersey à rayure fine, ensemble coordonné, bleu marine",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "pull",
+    "gender": "femme",
+    "price": 44.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "bleu-marine",
+      "bleu"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-veste-de-survetement-oversize-zippee-a-mi-hauteur-en-jersey-a-rayure-fine-ensemble-coordonne-bleu-marine/211646184-1-navy",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-veste-de-survetement-oversize-zippee-a-mi-hauteur-en-jersey-a-rayure-fine-ensemble-coordonne-bleu-marine/prd/211646184#colourWayId-211646202",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -14465,55 +14616,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-gilet-court-rouge/212090314-1-red",
     "url": "https://www.asos.com/fr/asos-design/asos-design-gilet-court-rouge/prd/212090314#colourWayId-212090315",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211745001",
-    "name": "ASOS DESIGN gilet long en maille noir",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "femme",
-    "price": 52.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-gilet-long-en-maille-noir/211745001-1-black",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-gilet-long-en-maille-noir/prd/211745001#colourWayId-211745009",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211830702",
-    "name": "ASOS DESIGN gilet oversize en maille à imprimé zébré noir et blanc",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "femme",
-    "price": 47.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir",
-      "blanc"
-    ],
-    "fits": [
-      "oversize"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-gilet-oversize-en-maille-a-imprime-zebre-noir-et-blanc/211830702-1-multi",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-gilet-oversize-en-maille-a-imprime-zebre-noir-et-blanc/prd/211830702#colourWayId-211830703",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -14856,31 +14958,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211419302",
-    "name": "Bershka - Sweat-shirt zippé à col montant - Bleu marine",
-    "brand": "Bershka",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "femme",
-    "price": 25.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu-marine",
-      "bleu"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/bershka-sweat-shirt-zippe-a-col-montant-bleu-marine/211419302-1-navy",
-    "url": "https://www.asos.com/fr/bershka/bershka-sweat-zippe-a-col-montant-bleu-marine/grp/211814669#colourWayId-211419303&productId-211419302",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211419376",
     "name": "Bershka - Sweat-shirt zippé à col montant - Gris clair",
     "brand": "Bershka",
@@ -15026,30 +15103,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-212311445",
-    "name": "Bershka sweat à capuche zippé imprimé gris clair",
-    "brand": "Bershka",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "homme",
-    "price": 35.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/bershka-sweat-a-capuche-zippe-imprime-gris-clair/212311445-1-lightgrey",
-    "url": "https://www.asos.com/fr/bershka/bershka-sweat-a-capuche-zippe-imprime-gris-clair/prd/212311445#colourWayId-212311454",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211967805",
     "name": "Bershka sweat à capuche zippé jaune",
     "brand": "Bershka",
@@ -15146,6 +15199,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-210618230",
+    "name": "Brave Soul pull en maille col rond avec poignets et ourlet côtelés marron",
+    "brand": "Brave Soul",
+    "store": "ASOS",
+    "type": "pull",
+    "gender": "homme",
+    "price": 29.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/brave-soul-pull-en-maille-col-rond-avec-poignets-et-ourlet-coteles-marron/210618230-1-brown",
+    "url": "https://www.asos.com/fr/brave-soul/brave-soul-pull-en-maille-col-rond-avec-poignets-et-ourlet-coteles-marron/prd/210618230#colourWayId-210618231",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211143336",
     "name": "Brave Soul pull ras de cou en maille à imprimé argyle marron",
     "brand": "Brave Soul",
@@ -15168,30 +15245,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/brave-soul-pull-ras-de-cou-en-maille-a-imprime-argyle-marron/211143336-1-multi",
     "url": "https://www.asos.com/fr/brave-soul/brave-soul-pull-ras-de-cou-en-maille-a-imprime-argyle-marron/prd/211143336#colourWayId-211143340",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211166012",
-    "name": "COLLUSION Pull oversize unisexe à col rond duveteux à rayures multicolore",
-    "brand": "Collusion",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "homme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "multicolore"
-    ],
-    "fits": [
-      "oversize"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/collusion-pull-oversize-unisexe-a-col-rond-duveteux-a-rayures-multicolore/211166012-1-multi",
-    "url": "https://www.asos.com/fr/collusion/collusion-pull-oversize-unisexe-a-col-rond-duveteux-a-rayures-multicolore/prd/211166012#colourWayId-211166024",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -15243,6 +15296,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/carhartt-wip-madison-pull-en-maille-torsadee-coupe-regular-bleu-marine/211718969-1-darknavysalt",
     "url": "https://www.asos.com/fr/carhartt-wip/carhartt-wip-madison-pull-en-maille-torsadee-coupe-regular-bleu-marine/prd/211718969#colourWayId-211718971",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211525070",
+    "name": "Cotton On pull en maille ultra doux coupe carrée gris chiné",
+    "brand": "Cotton On",
+    "store": "ASOS",
+    "type": "pull",
+    "gender": "homme",
+    "price": 51.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/cotton-on-pull-en-maille-ultra-doux-coupe-carree-gris-chine/211525070-1-greymarle",
+    "url": "https://www.asos.com/fr/cotton-on/cotton-on-pull-en-maille-ultra-doux-coupe-carree-gris-chine/prd/211525070#colourWayId-211525072",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -15366,8 +15443,8 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-208994371",
-    "name": "JJ Rebel pull structuré col rond noir",
+    "id": "asos-208994066",
+    "name": "JJ Rebel pull structuré col rond marron",
     "brand": "JJ Rebel",
     "store": "ASOS",
     "type": "pull",
@@ -15379,14 +15456,14 @@
       "casual"
     ],
     "colors": [
-      "noir"
+      "marron"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/jj-rebel-pull-structure-col-rond-noir/208994371-1-black",
-    "url": "https://www.asos.com/fr/jj-rebel/jj-rebel-pull-structure-col-rond-noir/prd/208994371#colourWayId-208994377",
+    "image": "https://images.asos-media.com/products/jj-rebel-pull-structure-col-rond-marron/208994066-1-delicioso",
+    "url": "https://www.asos.com/fr/jj-rebel/jj-rebel-pull-structure-col-rond-marron/prd/208994066#colourWayId-208994070",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -15438,6 +15515,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-209176050",
+    "name": "Jack & Jones - Pull ras de cou oversize en maille duveteuse - Bleu clair",
+    "brand": "Jack & Jones",
+    "store": "ASOS",
+    "type": "pull",
+    "gender": "homme",
+    "price": 39.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "bleu"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/jack-jones-pull-ras-de-cou-oversize-en-maille-duveteuse-bleu-clair/209176050-1-skyway",
+    "url": "https://www.asos.com/fr/jack-jones/jack-jones-pull-ras-de-cou-oversize-en-maille-duveteuse-bleu-clair/prd/209176050#colourWayId-209176051",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211488483",
     "name": "Jack & Jones gilet en maille duveteuse à col rond en noir",
     "brand": "Jack & Jones",
@@ -15486,30 +15587,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211018859",
-    "name": "Jack & Jones pull en maille oversize noir",
-    "brand": "Jack & Jones",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "homme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "oversize"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/jack-jones-pull-en-maille-oversize-noir/211018859-1-black",
-    "url": "https://www.asos.com/fr/jack-jones/jack-jones-pull-en-maille-oversize-noir/prd/211018859#colourWayId-211018872",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-210399343",
     "name": "Jack & Jones pull en maille torsadée beige",
     "brand": "Jack & Jones",
@@ -15531,54 +15608,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/jack-jones-pull-en-maille-torsadee-beige/210399343-1-oatmealmelange",
     "url": "https://www.asos.com/fr/jack-jones/jack-jones-pull-en-maille-torsadee-beige/prd/210399343#colourWayId-210399351",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-210398978",
-    "name": "Jack & Jones pull oversize duveteux vert olive",
-    "brand": "Jack & Jones",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "homme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "vert"
-    ],
-    "fits": [
-      "oversize"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/jack-jones-pull-oversize-duveteux-vert-olive/210398978-1-rosin",
-    "url": "https://www.asos.com/fr/jack-jones/jack-jones-pull-oversize-duveteux-vert-olive/prd/210398978#colourWayId-210398979",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-212135598",
-    "name": "Mango gilet en maille zippé marron",
-    "brand": "Mango",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "homme",
-    "price": 59.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/mango-gilet-en-maille-zippe-marron/212135598-1-brown",
-    "url": "https://www.asos.com/fr/mango/mango-gilet-en-maille-zippe-marron/prd/212135598#colourWayId-212135605",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -15702,27 +15731,28 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-212013835",
-    "name": "Pull&Bear Gilet zippé côtelé en gris chiné",
-    "brand": "Pull&Bear",
+    "id": "asos-210755583",
+    "name": "Nike Training One gilet en polaire bordeaux",
+    "brand": "Nike Training",
     "store": "ASOS",
     "type": "pull",
     "gender": "femme",
-    "price": 29.99,
+    "price": 79.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
+      "casual",
+      "sport"
     ],
     "colors": [
-      "gris"
+      "bordeaux"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/pullbear-gilet-zippe-cotele-en-gris-chine/212013835-1-greymarl",
-    "url": "https://www.asos.com/fr/pullbear/pullbear-gilet-zippe-cotele-en-gris-chine/prd/212013835#colourWayId-212013845",
+    "image": "https://images.asos-media.com/products/nike-training-one-gilet-en-polaire-bordeaux/210755583-1-burgundy",
+    "url": "https://www.asos.com/fr/nike-training/nike-training-one-gilet-en-polaire-bordeaux/prd/210755583#colourWayId-210755589",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -15747,6 +15777,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/pullbear-pull-en-maille-a-col-rond-rouge/212295804-1-red",
     "url": "https://www.asos.com/fr/pullbear/pullbear-pull-en-maille-a-col-rond-rouge/prd/212295804#colourWayId-212295805",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211806227",
+    "name": "Pull&Bear pull à demi-zip noir",
+    "brand": "Pull&Bear",
+    "store": "ASOS",
+    "type": "pull",
+    "gender": "homme",
+    "price": 35.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/pullbear-pull-a-demi-zip-noir/211806227-1-black",
+    "url": "https://www.asos.com/fr/pullbear/pullbear-pull-a-demi-zip-noir/prd/211806227#colourWayId-211806228",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -15898,30 +15952,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211905653",
-    "name": "Threadbare pull en maille à col rond rayé dégradé gris",
-    "brand": "Threadbare",
-    "store": "ASOS",
-    "type": "pull",
-    "gender": "homme",
-    "price": 23.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/threadbare-pull-en-maille-a-col-rond-raye-degrade-gris/211905653-1-grey",
-    "url": "https://www.asos.com/fr/threadbare/threadbare-pull-en-maille-a-col-rond-raye-degrade-gris/prd/211905653#colourWayId-211905655",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-208076033",
     "name": "Topman -Pull col roulé classique en maille - Taupe",
     "brand": "Topman",
@@ -15991,6 +16021,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/topman-pull-col-roule-en-maille-torsadee-coupe-relax-en-ecru/210910529-1-stone",
     "url": "https://www.asos.com/fr/topman/topman-pull-col-roule-en-maille-torsadee-coupe-relax-en-ecru/prd/210910529#colourWayId-210910530",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211679690",
+    "name": "Weekday pull oversize coupe carrée à rayures rose et noires",
+    "brand": "Weekday",
+    "store": "ASOS",
+    "type": "pull",
+    "gender": "homme",
+    "price": 45.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir",
+      "rose"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/weekday-pull-oversize-coupe-carree-a-rayures-rose-et-noires/211679690-1-pinkblackstripe",
+    "url": "https://www.asos.com/fr/weekday/weekday-pull-oversize-coupe-carree-a-rayures-rose-et-noires/prd/211679690#colourWayId-211679691",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -16432,31 +16487,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-hotline-mules-a-bout-pointu-a-talons-en-turquoise/211360768-1-turquoise",
     "url": "https://www.asos.com/fr/asos-design/asos-design-hotline-mules-a-bout-pointu-a-talons-en-turquoise/prd/211360768#colourWayId-211360771",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211157207",
-    "name": "ASOS DESIGN Nigella sandales à talons hauts oversize avec détail fleur à nouer à la jambe en noir et rouge",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "sandals",
-    "gender": "femme",
-    "price": 18.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir",
-      "beige"
-    ],
-    "fits": [
-      "oversize"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-nigella-sandales-a-talons-hauts-oversize-avec-detail-fleur-a-nouer-a-la-jambe-en-noir-et-rouge/211157207-1-blackred",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-nigella-sandales-a-talons-hauts-oversize-avec-detail-fleur-a-nouer-a-la-jambe-en-noir-et-rouge/prd/211157207#colourWayId-211157221",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -17677,31 +17707,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211412842",
-    "name": "Topshop Marcel sandales à talon angulaire noires",
-    "brand": "Topshop",
-    "store": "ASOS",
-    "type": "sandals",
-    "gender": "femme",
-    "price": 52.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir",
-      "beige"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/topshop-marcel-sandales-a-talon-angulaire-noires/211412842-1-black",
-    "url": "https://www.asos.com/fr/topshop/topshop-marcel-sandales-a-talon-angulaire-noires/prd/211412842#colourWayId-211412843",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-209792301",
     "name": "Walk London Ezra sandale à bride arrière marron",
     "brand": "WALK LONDON",
@@ -17847,6 +17852,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-top-densemble-asymetrique-en-maille-a-motif-zebre-marron/211031724-1-brownzebra",
     "url": "https://www.asos.com/fr/asos-design/asos-design-ensemble-avec-top-asymetrique-en-maille-a-zebrures-marron/grp/211058638#colourWayId-211031729&productId-211031724",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211079467",
+    "name": "ASOS DESIGN - Top d'ensemble asymétrique en maille à pois - Marron",
+    "brand": "ASOS DESIGN",
+    "store": "ASOS",
+    "type": "set",
+    "gender": "femme",
+    "price": 9.23,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asos-design-top-densemble-asymetrique-en-maille-a-pois-marron/211079467-1-brownpolkadot",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-top-densemble-asymetrique-en-maille-a-pois-marron/grp/211125687#colourWayId-211079469&productId-211079467",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -18165,54 +18194,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211289373",
-    "name": "ASOS DESIGN ensemble coordonné veste demi-zip à sequins gris métallisé",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "set",
-    "gender": "femme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-ensemble-coordonne-veste-demi-zip-a-sequins-gris-metallise/211289373-1-gunmetal",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-ensemble-orne-de-sequins-gris-acier/grp/211469489#colourWayId-211289388&productId-211289373",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-212051105",
-    "name": "ASOS DESIGN ensemble habillé coordonné pantalon de costume ample à plis marron",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "set",
-    "gender": "homme",
-    "price": 49.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-ensemble-habille-coordonne-pantalon-de-costume-ample-a-plis-marron/212051105-1-brown",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-ensemble-elegant-avec-pantalon-large-ajuste-et-blouson-harrington-marron/grp/212363186#colourWayId-212051115&productId-212051105",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211432466",
     "name": "ASOS DESIGN ensemble hoodie oversize extrême avec passepoil vert",
     "brand": "ASOS DESIGN",
@@ -18405,30 +18386,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-212051124",
-    "name": "ASOS DESIGN veste Harrington habillée d’ensemble 2 pièces à col cheminée marron",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "set",
-    "gender": "homme",
-    "price": 94.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-veste-harrington-habillee-densemble-2-pieces-a-col-cheminee-marron/212051124-1-brown",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-ensemble-elegant-avec-pantalon-large-ajuste-et-blouson-harrington-marron/grp/212363186#colourWayId-212051131&productId-212051124",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-212051068",
     "name": "ASOS DESIGN veste Harrington élégante à col cheminée d'ensemble coordonné noire",
     "brand": "ASOS DESIGN",
@@ -18474,31 +18431,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-veste-de-survetement-habillee-assortie-en-gris-charbon-a-microtexture/211391335-1-charcoalgrey",
     "url": "https://www.asos.com/fr/asos-design/asos-design-veste-de-survetement-densemble-habillee-en-tissu-micro-texture-gris-anthracite/grp/212073752#colourWayId-211391339&productId-211391335",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211435892",
-    "name": "ASOS DESIGN veste en satin à col montant taupe, ensemble 2 pièces",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "set",
-    "gender": "femme",
-    "price": 69.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "chic"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-veste-en-satin-a-col-montant-taupe-ensemble-2-pieces/211435892-1-taupe",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-ensemble-avec-veste-en-tissu-satine-a-col-cheminee-taupe/grp/211472692#colourWayId-211435894&productId-211435892",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -18575,27 +18507,99 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211097976",
-    "name": "Kaiia pantalon de jogging large à détails logo et boutons, en ensemble 2 pièces, chocolat",
-    "brand": "Kaiia",
+    "id": "asos-212112307",
+    "name": "Abercrombie & Fitch bas de pyjama droit coordonné",
+    "brand": "Abercrombie & Fitch",
     "store": "ASOS",
     "type": "set",
-    "gender": "femme",
-    "price": 43.99,
+    "gender": "homme",
+    "price": 50.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "marron"
+      "vert"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/kaiia-pantalon-de-jogging-large-a-details-logo-et-boutons-en-ensemble-2-pieces-chocolat/211097976-1-warmbrown",
-    "url": "https://www.asos.com/fr/kaiia/kaiia-ensemble-en-coton-majoritaire-avec-sweat-a-logo-et-col-boutonne-et-pantalon-de-jogging/grp/211868738#colourWayId-211097979&productId-211097976",
+    "image": "https://images.asos-media.com/products/abercrombie-fitch-bas-de-pyjama-droit-coordonne/212112307-1-darkgreen",
+    "url": "https://www.asos.com/fr/abercrombie-fitch/abercrombie-fitch-ensemble-de-pyjama-vert-fonce/grp/212114377#colourWayId-212112322&productId-212112307",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-212112248",
+    "name": "Abercrombie & Fitch haut de pyjama Henley coordonné vert foncé",
+    "brand": "Abercrombie & Fitch",
+    "store": "ASOS",
+    "type": "set",
+    "gender": "homme",
+    "price": 42.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "vert"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/abercrombie-fitch-haut-de-pyjama-henley-coordonne-vert-fonce/212112248-1-darkgreen",
+    "url": "https://www.asos.com/fr/abercrombie-fitch/abercrombie-fitch-ensemble-de-pyjama-vert-fonce/grp/212114377#colourWayId-212112252&productId-212112248",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211028824",
+    "name": "COLLUSION hoodie zippé coupe carrée épais en ensemble coordonné gris charbon",
+    "brand": "Collusion",
+    "store": "ASOS",
+    "type": "set",
+    "gender": "femme",
+    "price": 27.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/collusion-hoodie-zippe-coupe-carree-epais-en-ensemble-coordonne-gris-charbon/211028824-1-charcoal",
+    "url": "https://www.asos.com/fr/collusion/collusion-ensemble-anthracite/grp/211895915#colourWayId-211028825&productId-211028824",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211091485",
+    "name": "COLLUSION jean unisexe coupe ample en délavage brut, ensemble coordonné",
+    "brand": "Collusion",
+    "store": "ASOS",
+    "type": "set",
+    "gender": "homme",
+    "price": 44.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "délavé brut"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/collusion-jean-unisexe-coupe-ample-en-delavage-brut-ensemble-coordonne/211091485-1-rinsewash",
+    "url": "https://www.asos.com/fr/collusion/collusion-ensemble-veste-en-jean-oversize-a-capuche-unisexe-et-jean-delavage-brut/grp/211731027#colourWayId-211091486&productId-211091485",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -18937,30 +18941,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-210700073",
-    "name": "Pull&Bear blazer basique marron",
-    "brand": "Pull&Bear",
-    "store": "ASOS",
-    "type": "set",
-    "gender": "femme",
-    "price": 33.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/pullbear-blazer-basique-marron/210700073-1-brown",
-    "url": "https://www.asos.com/fr/pullbear/pullbear-ensemble-habille-marron/grp/210959942#colourWayId-210700074&productId-210700073",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211557865",
     "name": "Pull&Bear jogger baggy gris chiné",
     "brand": "Pull&Bear",
@@ -19132,28 +19112,27 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211956615",
-    "name": "Sister Jane Unisexe ensemble coordonné blazer Rowan à dos torsadé en bleu marine",
-    "brand": "sister jane",
+    "id": "asos-211823560",
+    "name": "Topshop blazer à col montant en imprimé monochrome",
+    "brand": "Topshop",
     "store": "ASOS",
     "type": "set",
-    "gender": "homme",
-    "price": 166.0,
+    "gender": "femme",
+    "price": 119.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "casual"
     ],
     "colors": [
-      "bleu-marine",
-      "bleu"
+      "marron"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/sister-jane-unisexe-ensemble-coordonne-blazer-rowan-a-dos-torsade-en-bleu-marine/211956615-1-navy",
-    "url": "https://www.asos.com/fr/sister-jane/sister-jane-rowan-ensemble-unisexe-bleu-marine/grp/212367143#colourWayId-211956616&productId-211956615",
+    "image": "https://images.asos-media.com/products/topshop-blazer-a-col-montant-en-imprime-monochrome/211823560-1-monoprint",
+    "url": "https://www.asos.com/fr/topshop/topshop-mini-jupe-densemble-a-imprime-noir-et-blanc/grp/212144083#colourWayId-211823569&productId-211823560",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -19452,6 +19431,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211397352",
+    "name": "Weekend Collective jogger resserré en bas, motif léopard graphique, gris chiné",
+    "brand": "ASOS Weekend Collective",
+    "store": "ASOS",
+    "type": "set",
+    "gender": "femme",
+    "price": 18.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/weekend-collective-jogger-resserre-en-bas-motif-leopard-graphique-gris-chine/211397352-1-greymarl",
+    "url": "https://www.asos.com/fr/asos-weekend-collective/weekend-collective-ensemble-molletonne-a-imprime-leopard-et-graphique-gris-chine/grp/211884707#colourWayId-211397361&productId-211397352",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211574968",
     "name": "Weekend Collective pantalon large en coton peau de pêche avec motif graphique heritage à rayures",
     "brand": "ASOS Weekend Collective",
@@ -19720,30 +19723,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211038100",
-    "name": "ASOS DESIGN chemise oversize coupe carrée blanche",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "shirt",
-    "gender": "femme",
-    "price": 26.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "blanc"
-    ],
-    "fits": [
-      "oversize"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-chemise-oversize-coupe-carree-blanche/211038100-1-white",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-chemise-oversize-coupe-carree-blanche/prd/211038100#colourWayId-211038101",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-210736702",
     "name": "ASOS DESIGN chemise oversize en denim délavage brut",
     "brand": "ASOS DESIGN",
@@ -19813,30 +19792,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asos-design-chemise-oversize-a-base-arrondie-blanche/211038692-1-white",
     "url": "https://www.asos.com/fr/asos-design/asos-design-chemise-oversize-a-base-arrondie-blanche/prd/211038692#colourWayId-211038693",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-210836845",
-    "name": "ASOS DESIGN chemise oversize à carreaux verts brossée",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "shirt",
-    "gender": "femme",
-    "price": 34.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "vert"
-    ],
-    "fits": [
-      "oversize"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-chemise-oversize-a-carreaux-verts-brossee/210836845-1-greencheck",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-chemise-oversize-a-carreaux-verts-brossee/prd/210836845#colourWayId-210836846",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -20059,6 +20014,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-212186458",
+    "name": "Bershka t-shirt court coupe carrée à manches longues noir",
+    "brand": "Bershka",
+    "store": "ASOS",
+    "type": "shirt",
+    "gender": "femme",
+    "price": 15.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/bershka-t-shirt-court-coupe-carree-a-manches-longues-noir/212186458-1-black",
+    "url": "https://www.asos.com/fr/bershka/bershka-t-shirt-court-coupe-carree-a-manches-longues-noir/prd/212186458#colourWayId-212186459",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211709955",
     "name": "Bershka t-shirt rayé coupe carrée à manches longues marron",
     "brand": "Bershka",
@@ -20131,31 +20110,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211473478",
-    "name": "Brave Soul Studio chemise à manches longues à carreaux beige, marron et caramel",
-    "brand": "Brave Soul",
-    "store": "ASOS",
-    "type": "shirt",
-    "gender": "homme",
-    "price": 10.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "beige",
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/brave-soul-studio-chemise-a-manches-longues-a-carreaux-beige-marron-et-caramel/211473478-1-multi",
-    "url": "https://www.asos.com/fr/brave-soul/brave-soul-studio-chemise-a-manches-longues-a-carreaux-beige-marron-et-caramel/prd/211473478#colourWayId-211473484",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-210475277",
     "name": "COLLUSION - Chemise ajustée à ourlet asymétrique - Blanc",
     "brand": "Collusion",
@@ -20177,6 +20131,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/collusion-chemise-ajustee-a-ourlet-asymetrique-blanc/210475277-1-white",
     "url": "https://www.asos.com/fr/collusion/collusion-chemise-ajustee-a-ourlet-asymetrique-blanc/prd/210475277#colourWayId-210475279",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211215631",
+    "name": "COLLUSION chemise oversized à manches longues et col cheminée à carreaux monochromes",
+    "brand": "Collusion",
+    "store": "ASOS",
+    "type": "shirt",
+    "gender": "femme",
+    "price": 44.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "noir",
+      "blanc"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/collusion-chemise-oversized-a-manches-longues-et-col-cheminee-a-carreaux-monochromes/211215631-1-monocheck",
+    "url": "https://www.asos.com/fr/collusion/collusion-chemise-oversized-a-manches-longues-et-col-cheminee-a-carreaux-monochromes/prd/211215631#colourWayId-211215633",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -20227,6 +20206,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/carhartt-wip-lucas-chemise-en-jean-a-manches-longues-bleu-stonewash/211063712-1-blue",
     "url": "https://www.asos.com/fr/carhartt-wip/carhartt-wip-lucas-chemise-en-jean-a-manches-longues-bleu-stonewash/prd/211063712#colourWayId-211063722",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-209859743",
+    "name": "Collusion - Chemise oversize rayée à fente goutte d'eau - Bleu",
+    "brand": "Collusion",
+    "store": "ASOS",
+    "type": "shirt",
+    "gender": "femme",
+    "price": 10.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "bleu"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/collusion-chemise-oversize-rayee-a-fente-goutte-deau-bleu/209859743-1-blue",
+    "url": "https://www.asos.com/fr/collusion/collusion-chemise-oversize-rayee-a-fente-goutte-deau-bleu/prd/209859743#colourWayId-209859744",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -20595,30 +20598,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-209242676",
-    "name": "Levi's - Sunset Camp - Chemise à manches courtes - Blanc",
-    "brand": "Levi's",
-    "store": "ASOS",
-    "type": "shirt",
-    "gender": "homme",
-    "price": 13.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "blanc"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/levis-sunset-camp-chemise-a-manches-courtes-blanc/209242676-1-white",
-    "url": "https://www.asos.com/fr/levis/levis-sunset-camp-chemise-a-manches-courtes-blanc/prd/209242676#colourWayId-209242679",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211583122",
     "name": "Liquor N Poker surchemise à fermeture à crochets pied-de-poule bleue",
     "brand": "Liquor N Poker",
@@ -20664,6 +20643,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/new-look-chemise-densemble-coupe-carree-aspect-lin-blanc-casse/210421427-1-offwhite",
     "url": "https://www.asos.com/fr/new-look/new-look-ensemble-chemise-et-pantalon-aspect-lin-blanc-casse/grp/211108881#colourWayId-210421428&productId-210421427",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-202504477",
+    "name": "ONLY & SONS - Chemise ajustée à manches courtes en lin mélangé - Blanc",
+    "brand": "ONLY & SONS",
+    "store": "ASOS",
+    "type": "shirt",
+    "gender": "homme",
+    "price": 28.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "blanc"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/only-sons-chemise-ajustee-a-manches-courtes-en-lin-melange-blanc/202504477-1-white",
+    "url": "https://www.asos.com/fr/only-sons/only-sons-chemise-ajustee-a-manches-courtes-en-lin-melange-blanc/prd/202504477#colourWayId-202504486",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -20811,30 +20814,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-202614093",
-    "name": "Only & Sons - Chemise à col grand-père en lin mélangé - Blanc",
-    "brand": "ONLY & SONS",
-    "store": "ASOS",
-    "type": "shirt",
-    "gender": "homme",
-    "price": 37.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "blanc"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/only-sons-chemise-a-col-grand-pere-en-lin-melange-blanc/202614093-1-white",
-    "url": "https://www.asos.com/fr/only-sons/only-sons-chemise-a-col-grand-pere-en-lin-melange-blanc/prd/202614093#colourWayId-202614094",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-210953265",
     "name": "Pull&Bear - Chemise champêtre en lin mélangé - Beige",
     "brand": "Pull&Bear",
@@ -20957,6 +20936,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211526444",
+    "name": "Reclaimed Vintage chemise boxy à manches courtes à carreaux marron",
+    "brand": "Reclaimed Vintage",
+    "store": "ASOS",
+    "type": "shirt",
+    "gender": "homme",
+    "price": 37.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "vintage"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/reclaimed-vintage-chemise-boxy-a-manches-courtes-a-carreaux-marron/211526444-1-browncheck",
+    "url": "https://www.asos.com/fr/reclaimed-vintage/reclaimed-vintage-chemise-boxy-a-manches-courtes-a-carreaux-marron/prd/211526444#colourWayId-211526461",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211524887",
     "name": "Reclaimed Vintage chemise courte à manches courtes coupe carrée à carreaux bleus",
     "brand": "Reclaimed Vintage",
@@ -21055,30 +21059,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211801562",
-    "name": "Stradivarius chemise à rayures col V marron",
-    "brand": "Stradivarius",
-    "store": "ASOS",
-    "type": "shirt",
-    "gender": "femme",
-    "price": 32.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/stradivarius-chemise-a-rayures-col-v-marron/211801562-1-brown",
-    "url": "https://www.asos.com/fr/stradivarius/stradivarius-chemise-a-rayures-col-v-marron/prd/211801562#colourWayId-211801567",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211582023",
     "name": "Topshop chemise oversize structurée en coton gratté cobalt",
     "brand": "Topshop",
@@ -21100,6 +21080,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/topshop-chemise-oversize-structuree-en-coton-gratte-cobalt/211582023-1-cobalt",
     "url": "https://www.asos.com/fr/topshop/topshop-chemise-oversize-structuree-en-coton-gratte-cobalt/prd/211582023#colourWayId-211582024",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211679683",
+    "name": "Weekday chemise oversize coupe carrée à carreaux taupe",
+    "brand": "Weekday",
+    "store": "ASOS",
+    "type": "shirt",
+    "gender": "homme",
+    "price": 45.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "taupe à carreaux"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/weekday-chemise-oversize-coupe-carree-a-carreaux-taupe/211679683-1-molecheck",
+    "url": "https://www.asos.com/fr/weekday/weekday-chemise-oversize-coupe-carree-a-carreaux-taupe/prd/211679683#colourWayId-211679684",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -21730,6 +21734,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211709226",
+    "name": "Bershka bermuda en jean long avec détail de poche en bleu marine",
+    "brand": "Bershka",
+    "store": "ASOS",
+    "type": "short",
+    "gender": "femme",
+    "price": 35.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "bleu-marine",
+      "bleu"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/bershka-bermuda-en-jean-long-avec-detail-de-poche-en-bleu-marine/211709226-1-navy",
+    "url": "https://www.asos.com/fr/bershka/bershka-bermuda-en-jean-long-avec-detail-de-poche-en-bleu-marine/prd/211709226#colourWayId-211709227",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211968016",
     "name": "Bershka bermuda short à double boutonnage noir",
     "brand": "Bershka",
@@ -22063,30 +22092,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/jack-jones-tony-short-en-jean-ample-delave-clair/210017570-1-lightwash",
     "url": "https://www.asos.com/fr/jack-jones/jack-jones-tony-short-en-jean-ample-delave-clair/prd/210017570#colourWayId-210017579",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-207074681",
-    "name": "Levi's - 501 Original - Short en jean - Gris délavé",
-    "brand": "Levi's",
-    "store": "ASOS",
-    "type": "short",
-    "gender": "femme",
-    "price": 32.5,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/levis-501-original-short-en-jean-gris-delave/207074681-1-grey",
-    "url": "https://www.asos.com/fr/levis/levis-501-original-short-en-jean-gris-delave/prd/207074681#colourWayId-207074683",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -22723,6 +22728,32 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-210124312",
+    "name": "adidas Originals - Short en satin avec ourlets en dentelle - Noir",
+    "brand": "adidas Originals",
+    "store": "ASOS",
+    "type": "short",
+    "gender": "femme",
+    "price": 37.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "sport",
+      "chic"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/adidas-originals-short-en-satin-avec-ourlets-en-dentelle-noir/210124312-1-black",
+    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-short-en-satin-avec-ourlets-en-dentelle-noir/prd/210124312#colourWayId-210124313",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-210250427",
     "name": "adidas Originals short Firebird à rayures fines bleu marine",
     "brand": "adidas Originals",
@@ -22771,32 +22802,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/adidas-originals-short-firebird-a-rayures-fines-rouges/210250767-1-red",
     "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-short-firebird-a-rayures-fines-rouges/prd/210250767#colourWayId-210250779",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-210250795",
-    "name": "adidas Originals short de course à trois bandes rose et rouge",
-    "brand": "adidas Originals",
-    "store": "ASOS",
-    "type": "short",
-    "gender": "femme",
-    "price": 31.5,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "sport"
-    ],
-    "colors": [
-      "rouge",
-      "rose"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/adidas-originals-short-de-course-a-trois-bandes-rose-et-rouge/210250795-1-lpink",
-    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-short-de-course-a-trois-bandes-rose-et-rouge/prd/210250795#colourWayId-210250802",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -23216,8 +23221,8 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211945808",
-    "name": "ASOS DESIGN jupe midi à sequins imprimée motif cerfs",
+    "id": "asos-211902714",
+    "name": "ASOS DESIGN jupe midi à sequins imprimée à zébrures",
     "brand": "ASOS DESIGN",
     "store": "ASOS",
     "type": "skirt",
@@ -23229,14 +23234,14 @@
       "casual"
     ],
     "colors": [
-      "imprimé cerf"
+      "zèbre"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-jupe-midi-a-sequins-imprimee-motif-cerfs/211945808-1-deerprint",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-jupe-midi-a-sequins-imprimee-motif-cerfs/prd/211945808#colourWayId-211945809",
+    "image": "https://images.asos-media.com/products/asos-design-jupe-midi-a-sequins-imprimee-a-zebrures/211902714-1-zebra",
+    "url": "https://www.asos.com/fr/asos-design/asos-design-jupe-midi-a-sequins-imprimee-a-zebrures/prd/211902714#colourWayId-211902743",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -23290,30 +23295,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211016432",
-    "name": "ASOS DESIGN mini-jupe à imprimé animal brossé",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "skirt",
-    "gender": "femme",
-    "price": 37.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "animal brossé"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-mini-jupe-a-imprime-animal-brosse/211016432-1-brushedanimal",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-mini-jupe-a-imprime-animal-brosse/prd/211016432#colourWayId-211016437",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211401977",
     "name": "Daisy Street jupe midi à ourlet asymétrique à double épaisseur avec bordure en dentelle kaki",
     "brand": "Daisy Street",
@@ -23360,30 +23341,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/liquor-n-poker-mini-jupe-en-denim-velours-marron-avec-detail-boucle-de-pompier/211236296-1-brown",
     "url": "https://www.asos.com/fr/liquor-n-poker/liquor-n-poker-ensemble-veste-en-velours-a-boucle-mousqueton-et-mini-jupe-en-jean-marron/grp/212079564#colourWayId-211236298&productId-211236296",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-212151943",
-    "name": "Mango jupe mi-longue taille haute avec dentelle, bordeaux",
-    "brand": "Mango",
-    "store": "ASOS",
-    "type": "skirt",
-    "gender": "femme",
-    "price": 49.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bordeaux"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/mango-jupe-mi-longue-taille-haute-avec-dentelle-bordeaux/212151943-1-burgundy",
-    "url": "https://www.asos.com/fr/mango/mango-jupe-mi-longue-taille-haute-avec-dentelle-bordeaux/prd/212151943#colourWayId-212151944",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -23579,6 +23536,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211101118",
+    "name": "Topshop jupe longue colonne surpiquée couleur camel",
+    "brand": "Topshop",
+    "store": "ASOS",
+    "type": "skirt",
+    "gender": "femme",
+    "price": 74.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/topshop-jupe-longue-colonne-surpiquee-couleur-camel/211101118-1-tan",
+    "url": "https://www.asos.com/fr/topshop/topshop-jupe-longue-colonne-surpiquee-couleur-camel/prd/211101118#colourWayId-211101127",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211343753",
     "name": "Topshop jupe longue en jean à boutons sur le devant barrel indigo",
     "brand": "Topshop",
@@ -23600,6 +23581,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/topshop-jupe-longue-en-jean-a-boutons-sur-le-devant-barrel-indigo/211343753-1-indigo",
     "url": "https://www.asos.com/fr/topshop/topshop-jupe-longue-en-jean-a-boutons-sur-le-devant-barrel-indigo/prd/211343753#colourWayId-211343763",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211358986",
+    "name": "Topshop jupe longue fluide en mousseline transparente à imprimé géométrique bleu",
+    "brand": "Topshop",
+    "store": "ASOS",
+    "type": "skirt",
+    "gender": "femme",
+    "price": 15.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "bleu"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/topshop-jupe-longue-fluide-en-mousseline-transparente-a-imprime-geometrique-bleu/211358986-1-blueprint",
+    "url": "https://www.asos.com/fr/topshop/topshop-jupe-longue-fluide-en-mousseline-transparente-a-imprime-geometrique-bleu/prd/211358986#colourWayId-211358987",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -23828,6 +23833,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-207691354",
+    "name": "Asics - Gel-1130 - Baskets - Noir et argenté pur",
+    "brand": "Asics",
+    "store": "ASOS",
+    "type": "sneakers",
+    "gender": "homme",
+    "price": 100.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/asics-gel-1130-baskets-noir-et-argente-pur/207691354-1-black",
+    "url": "https://www.asos.com/fr/asics/asics-gel-1130-baskets-noir-et-argente-pur/prd/207691354#colourWayId-207691355",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-207690384",
     "name": "Asics - Gel-NYC - Baskets - Gris graphite et noir",
     "brand": "Asics",
@@ -23851,31 +23881,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/asics-gel-nyc-baskets-gris-graphite-et-noir/207690384-1-grey",
     "url": "https://www.asos.com/fr/asics/asics-gel-nyc-baskets-gris-graphite-et-noir/prd/207690384#colourWayId-207690406",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-210822314",
-    "name": "Asics - Gel-Venture 6 - Baskets - Beige",
-    "brand": "Asics",
-    "store": "ASOS",
-    "type": "sneakers",
-    "gender": "homme",
-    "price": 79.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear"
-    ],
-    "colors": [
-      "beige"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asics-gel-venture-6-baskets-beige/210822314-1-beige",
-    "url": "https://www.asos.com/fr/asics/asics-gel-venture-6-baskets-beige/prd/210822314#colourWayId-210822315",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -24242,32 +24247,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-210324010",
-    "name": "New Balance - Fuelcell Rebel v5 - Baskets de course pour femme - Pêche",
-    "brand": "New Balance",
-    "store": "ASOS",
-    "type": "sneakers",
-    "gender": "femme",
-    "price": 80.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear",
-      "sport"
-    ],
-    "colors": [
-      "rose"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/new-balance-fuelcell-rebel-v5-baskets-de-course-pour-femme-peche/210324010-1-pink",
-    "url": "https://www.asos.com/fr/new-balance/new-balance-fuelcell-rebel-v5-baskets-de-course-pour-femme-peche/prd/210324010#colourWayId-210324011",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-210213006",
     "name": "New Balance 204L baskets marron",
     "brand": "New Balance",
@@ -24317,6 +24296,33 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/new-balance-574-baskets-blanches/210326707-1-ivory",
     "url": "https://www.asos.com/fr/new-balance/new-balance-574-baskets-blanches/prd/210326707#colourWayId-210326708",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-210323911",
+    "name": "New Balance Fuelcell Rebel v5 baskets de running femme marron et noir",
+    "brand": "New Balance",
+    "store": "ASOS",
+    "type": "sneakers",
+    "gender": "femme",
+    "price": 96.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear",
+      "sport"
+    ],
+    "colors": [
+      "noir",
+      "marron"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/new-balance-fuelcell-rebel-v5-baskets-de-running-femme-marron-et-noir/210323911-1-brown",
+    "url": "https://www.asos.com/fr/new-balance/new-balance-fuelcell-rebel-v5-baskets-de-running-femme-marron-et-noir/prd/210323911#colourWayId-210323912",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -24657,13 +24663,13 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-209691659",
-    "name": "PUMA - Speedcat GO - Chaussures style babies - Rose clair",
+    "id": "asos-210555420",
+    "name": "PUMA Speedcat mules noires",
     "brand": "Puma",
     "store": "ASOS",
     "type": "sneakers",
     "gender": "femme",
-    "price": 32.99,
+    "price": 59.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -24672,41 +24678,14 @@
       "sport"
     ],
     "colors": [
-      "rose"
+      "noir"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/puma-speedcat-go-chaussures-style-babies-rose-clair/209691659-1-lightpink",
-    "url": "https://www.asos.com/fr/puma/puma-speedcat-go-chaussures-style-babies-rose-clair/prd/209691659#colourWayId-209691661",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-210831065",
-    "name": "PUMA Speedcat VTG x ROSÉ baskets bordeaux",
-    "brand": "Puma",
-    "store": "ASOS",
-    "type": "sneakers",
-    "gender": "femme",
-    "price": 99.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear",
-      "sport"
-    ],
-    "colors": [
-      "rouge",
-      "bordeaux"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/puma-speedcat-vtg-x-rose-baskets-bordeaux/210831065-1-red",
-    "url": "https://www.asos.com/fr/puma/puma-speedcat-vtg-x-rose-baskets-bordeaux/prd/210831065#colourWayId-210831067",
+    "image": "https://images.asos-media.com/products/puma-speedcat-mules-noires/210555420-1-black",
+    "url": "https://www.asos.com/fr/puma/puma-speedcat-mules-noires/prd/210555420#colourWayId-210555427",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -24757,6 +24736,32 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/pullbear-baskets-retro-blanc/210258683-1-white",
     "url": "https://www.asos.com/fr/pullbear/pullbear-baskets-retro-blanc/prd/210258683#colourWayId-210258684",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-210555751",
+    "name": "Puma Speedcat Fleur ballerines argentées métallisées",
+    "brand": "Puma",
+    "store": "ASOS",
+    "type": "sneakers",
+    "gender": "femme",
+    "price": 49.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear",
+      "sport"
+    ],
+    "colors": [
+      "argent"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/puma-speedcat-fleur-ballerines-argentees-metallisees/210555751-1-silver",
+    "url": "https://www.asos.com/fr/puma/puma-speedcat-fleur-ballerines-argentees-metallisees/prd/210555751#colourWayId-210555752",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -24816,7 +24821,7 @@
     "brand": "Salomon",
     "store": "ASOS",
     "type": "sneakers",
-    "gender": "femme",
+    "gender": "homme",
     "price": 99.99,
     "quality": 7,
     "deliveryDays": 4,
@@ -24861,38 +24866,12 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-209899667",
-    "name": "Salomon - XT-6 - Baskets - Cloudburst/rose givré",
-    "brand": "Salomon",
-    "store": "ASOS",
-    "type": "sneakers",
-    "gender": "femme",
-    "price": 139.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear"
-    ],
-    "colors": [
-      "gris",
-      "rose"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/salomon-xt-6-baskets-cloudburst-rose-givre/209899667-1-pinkandgrey",
-    "url": "https://www.asos.com/fr/salomon/salomon-xt-6-baskets-cloudburst-rose-givre/prd/209899667#colourWayId-209899678",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211276711",
     "name": "Salomon - XT-WHISPER - Baskets - Olive nuit/sauge argenté",
     "brand": "Salomon",
     "store": "ASOS",
     "type": "sneakers",
-    "gender": "homme",
+    "gender": "femme",
     "price": 150.0,
     "quality": 7,
     "deliveryDays": 4,
@@ -24909,6 +24888,31 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/salomon-xt-whisper-baskets-olive-nuit-sauge-argente/211276711-1-midgreen",
     "url": "https://www.asos.com/fr/salomon/salomon-xt-whisper-baskets-olive-nuit-sauge-argente/prd/211276711#colourWayId-211276717",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-207772495",
+    "name": "Salomon - XT-Whisper - Baskets - Noir",
+    "brand": "Salomon",
+    "store": "ASOS",
+    "type": "sneakers",
+    "gender": "femme",
+    "price": 150.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/salomon-xt-whisper-baskets-noir/207772495-1-black",
+    "url": "https://www.asos.com/fr/salomon/salomon-xt-whisper-baskets-noir/prd/207772495#colourWayId-207772505",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -26541,31 +26545,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211337972",
-    "name": "ASOS DESIGN sweat-shirt à empiècements coupe cocon en marron",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "sweatshirt",
-    "gender": "femme",
-    "price": 9.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear"
-    ],
-    "colors": [
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-sweat-shirt-a-empiecements-coupe-cocon-en-marron/211337972-1-brown",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-sweat-shirt-a-empiecements-coupe-cocon-en-marron/prd/211337972#colourWayId-211337975",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-210893573",
     "name": "ASOS DESIGN veste de survêtement à empiècements à demi-zip en molleton gratté, prune",
     "brand": "ASOS DESIGN",
@@ -26641,13 +26620,13 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-210933499",
-    "name": "Brave Soul sweatshirt à zip 1/4 bleu marine",
-    "brand": "Brave Soul",
+    "id": "asos-210256262",
+    "name": "COLLUSION - Sweat à capuche coupe carrée en maille - Rouge",
+    "brand": "Collusion",
     "store": "ASOS",
     "type": "sweatshirt",
     "gender": "homme",
-    "price": 19.99,
+    "price": 39.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -26655,15 +26634,14 @@
       "streetwear"
     ],
     "colors": [
-      "bleu-marine",
-      "bleu"
+      "rouge"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/brave-soul-sweatshirt-a-zip-1-4-bleu-marine/210933499-1-navy",
-    "url": "https://www.asos.com/fr/brave-soul/brave-soul-sweatshirt-a-zip-1-4-bleu-marine/prd/210933499#colourWayId-210933501",
+    "image": "https://images.asos-media.com/products/collusion-sweat-a-capuche-coupe-carree-en-maille-rouge/210256262-1-red",
+    "url": "https://www.asos.com/fr/collusion/collusion-sweat-a-capuche-coupe-carree-en-maille-rouge/prd/210256262#colourWayId-210256269",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -26743,38 +26721,13 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211399175",
-    "name": "Dare 2b polaire imprimée noir marbré",
-    "brand": "Dare 2b",
-    "store": "ASOS",
-    "type": "sweatshirt",
-    "gender": "homme",
-    "price": 45.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/dare-2b-polaire-imprimee-noir-marbre/211399175-1-blackmarbleprint",
-    "url": "https://www.asos.com/fr/dare-2b/dare-2b-polaire-imprimee-noir-marbre/prd/211399175#colourWayId-211399176",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211223010",
-    "name": "Jack & Jones sweat à capuche en maille à double zip gris foncé",
+    "id": "asos-210910022",
+    "name": "Jack & Jones - Sweat-shirt col zippé - Gris",
     "brand": "Jack & Jones",
     "store": "ASOS",
     "type": "sweatshirt",
     "gender": "homme",
-    "price": 23.99,
+    "price": 21.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -26788,18 +26741,18 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/jack-jones-sweat-a-capuche-en-maille-a-double-zip-gris-fonce/211223010-1-darkgreymelange",
-    "url": "https://www.asos.com/fr/jack-jones/jack-jones-sweat-a-capuche-en-maille-a-double-zip-gris-fonce/prd/211223010#colourWayId-211223014",
+    "image": "https://images.asos-media.com/products/jack-jones-sweat-shirt-col-zippe-gris/210910022-1-lightgreymelange",
+    "url": "https://www.asos.com/fr/jack-jones/jack-jones-sweat-shirt-col-zippe-gris/prd/210910022#colourWayId-210910033",
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211222827",
-    "name": "Jack & Jones sweat à capuche style scuba noir",
+    "id": "asos-210910450",
+    "name": "Jack & Jones - Sweat-shirt à col zippé - Noir",
     "brand": "Jack & Jones",
     "store": "ASOS",
     "type": "sweatshirt",
     "gender": "homme",
-    "price": 19.99,
+    "price": 24.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -26813,8 +26766,8 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/jack-jones-sweat-a-capuche-style-scuba-noir/211222827-1-black",
-    "url": "https://www.asos.com/fr/jack-jones/jack-jones-sweat-a-capuche-style-scuba-noir/prd/211222827#colourWayId-211222828",
+    "image": "https://images.asos-media.com/products/jack-jones-sweat-shirt-a-col-zippe-noir/210910450-1-black",
+    "url": "https://www.asos.com/fr/jack-jones/jack-jones-sweat-shirt-a-col-zippe-noir/prd/210910450#colourWayId-210910452",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -26844,13 +26797,13 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211301685",
-    "name": "Lacoste sweat à capuche avec logo brodé en blanc",
-    "brand": "Lacoste",
+    "id": "asos-210261099",
+    "name": "Levi's sweat-shirt demi-zip à logo batwing original gris clair",
+    "brand": "Levi's",
     "store": "ASOS",
     "type": "sweatshirt",
     "gender": "homme",
-    "price": 94.99,
+    "price": 64.95,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -26858,14 +26811,14 @@
       "streetwear"
     ],
     "colors": [
-      "blanc"
+      "gris"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/lacoste-sweat-a-capuche-avec-logo-brode-en-blanc/211301685-1-white",
-    "url": "https://www.asos.com/fr/lacoste/lacoste-sweat-a-capuche-avec-logo-brode-en-blanc/prd/211301685#colourWayId-211301687",
+    "image": "https://images.asos-media.com/products/levis-sweat-shirt-demi-zip-a-logo-batwing-original-gris-clair/210261099-1-grey",
+    "url": "https://www.asos.com/fr/levis/levis-sweat-shirt-demi-zip-a-logo-batwing-original-gris-clair/prd/210261099#colourWayId-210261100",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -26896,13 +26849,13 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-210755941",
-    "name": "Nike Jordan sweat à capuche Brooklyn à imprimé animal intégral marron",
-    "brand": "Jordan",
+    "id": "asos-210780651",
+    "name": "Nike Club sweat à capuche zippé en marron délavé",
+    "brand": "Nike",
     "store": "ASOS",
     "type": "sweatshirt",
-    "gender": "femme",
-    "price": 79.99,
+    "gender": "homme",
+    "price": 44.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -26917,8 +26870,8 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/nike-jordan-sweat-a-capuche-brooklyn-a-imprime-animal-integral-marron/210755941-1-brown",
-    "url": "https://www.asos.com/fr/jordan/nike-jordan-sweat-a-capuche-brooklyn-a-imprime-animal-integral-marron/prd/210755941#colourWayId-210755943",
+    "image": "https://images.asos-media.com/products/nike-club-sweat-a-capuche-zippe-en-marron-delave/210780651-1-brown",
+    "url": "https://www.asos.com/fr/nike/nike-club-sweat-a-capuche-zippe-en-marron-delave/prd/210780651#colourWayId-210780653",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -27026,6 +26979,32 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-210267879",
+    "name": "Nike sweat à capuche oversize en molleton noir Solo Swoosh",
+    "brand": "Nike",
+    "store": "ASOS",
+    "type": "sweatshirt",
+    "gender": "homme",
+    "price": 69.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear",
+      "sport"
+    ],
+    "colors": [
+      "noir"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/nike-sweat-a-capuche-oversize-en-molleton-noir-solo-swoosh/210267879-1-black",
+    "url": "https://www.asos.com/fr/nike/nike-sweat-a-capuche-oversize-en-molleton-noir-solo-swoosh/prd/210267879#colourWayId-210267882",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-209741161",
     "name": "ONLY & SONS - Sweat à capuche oversize d'ensemble - Noir",
     "brand": "ONLY & SONS",
@@ -27073,7 +27052,7 @@
     ],
     "sizes": [],
     "image": "https://images.asos-media.com/products/pieces-sweat-shirt-oversize-densemble-bleu-marine/210878964-1-skycaptain",
-    "url": "https://www.asos.com/fr/pieces/pieces-sweat-shirt-oversize-densemble-bleu-marine/prd/210878964#colourWayId-210878965",
+    "url": "https://www.asos.com/fr/pieces/pieces-sweat-shirt-oversize-densemble-bleu-marine/grp/211459392#colourWayId-210878965&productId-210878964",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -27152,6 +27131,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211764676",
+    "name": "Pull&Bear sweat à capuche zippé gris chiné",
+    "brand": "Pull&Bear",
+    "store": "ASOS",
+    "type": "sweatshirt",
+    "gender": "homme",
+    "price": 29.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/pullbear-sweat-a-capuche-zippe-gris-chine/211764676-1-greymarl",
+    "url": "https://www.asos.com/fr/pullbear/pullbear-sweat-a-capuche-zippe-gris-chine/prd/211764676#colourWayId-211764678",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211610497",
     "name": "Pull&Bear sweat-shirt coupe relaxed noir",
     "brand": "Pull&Bear",
@@ -27203,6 +27207,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211618857",
+    "name": "Pull&Bear sweat-shirt à demi-zip marron",
+    "brand": "Pull&Bear",
+    "store": "ASOS",
+    "type": "sweatshirt",
+    "gender": "homme",
+    "price": 25.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/pullbear-sweat-shirt-a-demi-zip-marron/211618857-1-brown",
+    "url": "https://www.asos.com/fr/pullbear/pullbear-sweat-shirt-a-demi-zip-marron/prd/211618857#colourWayId-211618872",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211618718",
     "name": "Pull&Bear sweat-shirt à demi-zip noir",
     "brand": "Pull&Bear",
@@ -27228,13 +27257,13 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211716941",
-    "name": "Pull&Bear veste zippée à capuche bleu marine",
-    "brand": "Pull&Bear",
+    "id": "asos-211644141",
+    "name": "Stradivarius sweat-shirt oversize graphique violet",
+    "brand": "Stradivarius",
     "store": "ASOS",
     "type": "sweatshirt",
-    "gender": "homme",
-    "price": 39.99,
+    "gender": "femme",
+    "price": 29.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -27242,41 +27271,14 @@
       "streetwear"
     ],
     "colors": [
-      "bleu-marine",
-      "bleu"
+      "violet"
     ],
     "fits": [
-      "regular"
+      "oversize"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/pullbear-veste-zippee-a-capuche-bleu-marine/211716941-1-navy",
-    "url": "https://www.asos.com/fr/pullbear/pullbear-veste-zippee-a-capuche-bleu-marine/prd/211716941#colourWayId-211716942",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-211371511",
-    "name": "Reclaimed Vintage sweat à capuche unisexe épais gris chiné",
-    "brand": "Reclaimed Vintage",
-    "store": "ASOS",
-    "type": "sweatshirt",
-    "gender": "femme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear",
-      "vintage"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/reclaimed-vintage-sweat-a-capuche-unisexe-epais-gris-chine/211371511-1-greymarl",
-    "url": "https://www.asos.com/fr/reclaimed-vintage/reclaimed-vintage-survetement-unisexe-en-tissu-epais-gris-chine/grp/212125746#colourWayId-211371519&productId-211371511",
+    "image": "https://images.asos-media.com/products/stradivarius-sweat-shirt-oversize-graphique-violet/211644141-1-purple",
+    "url": "https://www.asos.com/fr/stradivarius/stradivarius-sweat-shirt-oversize-graphique-violet/prd/211644141#colourWayId-211644147",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -27330,6 +27332,31 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-211625620",
+    "name": "Tommy Jeans veste teddy zippée coupe relaxed avec logo badge marron",
+    "brand": "Tommy Jeans",
+    "store": "ASOS",
+    "type": "sweatshirt",
+    "gender": "homme",
+    "price": 129.9,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "relaxed"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/tommy-jeans-veste-teddy-zippee-coupe-relaxed-avec-logo-badge-marron/211625620-1-hemlockbrown",
+    "url": "https://www.asos.com/fr/tommy-jeans/tommy-jeans-veste-teddy-zippee-coupe-relaxed-avec-logo-badge-marron/prd/211625620#colourWayId-211625635",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-211294218",
     "name": "Topshop sweat borg à col croisé beige avoine",
     "brand": "Topshop",
@@ -27352,33 +27379,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/topshop-sweat-borg-a-col-croise-beige-avoine/211294218-1-oat",
     "url": "https://www.asos.com/fr/topshop/topshop-sweat-borg-a-col-croise-beige-avoine/prd/211294218#colourWayId-211294219",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-212023997",
-    "name": "adidas Originals Adisignature sweat à capuche zippé intégral 3 bandes en marron foncé / blanc cassé",
-    "brand": "adidas Originals",
-    "store": "ASOS",
-    "type": "sweatshirt",
-    "gender": "homme",
-    "price": 80.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear",
-      "sport"
-    ],
-    "colors": [
-      "blanc",
-      "marron"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/adidas-originals-adisignature-sweat-a-capuche-zippe-integral-3-bandes-en-marron-fonce-blanc-casse/212023997-1-darkbrownoffwhite",
-    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-adisignature-sweat-a-capuche-zippe-integral-3-bandes-en-marron-fonce-blanc-casse/prd/212023997#colourWayId-212023998",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -27460,6 +27460,32 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/adidas-originals-knitted-essentials-sweat-shirt-en-boucle-marron/210961898-1-auroracoffee",
     "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-knitted-essentials-sweat-shirt-en-boucle-marron/prd/210961898#colourWayId-210961900",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211047743",
+    "name": "adidas Originals adiSignature sweat à capuche gris",
+    "brand": "adidas Originals",
+    "store": "ASOS",
+    "type": "sweatshirt",
+    "gender": "homme",
+    "price": 75.0,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual",
+      "streetwear",
+      "sport"
+    ],
+    "colors": [
+      "gris"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/adidas-originals-adisignature-sweat-a-capuche-gris/211047743-1-lightgreyheather",
+    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-adisignature-sweat-a-capuche-gris/prd/211047743#colourWayId-211047744",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -27597,32 +27623,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-212104736",
-    "name": "adidas Originals sweat à capuche zippé intégral Comfort ample à bandes sur la capuche, vert olive",
-    "brand": "adidas Originals",
-    "store": "ASOS",
-    "type": "sweatshirt",
-    "gender": "homme",
-    "price": 70.0,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual",
-      "streetwear",
-      "sport"
-    ],
-    "colors": [
-      "vert"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/adidas-originals-sweat-a-capuche-zippe-integral-comfort-ample-a-bandes-sur-la-capuche-vert-olive/212104736-1-olivethree",
-    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-sweat-a-capuche-zippe-integral-comfort-ample-a-bandes-sur-la-capuche-vert-olive/prd/212104736#colourWayId-212104742",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-211904533",
     "name": "adidas Originals sweat-shirt marron foncé",
     "brand": "adidas Originals",
@@ -27701,13 +27701,13 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-210685963",
-    "name": "adidas Originals veste à capuche camouflage",
+    "id": "asos-211378659",
+    "name": "adidas Originals veste de survêtement en maille zippée intégrale marron et bleue",
     "brand": "adidas Originals",
     "store": "ASOS",
     "type": "sweatshirt",
-    "gender": "homme",
-    "price": 119.99,
+    "gender": "femme",
+    "price": 85.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -27716,24 +27716,25 @@
       "sport"
     ],
     "colors": [
-      "vert"
+      "bleu",
+      "marron"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/adidas-originals-veste-a-capuche-camouflage/210685963-1-mgreen",
-    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-veste-a-capuche-camouflage/prd/210685963#colourWayId-210685965",
+    "image": "https://images.asos-media.com/products/adidas-originals-veste-de-survetement-en-maille-zippee-integrale-marron-et-bleue/211378659-1-darkbrown",
+    "url": "https://www.asos.com/fr/adidas-originals/adidas-originals-veste-de-survetement-en-maille-zippee-integrale-marron-et-bleue/prd/211378659#colourWayId-211378660",
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-212091611",
-    "name": "adidas performance D4t spacerknit sweat-shirt d'entraînement à col rond bleu argenté",
+    "id": "asos-212222920",
+    "name": "adidas performance D4t spacerknit sweat à capuche zippé intégral pour l'entraînement en bleu argenté",
     "brand": "adidas performance",
     "store": "ASOS",
     "type": "sweatshirt",
     "gender": "homme",
-    "price": 65.0,
+    "price": 100.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -27748,8 +27749,8 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://images.asos-media.com/products/adidas-performance-d4t-spacerknit-sweat-shirt-dentrainement-a-col-rond-bleu-argente/212091611-1-silverblue",
-    "url": "https://www.asos.com/fr/adidas-performance/adidas-performance-d4t-spacerknit-sweat-shirt-dentrainement-a-col-rond-bleu-argente/prd/212091611#colourWayId-212091612",
+    "image": "https://images.asos-media.com/products/adidas-performance-d4t-spacerknit-sweat-a-capuche-zippe-integral-pour-lentrainement-en-bleu-argente/212222920-1-silverblue",
+    "url": "https://www.asos.com/fr/adidas-performance/adidas-performance-d4t-spacerknit-sweat-a-capuche-zippe-integral-pour-lentrainement-en-bleu-argente/prd/212222920#colourWayId-212222929",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -27852,6 +27853,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
+    "id": "asos-209570706",
+    "name": "4505 - Icon - T-shirt oversize en coton épais à séchage rapide à manche longues - Blanc cassé",
+    "brand": "4505",
+    "store": "ASOS",
+    "type": "tshirt",
+    "gender": "homme",
+    "price": 24.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "blanc"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/4505-icon-t-shirt-oversize-en-coton-epais-a-sechage-rapide-a-manche-longues-blanc-casse/209570706-1-offwhite",
+    "url": "https://www.asos.com/fr/4505/4505-icon-t-shirt-oversize-en-coton-epais-a-sechage-rapide-a-manche-longues-blanc-casse/prd/209570706#colourWayId-209570707",
+    "verified": "Donnée publique ASOS"
+  },
+  {
     "id": "asos-209569490",
     "name": "4505 - Icon - Top slim de sport à manches longues en tissu à séchage rapide - Noir",
     "brand": "4505",
@@ -27874,30 +27899,6 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/4505-icon-top-slim-de-sport-a-manches-longues-en-tissu-a-sechage-rapide-noir/209569490-1-black",
     "url": "https://www.asos.com/fr/4505/4505-icon-ensemble-de-sport-noir/grp/212231832#colourWayId-209569497&productId-209569490",
-    "verified": "Donnée publique ASOS"
-  },
-  {
-    "id": "asos-212013442",
-    "name": "ASOS DESIGN 'Tokyo Archive' t-shirt à manches longues graphique gris charbon délavé",
-    "brand": "ASOS DESIGN",
-    "store": "ASOS",
-    "type": "tshirt",
-    "gender": "femme",
-    "price": 29.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/asos-design-tokyo-archive-t-shirt-a-manches-longues-graphique-gris-charbon-delave/212013442-1-charcoal",
-    "url": "https://www.asos.com/fr/asos-design/asos-design-tokyo-archive-t-shirt-a-manches-longues-graphique-gris-charbon-delave/prd/212013442#colourWayId-212013443",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -28916,30 +28917,6 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "asos-211854776",
-    "name": "ONLY & SONS t-shirt à manches longues coupe décontractée noir",
-    "brand": "ONLY & SONS",
-    "store": "ASOS",
-    "type": "tshirt",
-    "gender": "homme",
-    "price": 21.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "noir"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://images.asos-media.com/products/only-sons-t-shirt-a-manches-longues-coupe-decontractee-noir/211854776-1-black",
-    "url": "https://www.asos.com/fr/only-sons/only-sons-t-shirt-a-manches-longues-coupe-decontractee-noir/prd/211854776#colourWayId-211854777",
-    "verified": "Donnée publique ASOS"
-  },
-  {
     "id": "asos-212127476",
     "name": "OYSHO T-shirt thermique de première couche, col montant, noir",
     "brand": "OYSHO",
@@ -29205,6 +29182,30 @@
     "sizes": [],
     "image": "https://images.asos-media.com/products/stradivarius-t-shirt-col-v-a-manches-kimono-ecru/211568024-1-ecru",
     "url": "https://www.asos.com/fr/stradivarius/stradivarius-t-shirt-col-v-a-manches-kimono-ecru/prd/211568024#colourWayId-211568029",
+    "verified": "Donnée publique ASOS"
+  },
+  {
+    "id": "asos-211508714",
+    "name": "Stradivarius t-shirt ajusté à manches longues marron",
+    "brand": "Stradivarius",
+    "store": "ASOS",
+    "type": "tshirt",
+    "gender": "femme",
+    "price": 15.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "regular"
+    ],
+    "sizes": [],
+    "image": "https://images.asos-media.com/products/stradivarius-t-shirt-ajuste-a-manches-longues-marron/211508714-1-brown",
+    "url": "https://www.asos.com/fr/stradivarius/stradivarius-t-shirt-ajuste-a-manches-longues-marron/prd/211508714#colourWayId-211508715",
     "verified": "Donnée publique ASOS"
   },
   {
@@ -29551,28 +29552,30 @@
     "verified": "Donnée publique ASOS"
   },
   {
-    "id": "courir-696647df3d6c6a52",
-    "name": "MASTERS COURT",
+    "id": "courir-6274641b1fa8d17d",
+    "name": "TRACKSTER 300",
     "brand": "POLO RALPH LAUREN",
     "store": "Courir",
     "type": "polo",
     "gender": "homme",
-    "price": 155.0,
+    "price": 175.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
+      "streetwear",
       "preppy"
     ],
     "colors": [
       "blanc",
+      "gris",
       "beige"
     ],
     "fits": [
-      "cropped"
+      "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw9a6114f8/images/hi-res/001609800_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/polo-ralph-lauren-masters-court-signature-1609800.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dwd0725164/images/hi-res/001609652_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/polo-ralph-lauren-trackster-300-1609652.html",
     "verified": "Donnée publique Courir"
   },
   {
@@ -29602,62 +29605,37 @@
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "courir-a7d0a98dfaab773b",
-    "name": "SHOX TL",
-    "brand": "NIKE",
+    "id": "courir-cf3b72ba5c6a6354",
+    "name": "GEL-1130",
+    "brand": "ASICS",
     "store": "Courir",
     "type": "sneakers",
     "gender": "homme",
-    "price": 170.0,
+    "price": 120.0,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
       "streetwear"
     ],
     "colors": [
-      "noir",
-      "rouge"
+      "blanc"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dw68f29b61/images/hi-res/001602247_101.jpg?sw=1000&sh=1000&sm=fit",
-    "url": "https://www.courir.com/fr/p/nike-shox-tl-1602247.html",
+    "image": "https://www.courir.com/on/demandware.static/-/Sites-master-catalog-courir/default/dwe40189e1/images/hi-res/001515017_101.jpg?sw=1000&sh=1000&sm=fit",
+    "url": "https://www.courir.com/fr/p/asics-gel-1130-1515017.html",
     "verified": "Donnée publique Courir"
   },
   {
-    "id": "gap-cd98f84c36e94df4",
-    "name": "Pull en maille",
+    "id": "gap-0cc4206a512bf58a",
+    "name": "Sweat à capuche en French Terry avec logo",
     "brand": "GAP",
     "store": "Gap",
-    "type": "longsleeve",
+    "type": "hoodie",
     "gender": "homme",
     "price": 45.49,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "gris"
-    ],
-    "fits": [
-      "straight"
-    ],
-    "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/sFS3uURIN1BXfahaLU1B8EtvM3FeaT_roFgzLHsz_dY/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzdlNDhlOGFhLWU5MzAtNGFiMy04NTcyLTE2M2RiOThjYWM4MzUzNTA2NTJjOWNkOWQ5MmYxYzQxYzBlODNiZWYwYTI1LTgyNzIyNi5qcGc=",
-    "url": "https://www.gap-france.fr/pull-en-maille-22",
-    "verified": "Donnée publique Gap"
-  },
-  {
-    "id": "gap-9ac254194ed728ef",
-    "name": "T-shirt en maille gaufrée avec logo",
-    "brand": "GAP",
-    "store": "Gap",
-    "type": "longsleeve",
-    "gender": "homme",
-    "price": 25.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
@@ -29670,84 +29648,86 @@
       "straight"
     ],
     "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/1ii9dNIIH9dD3UINwfzX8PsAVMjoAQdBkgayVObA6S8/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzL2UzYzI3N2I3LTc5MDMtNDVlZS1hNjg3LTQzMzFiNzg2NjQ1ZTRkMDJmZjE0MzMzZGQ1ZjVhMzY0ZjViOWFlY2RiN2M5LTE3MDk5Ny5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-en-maille-gaufree-avec-logo-4",
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/eqh1_P_BbBXm8KGo-grkabC_L70-D2G5gMuR9dz2NnI/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzYxYWQyZTU1LWY0NTEtNDg5Zi1hNzgxLWQ4YWJhMmM2NGY5ZjRmYmZhYTM3ODc0M2FiMmE1NWY0M2MyMWU5YTZlMTQ4LTY1MjQ3NS5qcGc=",
+    "url": "https://www.gap-france.fr/sweat-a-capuche-en-french-terry-avec-logo-2",
     "verified": "Donnée publique Gap"
   },
   {
-    "id": "gap-744993ff4e6a08a4",
-    "name": "T-shirt Everyday Soft avec logo",
+    "id": "gap-7048af3ce655fdb8",
+    "name": "Sweat avec logo",
     "brand": "GAP",
     "store": "Gap",
-    "type": "tshirt",
+    "type": "sweatshirt",
     "gender": "homme",
-    "price": 16.24,
+    "price": 32.49,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
+      "minimal",
       "casual"
     ],
     "colors": [
-      "beige"
+      "rouge"
     ],
     "fits": [
       "relaxed",
-      "straight",
-      "cropped"
+      "regular"
     ],
     "sizes": [],
-    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/-PbxZCYvt6SKRelQs9879d0k6nrkjBPBeoYvlWNvXr0/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzhiYzEzODA4LWUzNWYtNGNjNC1hYmM4LTI4ZjhmYzRjOGE2Mjk0MjIxM2NjMmE1MmVjMDUxNjY3YWUxMWNlZDNiM2ZhLTExNzMxNS5qcGc=",
-    "url": "https://www.gap-france.fr/t-shirt-everyday-soft-avec-logo-21",
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/V6ohyY7FkX4IL7fX5sjs0O89ggRot-yCy8n9hvIp6O0/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzAzZjk1NzRmLWRjNDMtNGU5Yi04YWExLTYzOWEzNWFlMTE0NzZjNDhmNmI4NzYyZTU4Y2EzYjllM2FjMmFiMDEzYzZlLTE2OTAzOS5qcGc=",
+    "url": "https://www.gap-france.fr/sweat-avec-logo-295",
     "verified": "Donnée publique Gap"
   },
   {
-    "id": "nike-af7a08cb43815936",
-    "name": "Sweat à capuche de basket en Fleece Los Angeles Lakers Standard Issue pour homme - Noir/Blanc - Size 3XL",
-    "brand": "Nike",
-    "store": "Nike",
-    "type": "hoodie",
+    "id": "gap-1933e32f74953a01",
+    "name": "Sweat oversize avec logo",
+    "brand": "GAP",
+    "store": "Gap",
+    "type": "sweatshirt",
     "gender": "homme",
-    "price": 99.99,
+    "price": 48.74,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
+      "streetwear",
       "casual"
     ],
     "colors": [
-      "noir",
-      "blanc"
+      "bleu",
+      "bleu-marine"
     ],
     "fits": [
-      "regular"
+      "oversize",
+      "slim"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a6c7cb44-25df-4948-bf9c-78691639fd25/LAL+MNK+TF+SI+BB+FLC+HDY+ICON.png",
-    "url": "https://www.nike.com/fr/t/sweat-a-capuche-de-basket-en-fleece-los-angeles-lakers-standard-issue-pour-homme-gnUT3Yut/IQ2519-010",
-    "verified": "Donnée publique Nike"
+    "image": "https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/tIjHYlhVbwTs9iwmo7Uo-H1lBAUXMp0vaKEj4SgzArw/fill/0/0/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzhmYmI0Mjk2LTIzNTktNGU2MC05MzUzLWQ2MjMyYjA3MTc0ZTgyZTJmNDRmYmNiMDUzZjRkYjhiMzJkMmNmYTc2NmVkLTk1OTAzOC5qcGc=",
+    "url": "https://www.gap-france.fr/sweat-oversize-avec-logo-111",
+    "verified": "Donnée publique Gap"
   },
   {
-    "id": "nike-69a4c8cf163a4360",
-    "name": "Pantalon ACG Tuff Fleece - Noir/Summit White - Size 3XL",
+    "id": "nike-27f91ab6c4a86402",
+    "name": "Short de foot en maille Nike Dri-FIT Paris Saint-Germain Strike pour homme - Noir/Global Red/Global Red - Size 3XL",
     "brand": "Nike",
     "store": "Nike",
-    "type": "jogger",
-    "gender": "unisex",
-    "price": 94.99,
+    "type": "short",
+    "gender": "homme",
+    "price": 33.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
+      "sport"
     ],
     "colors": [
       "noir",
-      "blanc"
+      "rouge"
     ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b24d4558-038b-4491-95cb-9fc336024c16/U+ACG+TUFF+FLC+PANT+TRIANGLE.png",
-    "url": "https://www.nike.com/fr/t/pantalon-acg-tuff-fleece-x6oa5Pkv/IH0717-010",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/15e54a20-867a-4f2b-976c-dd56098469f6/PSG+M+NK+DF+STRK+SHORT+KZ.png",
+    "url": "https://www.nike.com/fr/t/short-de-foot-en-maille-nike-dri-fit-paris-saint-germain-strike-pour-homme-5wBf56Wh/II2611-010",
     "verified": "Donnée publique Nike"
   },
   {
@@ -29871,6 +29851,30 @@
     "verified": "Donnée publique Promod"
   },
   {
+    "id": "promod-430cda1a8280a12d",
+    "name": "Robe courte manches bouffantes",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "dress",
+    "gender": "femme",
+    "price": 49.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "casual"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "cropped"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/255390-gz-1791989441.jpg",
+    "url": "https://www.promod.fr/fr-fr/robe-courte-manches-bouffantes-carreaux-marron--p255390/",
+    "verified": "Donnée publique Promod"
+  },
+  {
     "id": "promod-e27c705eca2db04a",
     "name": "BASILE jean droit taille haute",
     "brand": "Promod",
@@ -29917,52 +29921,6 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-a14b111d72f26401",
-    "name": "HECTOR jean taille haute Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "jean",
-    "gender": "femme",
-    "price": 39.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/258377-gz-1795702697.jpg",
-    "url": "https://www.promod.fr/fr-fr/hector-jean-taille-haute-femme-jean-moyen--p258377/",
-    "verified": "Donnée publique Promod"
-  },
-  {
-    "id": "promod-bf39229991da2796",
-    "name": "Jean balloon à pois Femme",
-    "brand": "Promod",
-    "store": "Promod",
-    "type": "jean",
-    "gender": "femme",
-    "price": 45.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "multicolore"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.promod.com/product/255071-gz-1796207904.jpg",
-    "url": "https://www.promod.fr/fr-fr/jean-balloon-a-pois-femme-imprime-multicolore--p255071/",
-    "verified": "Donnée publique Promod"
-  },
-  {
     "id": "promod-e5711d12ff004bf1",
     "name": "Robe courte en jean Femme",
     "brand": "Promod",
@@ -29987,17 +29945,17 @@
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-b6a1c146248c933f",
-    "name": "Pantalon barrel taille haute",
+    "id": "promod-44ffe2df5babd46e",
+    "name": "Pull col V 100% laine",
     "brand": "Promod",
     "store": "Promod",
-    "type": "pants",
+    "type": "pull",
     "gender": "femme",
     "price": 49.99,
     "quality": 7,
     "deliveryDays": 4,
     "styles": [
-      "casual"
+      "chic"
     ],
     "colors": [
       "noir"
@@ -30006,13 +29964,37 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/267060-lb1-1797355248.jpg",
-    "url": "https://www.promod.fr/fr-fr/pantalon-barrel-taille-haute-noir--p267060/",
+    "image": "https://asset.promod.com/product/254579-gz-1791973848.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-col-v-100-laine-noir--p254579/",
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "promod-0d246cc562ec8237",
-    "name": "Sweat-shirt à motifs pailletés",
+    "id": "promod-569d3644939b26af",
+    "name": "Pull oversize col rond Femme",
+    "brand": "Promod",
+    "store": "Promod",
+    "type": "pull",
+    "gender": "femme",
+    "price": 29.99,
+    "quality": 7,
+    "deliveryDays": 4,
+    "styles": [
+      "streetwear"
+    ],
+    "colors": [
+      "marron"
+    ],
+    "fits": [
+      "oversize"
+    ],
+    "sizes": [],
+    "image": "https://asset.promod.com/product/259143-gz-1788431010.jpg",
+    "url": "https://www.promod.fr/fr-fr/pull-oversize-col-rond-femme-marron-fonce--p259143/",
+    "verified": "Donnée publique Promod"
+  },
+  {
+    "id": "promod-341c5e32c2816171",
+    "name": "Sweat détail broderie anglaise",
     "brand": "Promod",
     "store": "Promod",
     "type": "sweatshirt",
@@ -30030,64 +30012,16 @@
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.promod.com/product/263380-gz-1791467000.jpg",
-    "url": "https://www.promod.fr/fr-fr/sweat-shirt-a-motifs-pailletes-imprime-marron--p263380/",
+    "image": "https://asset.promod.com/product/258421-gz-1797253039.jpg",
+    "url": "https://www.promod.fr/fr-fr/sweat-detail-broderie-anglaise-marron--p258421/",
     "verified": "Donnée publique Promod"
   },
   {
-    "id": "snipes-52f8862d0d55e41b",
-    "name": "Cropped Knit",
-    "brand": "New Era",
+    "id": "snipes-d1916e4d215316db",
+    "name": "NRG CS Fleece Hoodie 2",
+    "brand": "Nike Nocta",
     "store": "SNIPES",
-    "type": "pull",
-    "gender": "unisex",
-    "price": 79.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "bleu"
-    ],
-    "fits": [
-      "cropped"
-    ],
-    "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02805978_1/New-Era-Cropped-Knit-bleu",
-    "url": "https://www.snipes.com/fr-fr/p/new-era-cropped-knit-bleu-107233",
-    "verified": "Donnée publique SNIPES"
-  },
-  {
-    "id": "snipes-64dd9f5b1f454c5d",
-    "name": "Faux Suede Track Top",
-    "brand": "adidas Originals",
-    "store": "SNIPES",
-    "type": "tank",
-    "gender": "unisex",
-    "price": 99.99,
-    "quality": 7,
-    "deliveryDays": 4,
-    "styles": [
-      "casual"
-    ],
-    "colors": [
-      "rouge"
-    ],
-    "fits": [
-      "regular"
-    ],
-    "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/02758557_1/adidas-Originals-Faux-Suede-Track-Top-rouge",
-    "url": "https://www.snipes.com/fr-fr/p/adidas-originals-faux-suede-track-top-rouge-105779",
-    "verified": "Donnée publique SNIPES"
-  },
-  {
-    "id": "snipes-6f3730185ca05d0e",
-    "name": "Knitted Archive Track Top",
-    "brand": "adidas Originals",
-    "store": "SNIPES",
-    "type": "tank",
+    "type": "hoodie",
     "gender": "unisex",
     "price": 119.99,
     "quality": 7,
@@ -30095,13 +30029,15 @@
     "styles": [
       "casual"
     ],
-    "colors": [],
+    "colors": [
+      "noir"
+    ],
     "fits": [
       "regular"
     ],
     "sizes": [],
-    "image": "https://asset.snipes.com/images/f_auto,q_100/03221330_1/adidas-Originals-Knitted-Archive-Track-Top-brun",
-    "url": "https://www.snipes.com/fr-fr/p/adidas-originals-knitted-archive-track-top-brun-140366",
+    "image": "https://asset.snipes.com/images/f_auto,q_100/02605348_1/Nike-Nocta-NRG-CS-Fleece-Hoodie-2-noir",
+    "url": "https://www.snipes.com/fr-fr/p/nike-nocta-nrg-cs-fleece-hoodie-2-noir-100253",
     "verified": "Donnée publique SNIPES"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2027-01-01T07:06:59.998923+00:00",
-  "count": 1223,
+  "updated_at": "2027-01-01T19:58:54.040842+00:00",
+  "count": 1220,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -35,12 +35,12 @@
     "ASOS": 1200,
     "Courir": 3,
     "Gap": 3,
-    "Nike": 2,
+    "Nike": 1,
     "Promod": 12,
-    "SNIPES": 3
+    "SNIPES": 1
   },
   "last_run_counts": {
-    "Nike": 2,
+    "Nike": 1,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -50,7 +50,7 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 3,
+    "SNIPES": 1,
     "Celio": 0,
     "Courir": 3,
     "Decathlon": 0,
@@ -106,7 +106,8 @@
     "SNIPES": {
       "fetched_pages": 5,
       "errors": [
-        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError"
+        "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
+        "https://www.snipes.com/fr-fr/p/adidas-originals-adilenium-season-6-knit-track-top-brun-105786: HTTPError"
       ]
     },
     "Celio": {
@@ -136,7 +137,7 @@
     "Zalando": {
       "fetched_pages": 0,
       "errors": [
-        "https://www.zalando.fr/catalogue/: HTTPError",
+        "https://www.zalando.fr/catalogue/: TimeoutError",
         "https://www.zalando.fr/homme/: TimeoutError"
       ]
     },
@@ -145,7 +146,7 @@
       "errors": []
     },
     "Spartoo": {
-      "fetched_pages": 5,
+      "fetched_pages": 1,
       "errors": []
     }
   },
