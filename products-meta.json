@@ -1,7 +1,7 @@
 {
   "source": "catalogue public multi-marchands 0 €",
-  "updated_at": "2027-01-01T19:58:54.040842+00:00",
-  "count": 1220,
+  "updated_at": "2027-01-02T06:38:18.360180+00:00",
+  "count": 1218,
   "providers_tried": [
     "ASOS",
     "Nike",
@@ -28,19 +28,17 @@
     "Courir",
     "Gap",
     "Nike",
-    "Promod",
-    "SNIPES"
+    "Promod"
   ],
   "provider_counts": {
     "ASOS": 1200,
-    "Courir": 3,
+    "Courir": 1,
     "Gap": 3,
-    "Nike": 1,
-    "Promod": 12,
-    "SNIPES": 1
+    "Nike": 2,
+    "Promod": 12
   },
   "last_run_counts": {
-    "Nike": 1,
+    "Nike": 2,
     "Gap": 3,
     "Bonprix": 0,
     "C&A": 0,
@@ -50,9 +48,9 @@
     "Size?": 0,
     "boohooMAN": 0,
     "Boohoo": 0,
-    "SNIPES": 1,
+    "SNIPES": 0,
     "Celio": 0,
-    "Courir": 3,
+    "Courir": 1,
     "Decathlon": 0,
     "La Redoute": 0,
     "Zalando": 0,
@@ -107,7 +105,7 @@
       "fetched_pages": 5,
       "errors": [
         "https://www.snipes.com/fr-fr/c/chaussures-70: HTTPError",
-        "https://www.snipes.com/fr-fr/p/adidas-originals-adilenium-season-6-knit-track-top-brun-105786: HTTPError"
+        "https://www.snipes.com/fr-fr/p/decibel-striped-longsleeve-vert-139299: TimeoutError"
       ]
     },
     "Celio": {
@@ -138,7 +136,7 @@
       "fetched_pages": 0,
       "errors": [
         "https://www.zalando.fr/catalogue/: TimeoutError",
-        "https://www.zalando.fr/homme/: TimeoutError"
+        "https://www.zalando.fr/homme/: HTTPError"
       ]
     },
     "Foot Locker": {
